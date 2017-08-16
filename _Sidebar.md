@@ -1,0 +1,1 @@
+### [Triagem Pediátrica](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki)
