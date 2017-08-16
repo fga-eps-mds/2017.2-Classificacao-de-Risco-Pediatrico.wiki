@@ -36,8 +36,51 @@
       <details>
         <summary>Treinamentos</summary>
           <ul>
+            <li>Planejamento</li>
+            Materiais criados:
             <li>Git</li>
             <li>Docker</li>
+         </ul>
+      </details>
+      </li>
+      <li>
+      <details>
+        <summary>Controle de horas</summary>
+          <ul>
+            <li>Geral</li>
+            <li>
+              <details>
+                <summary>Individual</summary>
+                MDS
+                <ul>
+                  <li>Lucas Gomes</li>
+                  <li>Wellingthon Diego</li>
+                  <li>João Vitor</li>
+                  <li>Martha Dantas</li>
+                  <li>Bruno Oliveira</li>
+                  <li>Victor Alves</li>
+                </ul>
+                GPP
+                <ul>
+                  <li>Jhonatan Alves</li>
+                  <li>Marco Kuroiva</li>
+                  <li>Marcelo Cristiano</li>
+                  <li>Thiago Lima</li>
+                  <li>Anderson Silva</li>
+                </ul>
+              </details>
+            </li>
+         </ul>
+      </details>
+      </li>
+      <li>
+      <details>
+        <summary>Atas das reuniões onlines</summary>
+          <ul>
+            <li>Reunião 1</li>
+            <li>Reunião 2</li>
+            <li>Reunião 3</li>
+            <li>Reunião 4</li>
          </ul>
       </details>
       </li>
