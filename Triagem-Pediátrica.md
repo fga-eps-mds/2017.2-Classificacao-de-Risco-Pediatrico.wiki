@@ -1,6 +1,3 @@
-Triagem Pediátrica
-==================
-
 ![Bebe vestido de médico](http://i.imgur.com/jsz9Ys4.jpg)
 
 <p align="justify">
