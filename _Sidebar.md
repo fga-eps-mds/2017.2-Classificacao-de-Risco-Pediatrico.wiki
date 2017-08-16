@@ -1,4 +1,4 @@
-### [Triagem Pediátrica](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki)
+### [Triagem Pediátrica](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/Triagem-Pedi%C3%A1trica)
 ***
 
 ### Projeto
