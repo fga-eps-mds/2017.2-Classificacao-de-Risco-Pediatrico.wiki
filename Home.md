@@ -3,10 +3,9 @@ Triagem Pediátrica
 
 ![Bebe vestido de médico](http://i.imgur.com/jsz9Ys4.jpg)
 
-
-Wiki das matérias __Métodos de Desenvolvimento de Software__ (MDS) e __Gestão de Portfólios e Projetos de Software__ (GPP) da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo 04 - 2017/2.
-
-
+<section style:"background-color:red;">
+Wiki das matérias <b>Métodos de Desenvolvimento de Software</b> (MDS) e <b>Gestão de Portfólios e Projetos de Software</b> (GPP) da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo 04 - 2017/2
+</section>
 
 
 Membros da equipe de MDS:
