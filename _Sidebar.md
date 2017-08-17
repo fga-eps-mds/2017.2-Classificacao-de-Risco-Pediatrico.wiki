@@ -79,8 +79,8 @@
           <ul>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/6-de-agosto-de-2017">Reunião 1 - 06/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/7-de-agosto-de-2017">Reunião 2 - 07/08/17</a></li>
-            <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/14-de-agosto-de-2017">Reunião 2 - 14/08/17</a></li>
-            <li>Reunião 4</li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/14-de-agosto-de-2017">Reunião 3 - 14/08/17</a></li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/15-de-agosto-de-2017">Reunião 4 - 15/08/17</a></li>
          </ul>
       </details>
       </li>
