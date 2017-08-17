@@ -77,7 +77,7 @@
       <details>
         <summary>Atas das reuniões onlines</summary>
           <ul>
-            <li>[Reunião - 06/08/17](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/6-de-agosto-de-2017)</li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/6-de-agosto-de-2017">Reunião - 06/08/17</a></li>
             <li>Reunião 2</li>
             <li>Reunião 3</li>
             <li>Reunião 4</li>
