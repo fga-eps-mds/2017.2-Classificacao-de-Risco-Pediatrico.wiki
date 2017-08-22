@@ -8,7 +8,7 @@ No dia 12/08/2017, foi realizado treinamento em GIT. Foi explicado conceitos com
 
 Repositório: [Código](https://github.com/andersonms1/dojo20172)
 
-Slides: [Dojo](../pdf/dojo_git.pdf "Dojo")
+Slides: [Dojo](pdf/dojo_git.pdf "Dojo")
 
 
 ## Envolvidos
