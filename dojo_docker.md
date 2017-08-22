@@ -1,4 +1,4 @@
-# Treinamento GIT
+# Treinamento Docker
 
 ## Conteúdo
 
