@@ -38,8 +38,8 @@
           <ul>
             <li>Planejamento</li>
             Materiais criados:
-            <li>Git</li>
-            <li>Docker</li>
+         <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/dojo_git">Git</a></li>   
+         <li>Docker</li>
          </ul>
       </details>
       </li>
