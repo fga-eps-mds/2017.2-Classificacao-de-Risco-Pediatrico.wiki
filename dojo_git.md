@@ -8,7 +8,8 @@ No dia 12/08/2017, foi realizado treinamento em GIT. Foi explicado conceitos com
 
 Repositório: [Código](https://github.com/andersonms1/dojo20172)
 
-Slides: [Dojo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/blob/master/Dojo%20github.pdf)
+Slides: [Dojo](../pdf/dojo_git.pdf "Dojo")
+
 
 ## Envolvidos
 
