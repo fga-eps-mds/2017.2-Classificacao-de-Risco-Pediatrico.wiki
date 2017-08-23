@@ -14,7 +14,7 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento">Orçamento</a></li>
       <li>Ciclo de vida</li>
       <li>Gerenciamento de Risco</li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão"></a>Documento de Visão</li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
       <li>Documento de arquitetura</li>
     </ul>
 </details>
