@@ -5,7 +5,7 @@
 ***
 
 * Tema
-* EAP
+* [EAP](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/EAP)
 * Protótipo de baixa fidelidade
 * Protótipo de alta fidelidade
 <details>
