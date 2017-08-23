@@ -99,9 +99,85 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
   <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da tecnologia</td></tr>
 </table>
 
+#### 3.4.2 Equipe de Gestão do Projeto
+<table>
+  <tr><th> Representantes        </th><td>Anderson Silva<br />
+                                          Jhonatan Alves<br /> 
+                                          Marcelo Cristiano<br /> 
+                                          Marco Kuroiva<br />
+                                          Thiago Lima<br />
+                                       </td></tr>
+  <tr><th> Descrição             </th><td>Gestores do projeto</td></tr>
+  <tr><th> Tipo                  </th><td>Estudantes da Universidade de Brasília da disciplina de GPP</td></tr>
+  <tr><th> Responsabilidades     </th><td>Gerenciamento do Projeto. Estabelecimento de prazos, metas e organização da equipe</td></tr>
+  <tr><th> Critérios de Sucesso  </th><td>Estipular prazos, metas e organizarem a equipe, objetivando atingir máxima produtividade</td></tr>
+  <tr><th> Envolvimento          </th><td>Alto</td></tr>
+  <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da tecnologia</td></tr>
+</table>
 
+#### 3.4.3 Equipe de Avaliação e Suporte
+<table>
+  <tr><th> Representantes        </th><td>Dra. Carla Rocha<br />
+                                          Coaches de GPP<br /> 
+                                          Coaches de MDS<br /> 
+                                       </td></tr>
+  <tr><th> Descrição             </th><td>Equipe de avaliação e direcionamento das equipes de gestão e de desenvolvimento do projeto</td></tr>
+  <tr><th> Tipo                  </th><td>Professora e Coaches das disciplinas GPP e MDS da Universidade de Brasília
+</td></tr>
+  <tr><th> Responsabilidades     </th><td>Orientar e avaliar todo o andamento do projeto</td></tr>
+  <tr><th> Critérios de Sucesso  </th><td>Entrega de um produto de qualidade ao cliente</td></tr>
+  <tr><th> Envolvimento          </th><td>Médio</td></tr>
+  <tr><th> Comentários/Problemas </th><td>-</td></tr>
+</table>
 
+### 3.5 Perfis dos Usuários
+#### 3.5.1 Responsável pela Triagem
+<table>
+  <tr><th> Representantes        </th><td>Enfermeiro, médico ou outro funcionário do hospital</td></tr>
+  <tr><th> Descrição             </th><td>Utilizadores do sistema</td></tr>
+  <tr><th> Tipo                  </th><td>Funcionário apto a identificar os sintomas para usar adequadamente o sistema</td></tr>
+  <tr><th> Responsabilidades     </th><td>Entrar com os sintomas do paciente no sistema, e, baseado na gravidade obtida, decidir o melhor direcionamento para ele</td></tr>
+  <tr><th> Critérios de Sucesso  </th><td>Identificar adequadamente os sintomas e saber usar o sistema</td></tr>
+  <tr><th> Envolvimento          </th><td>Alto</td></tr>
+  <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da nova tecnologia</td></tr>
+</table>
 
+#### 3.5.2 Administrador
+<table>
+  <tr><th> Representantes        </th><td>Enfermeiro, médico ou outro funcionário do hospital</td></tr>
+  <tr><th> Descrição             </th><td>Mantém o sistema atualizado</td></tr>
+  <tr><th> Tipo                  </th><td>Funcionário apto na utilização do sistema</td></tr>
+  <tr><th> Responsabilidades     </th><td>Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores</td></tr>
+  <tr><th> Critérios de Sucesso  </th><td>Ter aptidão na manutenção do sistema</td></tr>
+  <tr><th> Envolvimento          </th><td>Médio</td></tr>
+  <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da nova tecnologia</td></tr>
+</table>
+
+### 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
+|      Necessidade      |   Prioridade    |  Preocupações  |  Solução Atual  |  Solução Proposta  |
+|:---------------------:|:---------------:|:--------------:|:---------------:|:------------------:|
+|Classificar de forma adequada os pacientes a serem atendidos|Simplicidade, velocidade e eficiência|Sistema de fácil manejo  que realize a classificação de maneira confiável e evidente|Separação por cores dos pacientes em 5 categorias|Sistema de classificação mais inteligente, guiada por uma árvore de decisões pré configurada|
+
+### 3.7 Alternativas e Concorrência
+O atual sistema de triagem dos hospitais classifica os pacientes por cores, que definem a gravidade da situação desses. Normalmente, essa classificação é feita por algum enfermeiro do hospital, seguindo o método de triagem de Manchester, mas de uma forma não automatizada.
+
+## 4. Visão Geral do Produto
+### 4.1 Perspectiva do Produto
+O produto oferece uma aplicação web com o intuito de melhorar o atual sistema de classificação de risco. O responsável pela classificação informará à aplicação os sintomas do paciente e como saída seria informado a classificação do risco desse , além da sugestão de encaminhamento para o atendimento. 
+
+### 4.2 Resumo dos Recursos
+|      Benefício para o Cliente      |   Recurso de Suporte    |
+|:----------------------------------:|:-----------------------:|
+|Automatização e auxílio na classificação de risco do paciente durante a triagem|O software, com base nas informações dos sintomas do paciente, irá classificar a situação do mesmo em grave e não grave|
+
+### 4.3 Licenciamento e Instalação
+
+## 5. Recursos do Produto
+### 5.1 Manter Administrador e responsável da triagem
+O sistema irá manter cadastrado o administrador e os responsáveis pelas triagens.
+
+### 5.2 Classificar Pacientes
+O sistema irá classificar os pacientes, de acordo com a situação, seguindo uma árvore de decisões pré cadastrada pelo administrador.
 
 
 
