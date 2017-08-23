@@ -49,3 +49,6 @@ Considerando que o custo médio anual para formar um aluno na Universidade de Br
 |Macbook Pro  | R$ 9.000,00 | 3           | 1          | R$ 27.000,00     |
 |Internet     | R$ 114,99   | 12          | 4 (meses)  | R$ 5.519,52      |
 |**Total**    |             |             |            |**R$ 55.019,52**  |
+
+
+## Total
