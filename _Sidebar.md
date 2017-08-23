@@ -6,6 +6,7 @@
 
 * [Tema](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Tema)
 * [EAP](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/EAP)
+* [TAP](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/TAP)
 * Protótipo de baixa fidelidade
 * Protótipo de alta fidelidade
 <details>
