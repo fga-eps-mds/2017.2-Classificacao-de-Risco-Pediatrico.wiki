@@ -2,8 +2,9 @@
 
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|            |         |                        |                         |
-|            |         |                        |                         |
+|  20/08/2017  | 1.0 | Abertura do documento | Bruno Dantas, Martha Dantas, João Vitor, Wellingthon Lima, Paulo Lopes, Victor Gomide|
+|  21/08/2017  | 1.1 | Adição dos tópicos 3.7 em diante |Bruno Dantas, Martha Dantas, João Vitor, Wellingthon Lima, Paulo Lopes|
+|  22/08/2017  | 1.2 | Adição do índice e Implementação do documento no Git | Lucas Oliveira |
 
 # Sumário
 
