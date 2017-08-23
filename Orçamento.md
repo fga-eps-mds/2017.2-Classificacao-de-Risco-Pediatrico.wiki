@@ -52,3 +52,10 @@ Considerando que o custo médio anual para formar um aluno na Universidade de Br
 
 
 ## Total
+
+|                 | Valor | 
+|:---------------:|:----------------:|
+|Recursos Humanos | R$ 28.458,00     |
+|Equipamentos     | R$ 55.019,52     |
+|Risco (15%)      | R$ 12.521,62     |
+|**Total**        |**R$ 95.999,14**  |
