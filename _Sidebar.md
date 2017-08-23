@@ -11,7 +11,7 @@
 <details>
   <summary>Release 1</summary>
     <ul>
-      <li>Orçamento</li>
+      <li><a hrer="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento">Orçamento</a></li>
       <li>Ciclo de vida</li>
       <li>Gerenciamento de Risco</li>
       <li>Documento de arquitetura</li>
