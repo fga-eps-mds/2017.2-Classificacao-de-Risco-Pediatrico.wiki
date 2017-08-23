@@ -10,13 +10,13 @@ Todos os membros de GPP e MDS.
 Atividades para a equipe de MDS e GPP foram definidas, assim como os seus responsáveis.
 
 ## Compromissos
-*Popular a wiki;
-*Procurar soluções para: Falta de dados do cliente e licença para o software;
+* Popular a wiki;
+* Procurar soluções para: Falta de dados do cliente e licença para o software;
 * MDS:
   * Finalizar o Documento de Visão;
   * Iniciar o Documento e Arquitetura;
   * Elaborar Casos de Uso.
-*GPP:
+* GPP:
   * Finalizar Cronograma;
   * Refatorar EAP;
   * Planejar próximo contato com o cliente;
