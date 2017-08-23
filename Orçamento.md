@@ -36,3 +36,16 @@ Considerando que o custo médio anual para formar um aluno na Universidade de Br
 |**Total**         |                       |                  |          |                 |**R$ 28.458,00**  |
 
 
+
+## Equipamento
+
+É necessário que cada integrante da equipe use um computador pessoal. O custo médio de um notebook para atender as necessidades do projeto é estimado em R$ 2.500,00. E de R$ 9.000,00 para três integrantes que possuem Macbook Pro.
+É necessário que todos os membros da equipe tenham acesso a internet. Considerando o preço de internet banda larga de 25mb como R$ 114,99 em média, por quatro meses.
+
+
+|             | Preço       | Integrantes | Quantidade | Custo Total      | 
+|:-----------:|:-----------:|:-----------:|:----------:|:----------------:|
+|Notebook     | R$ 2.500,00 | 9           | 1          | R$ 22.500,00     |
+|Macbook Pro  | R$ 9.000,00 | 3           | 1          | R$ 27.000,00     |
+|Internet     | R$ 114,99   | 12          | 4 (meses)  | R$ 5.519,52      |
+|**Total**    |             |             |            |**R$ 55.019,52**  |
