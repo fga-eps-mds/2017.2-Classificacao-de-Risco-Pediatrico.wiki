@@ -64,6 +64,7 @@
 ![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
 
 <p align="justify">Imagem 1 - Diagrama do funcionamento do MTV Fonte:</p>
+
  -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
 
