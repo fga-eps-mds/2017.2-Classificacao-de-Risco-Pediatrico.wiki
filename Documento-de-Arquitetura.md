@@ -7,7 +7,7 @@
                                                                                               
 # Sumário
 
-[1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#1-introdu%C3%A7%C3%A3o)<br /><br />
+[1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)<br /><br />
 [2. Representação da Arquitetura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
 [3. Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#3-metas-e-retri%C3%A7%C3%O3es-de-arquitetura)<br /><br />
 [4. Visão de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#4-vis%C3%A3o-de-casos-de-uso)<br /><br />
