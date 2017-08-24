@@ -11,7 +11,7 @@
 [2. Representação da Arquitetura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
 [3. Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#3-metas-e-retri%C3%O7%C3%O3es-de-arquitetura)<br /><br />
 [4. Visão de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#4-vis%C3%A7%C3%A3o-casos-de-uso)<br /><br />
-[5. Visão Lógica](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#5-vis%C3%A7%C3%A3o-logica)<br /><br />
+[5. Visão Lógica](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#5-vis%C3%A7%C3%A3o-l%C3%O1gica)<br /><br />
 [6. Visão de Implementação](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#6-vis%C3%A7%C3%A3o-de-implementa%C3%A7%C3%A3o)<br /><br />
 [7. Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#7-tamanho-e-desempenho)<br /><br />
 [8. Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura/_edit/_edit#8-qualidade)<br /><br />
