@@ -3,11 +3,11 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
-|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas
-Joao Vitor
-Lucas Gomes
-Martha Dantas
-|
+|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas 
+                                                                                                 Joao Vitor
+                                                                                                 Lucas Gomes
+                                                                                                 Martha Dantas|
+
 
 ## Sumário
 
@@ -67,7 +67,7 @@ Martha Dantas
 
 ![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
 
-<p align="justify">Imagem 1 - Diagrama do funcionamento do MTV Fonte: [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)</p>
+<p align="justify">Imagem 1 - Diagrama do funcionamento do MTV Fonte:</p>[https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
 
 
