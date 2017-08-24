@@ -90,7 +90,7 @@
 
 ## 3. Metas de Arquitetura
 
-| <strong>Metas</strong> |   |
+| <strong>Metas</strong> |  |
 | --- | --- |
 | <strong>Restrições de Arquitetura</strong>|  |
 
