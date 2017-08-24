@@ -67,22 +67,23 @@
 
  -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
-##2.1 Model
+## 2.1 Model
 
 <p align="justify">As models do MTV aproximam-se as models do MVC. O framework Django facilita a interação com o banco de dados. Cada classe da model se compara a uma tabela do banco de dados, e as instâncias das classes, representam os registros dessas tabelas. Para a adição de valores ao banco de dados, basta defini-los nas respectivas variáveis. Nessa camada é possível realizar qualquer atividade sobre os dados. Tais quais acessá-los, validá-los e os comportamentos associados a eles além das relações entre os dados.</p>
 
-##2.2 Template
+## 2.2 Template
 
 <p align="justify">O template do MTV assemelha-se as views do MVC. Nessa camada é realizada toda a interface que o usuário visualiza. Para tal utiliza-se HTML mesclado com Django, CSS além da possibilidade de serem usadas outras linguagens como javascript.</p>
 
-##2.3 View
+## 2.3 View
 
 <p align="justify">A View do MTV é correspondente a controller do MVC. Ela é responsável por controlar a comunicação entre a model e o template. Ela seleciona quais dados serão enviados a view pela model e as solicitações feitas pelo usuário na view para a model. Também retorna respostas aos usuários como, HTML, XML e outros erros encontrados</p>
 
 # 3. Metas de Arquitetura
 
-| Metas | --- |
-| <strong>Restrições de Arquitetura</strong>| --- |
+| <strong>Metas</strong> |   |
+| --- | --- |
+| <strong>Restrições de Arquitetura</strong>|  |
 
 # 4. Visão de Casos de Uso
 
