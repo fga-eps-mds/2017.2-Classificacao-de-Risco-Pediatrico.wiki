@@ -3,12 +3,8 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
-|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas 
-                                                                                                 Joao Vitor
-                                                                                                 Lucas Gomes
-                                                                                                 Martha Dantas|
-
-
+|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
+                                                                                              
 ## Sumário
 
 
