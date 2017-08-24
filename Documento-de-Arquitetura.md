@@ -18,24 +18,24 @@
 
 
 
-# 1. Introdução
+## 1. Introdução
 
-## 1.1 Finalidade
+### 1.1 Finalidade
 
 <p align="justify">Este documento tem como finalidade apresentar uma visão geral da arquitetura utilizada no sistema, através de diversas visões arquiteturais que ilustram os aspectos do sistema.</p>
 
-## 1.2 Escopo
+### 1.2 Escopo
 
 <p align="justify">O projeto tem como objetivo solucionar a ineficiência do sistema de classificação de risco de pacientes. Dito isso, o presente documento trará especificações das arquiteturas utilizadas durante o desenvolvimento do projeto. Será apresentado às restrições da arquitetura,  visão de casos de uso, diagrama de classe, especificações de implementação, além de desempenho e qualidade.</p>
 
-## 1.3 Definições, Acrônimos e Abreviações
+### 1.3 Definições, Acrônimos e Abreviações
 
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
 - MTV - Model, template, view.
 - MVC - Model, view, controller.
 
-## 1.4 Referências
+### 1.4 Referências
 
 <p align="justify">Este documento faz referência aos seguintes links e/ou documentos:</p>
 
@@ -46,7 +46,7 @@
 
 -  [The Django Book](https://djangobook.com/the-django-book/)
 
-## 1.5 Visão Geral
+### 1.5 Visão Geral
 
 <p align="justify">Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas bem como as arquiteturas necessárias para tal, na seguinte ordem:</p>
 
@@ -60,7 +60,7 @@
   <li>Qualidade</li>
 </ul>
 
-# 2. Representação da Arquitetura
+## 2. Representação da Arquitetura
 
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>
 
@@ -76,33 +76,33 @@
 
  -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
-## 2.1 Model
+### 2.1 Model
 
 <p align="justify">As models do MTV aproximam-se as models do MVC. O framework Django facilita a interação com o banco de dados. Cada classe da model se compara a uma tabela do banco de dados, e as instâncias das classes, representam os registros dessas tabelas. Para a adição de valores ao banco de dados, basta defini-los nas respectivas variáveis. Nessa camada é possível realizar qualquer atividade sobre os dados. Tais quais acessá-los, validá-los e os comportamentos associados a eles além das relações entre os dados.</p>
 
-## 2.2 Template
+### 2.2 Template
 
 <p align="justify">O template do MTV assemelha-se as views do MVC. Nessa camada é realizada toda a interface que o usuário visualiza. Para tal utiliza-se HTML mesclado com Django, CSS além da possibilidade de serem usadas outras linguagens como javascript.</p>
 
-## 2.3 View
+### 2.3 View
 
 <p align="justify">A View do MTV é correspondente a controller do MVC. Ela é responsável por controlar a comunicação entre a model e o template. Ela seleciona quais dados serão enviados a view pela model e as solicitações feitas pelo usuário na view para a model. Também retorna respostas aos usuários como, HTML, XML e outros erros encontrados</p>
 
-# 3. Metas de Arquitetura
+## 3. Metas de Arquitetura
 
 | <strong>Metas</strong> |   |
 | --- | --- |
 | <strong>Restrições de Arquitetura</strong>|  |
 
-# 4. Visão de Casos de Uso
+## 4. Visão de Casos de Uso
 
-# 5. Visão Lógica
+## 5. Visão Lógica
 
-# 6. Visão de Implementação
+## 6. Visão de Implementação
 
-# 7. Tamanho e Desempenho
+## 7. Tamanho e Desempenho
 
-# 8. Qualidade
+## 8. Qualidade
 
 <p align="justify">O framework Django por si é uma ferramenta rica e completa, que através da sua arquitetura (MTV), torna muito simples o desenvolvimento de uma aplicação por conta da independência entre suas camadas e torna fácil a sua manutenção, contando com uma comunidade ativa e operosa.</p>
 
