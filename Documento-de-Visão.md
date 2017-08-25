@@ -5,6 +5,7 @@
 |  20/08/2017  | 1.0 | Abertura do documento | Bruno Dantas, Martha Dantas, João Vitor, Wellingthon Lima, Paulo Lopes, Victor Gomide|
 |  21/08/2017  | 1.1 | Adição dos tópicos 3.7 em diante |Bruno Dantas, Martha Dantas, João Vitor, Wellingthon Lima, Paulo Lopes|
 |  22/08/2017  | 1.2 | Adição do índice e Implementação do documento no Git | Lucas Oliveira |
+|  24/08/2017  | 1.3 | Revisão de tópicos 1.2, 1.3, 3.7, 4.3 | Lucas Oliveira, Bruno Dantas, João Vitor |
 
 # Sumário
 
@@ -25,6 +26,7 @@
 
 <p align="justify">O projeto busca melhorar a eficiência da atual classificação de risco do Hospital Materno-Infantil de Brasília, por meio de uma solução em software que viabiliza um maior controle e organização na classificação.</p>
 <p align="justify">O software terá como função classificar os pacientes em estados grave ou não grave, recomendando o local mais apropriado para o atendimento, de acordo com os sintomas verificados pelos responsáveis pela triagem.</p>
+<p align="justify">Para a realização dessa funcionalidade de classificação de risco de pacientes, irá ser utilizado aprendizado de máquina. Os dados serão inseridos e a máquina será treinada de certo modo a realizar a classificação dos pacientes.</p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
