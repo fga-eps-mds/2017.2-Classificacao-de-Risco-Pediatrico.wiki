@@ -197,7 +197,7 @@ O usuário deve possuir requisitos mínimos para ser considerado um responsável
 ### 4. Condições Posteriores
 Não se aplica.
 
-## 3. UC03 - classificar o paciente com nível de gravidade
+## 3. UC03 - Classificar o paciente com nível de gravidade
 ### 1.1 Descrição
 Esse caso de uso envolve o registro dos sintomas de pacientes por parte dos responsáveis pela triagem durante o atendimento para a classificação de risco.
 
@@ -304,7 +304,7 @@ O administrador pode utilizar filtros pré-determinados na geração de gráfico
 ### 4. Condições Posteriores
 Não se aplica.
 
-## 5. UC05 - histórico de triagem
+## 5. UC05 - Histórico de triagem
 ### 1.1 Descrição
 Neste caso de uso, o sistema irá mostrar ao usuário os prognósticos cadastrados durante um período de tempo selecionado.
 
