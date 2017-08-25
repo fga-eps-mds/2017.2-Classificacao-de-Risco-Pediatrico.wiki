@@ -6,7 +6,7 @@
 |  21/08/2017  | 1.1 | Adição dos tópicos 3.7 em diante |Bruno Dantas, Martha Dantas, João Vitor, Wellingthon Lima, Paulo Lopes|
 |  22/08/2017  | 1.2 | Adição do índice e Implementação do documento no Git | Lucas Oliveira |
 |  24/08/2017  | 1.3 | Revisão de tópicos 1.2, 1.3, 3.7, 4.3 | Lucas Oliveira, Bruno Dantas, João Vitor |
-
+|  24/08/2017  | 1.4 | Revisão de tópicos 1.1, 1.5, 2.2, 3.3, 3.4.3, 4.3  | Lucas Oliveira, Bruno Dantas, João Vitor, Martha Dantas  |
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Vis%C3%A3o#1-introdu%C3%A7%C3%A3o)<br /><br />
@@ -20,7 +20,7 @@
 
 ### 1.1 Finalidade
 
-<p align="justify">Este documento tem como finalidade fornecer uma visão ampla e estruturada dos objetivos e características do projeto.</p>
+<p align="justify">Este documento tem como finalidade fornecer uma visão ampla e estruturada dos objetivos e características do projeto, Classificação de Risco Pediátrico. </p>
 
 ### 1.2 Escopo
 
@@ -46,6 +46,8 @@ O presente documento trará uma explicação clara e breve sobre a viabilidade e
 
 Para tal, está organizado na forma de tópicos para um melhor entendimento, a começar pela contextualização do problema, seguido dos envolvidos e finalizando com as principais funcionalidades.
 
+O produto visa aumentar a eficiência do atual sistema de classificação de risco por meio de uma solução de software, que a deixe mais interativa e automatizada utilizando conceitos de aprendizado de máquina.
+
 ## 2. Posicionamento
 ### 2.1 Oportunidade de Negócios
 O sistema de triagem pediátrica atual do HMIB acaba por prejudicar o atendimento aos pacientes, por não possuir uma identificação adequada da gravidade de sua situação, direcionando-o a um local indevido e/ou desnecessário.
@@ -58,7 +60,7 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
   <tr><th> O problema de         </th><td>ineficiência do sistema de classificação de risco</td></tr>
   <tr><th> afeta                 </th><td>pacientes de pediatria, médicos e profissionais do HMIB</td></tr>
   <tr><th> cujo impacto é        </th><td>comprometimento na qualidade do atendimento aos pacientes</td></tr>
-  <tr><th> uma boa solução seria </th><td>um software que auxilie o responsável pela triagem</td></tr>
+  <tr><th> uma boa solução seria </th><td>Solução computacional que realize uma maior automatização  do atual sistema de classificação de risco </td></tr>
 </table>
 
 ### 2.3 Sentença de Posição do Produto
@@ -88,6 +90,8 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
 |Administrador|Enfermeiro, médico ou outro funcionário do hospital|Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores|
 
 ### 3.3 Ambiente do Usuário
+
+O usuário irá utilizar a aplicação, por meio de um computador,  em um servidor local dentro do próprio hospital e por conta disso não necessita de acesso a internet. 
 
 ### 3.4 Perfis dos Envolvidos
 
@@ -137,7 +141,7 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
   <tr><th> Responsabilidades     </th><td>Orientar e avaliar todo o andamento do projeto</td></tr>
   <tr><th> Critérios de Sucesso  </th><td>Entrega de um produto de qualidade ao cliente</td></tr>
   <tr><th> Envolvimento          </th><td>Médio</td></tr>
-  <tr><th> Comentários/Problemas </th><td>-</td></tr>
+  <tr><th> Comentários/Problemas </th><td>Possível falha de comunicação entre o time e a equipe de avaliadores</td></tr>
 </table>
 
 ### 3.5 Perfis dos Usuários
@@ -181,7 +185,7 @@ O produto oferece uma aplicação web com o intuito de melhorar o atual sistema 
 |Automatização e auxílio na classificação de risco do paciente durante a triagem|O software, com base nas informações dos sintomas do paciente, irá classificar a situação do mesmo em grave e não grave|
 
 ### 4.3 Licenciamento e Instalação
-O software é distribuído sob a [licença MIT](https://mit-license.org/). 
+O software é distribuído sob a licença mit. Que concede permissão gratuita para qualquer pessoa que obtenha o software, sendo possível modificar, copiar, publicar. Para mais informações acesse: [licença MIT](https://mit-license.org/). 
 
 ## 5. Recursos do Produto
 ### 5.1 Manter Administrador e responsável da triagem
