@@ -48,7 +48,7 @@ Para tal, está organizado na forma de tópicos para um melhor entendimento, a c
 ### 2.1 Oportunidade de Negócios
 O sistema de triagem pediátrica atual do HMIB acaba por prejudicar o atendimento aos pacientes, por não possuir uma identificação adequada da gravidade de sua situação, direcionando-o a um local indevido e/ou desnecessário.
 
-Por se tratarem de crianças, a otimização do tempo é ainda mais crucial, visto a vulnerabilidade destas. O tempo perdido com a classificação de risco inadequada poderia ser utilizado na melhoria do atendimento das crianças. Considerando o cenário atual na saúde pública do DF, torna-se indispensável tal otimização.
+Por se tratarem de crianças, a otimização do tempo é ainda mais crucial, visto a vulnerabilidade destas. O tempo perdido com a classificação de risco inadequada poderia ser utilizado na melhoria do atendimento das crianças. E ainda seria possível disponibilizar pessoal qualificado para outras funções pertinentes, exemplo é a alocação de enfermeiros para atender os leitos do hospital. Portanto, considerando o cenário atual na saúde pública do DF, torna-se indispensável tal otimização.
 
 Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados prévios de prognósticos médicos para auxiliar o responsável no direcionamento do atendimento dos pacientes.
 ### 2.2 Instrução do Problema
@@ -82,7 +82,7 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
 ### 3.2 Resumo dos Usuários
 |          Nome          |       Descrição       |    Responsabilidade    |
 |:----------------------:|:---------------------:|:----------------------:|
-|Responsável pela triagem|Enfermeiro, médico ou outro funcionário do hospital|Entrar com os sintomas do paciente no sistema, e, baseado na gravidade obtida, decidir o melhor direcionamento|
+|Responsável pela triagem|Enfermeiro, médico ou técnicos de enfermagem do hospital|Entrar com os sintomas do paciente no sistema, e, baseado na gravidade obtida, decidir o melhor direcionamento|
 |Administrador|Enfermeiro, médico ou outro funcionário do hospital|Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores|
 
 ### 3.3 Ambiente do Usuário
