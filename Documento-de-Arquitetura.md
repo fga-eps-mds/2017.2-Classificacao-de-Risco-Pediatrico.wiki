@@ -61,7 +61,11 @@
 </ul>
 
 ## 2. Representação da Arquitetura
+![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
 
+<p align="justify"><strong>Imagem 1 -</strong> Diagrama do funcionamento do MTV Fonte:</p>
+
+ -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
 ## 3. Metas de Arquitetura
 
@@ -81,12 +85,6 @@
   <li>Template;</li>
   <li>View;</li>
 </ul>
-
-![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
-
-<p align="justify"><strong>Imagem 1 -</strong> Diagrama do funcionamento do MTV Fonte:</p>
-
- -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
 ### 6.1 Model
 
