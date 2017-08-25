@@ -3,8 +3,8 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
-|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
-| 24/08/2017 | 1.2 | Tópicos descritos:Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
+|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
+| 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
                                                                                             
 # Sumário
 
@@ -35,6 +35,7 @@
 
 - MTV - Model, template, view.
 - MVC - Model, view, controller.
+- UC - Casos de Uso.
 
 ### 1.4 Referências
 
@@ -62,21 +63,65 @@
 </ul>
 
 ## 2. Representação da Arquitetura
+
+### 2.1 Model
+
+A Model é a parte que comunica com o banco de dados. Ela contém os campos e comportamentos essenciais dos dados que você está armazenando.
+
+### 2.2 Template
+
+O Template é basicamente a interface do projeto, como o usuário visualiza.
+
+### 2.3 View
+
+A View é a parte “lógica” do projeto, ela que é responsável pela comunicação entre a Model e o Template.
+
+
 ![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
 
 <p align="justify"><strong>Imagem 1 -</strong> Diagrama do funcionamento do MTV Fonte:</p>
 
  -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
+
+
 ## 3. Metas de Arquitetura
 
-| <strong>Metas</strong> |  |
-| --- | --- |
-| <strong>Restrições de Arquitetura</strong>|  |
+O sistema deve possuir uma interface amigável ao usuário para maior facilidade de utilização. Também possui como objetivos uma resposta rápida a entrada do usuário e atingir o maior percentual de acerto possível sobre a classificação de risco do paciente. Além de utilizar um padrão arquitetural que ajuda na manutenibilidade do software.
+
+O sistema irá ser desenvolvido utilizando a linguagem de programação Python na sua versão 3.0, no framework Django. Este irá funcionar em um servidor local e por conta disso não necessitará de acesso a internet.
+
+Para o armazenamento dos dados dos pacientes, o software deverá possuir um banco de dados persistentemente e de forma segura.
+
 
 ## 4. Visão de Casos de Uso
 
+### 4.1 Atores
+
+| Atores | Descrição |
+|---|---|
+| Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
+| Responsável pela classificação de risco pediátrico | Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
+
+### 4.2 Diagrama de Casos de Uso
+
+### 4.3 Descrição de Casos de Uso
+
+|Caso de Uso|Descrição do caso de Uso|
+|---|---|
+| UC01: Manter Administrador | Criação, exclusão e edição de administrador|Criação, exclusão e edição de responsável pela triagem |
+| UC02: Manter responsável pela classificação de risco|Registro de sintomas do paciente por parte do responsável pela classificação de risco |
+| UC03: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
+| UC04: Permitir ao usuário a análise Estatística dos Prognósticos| 
+Organização dos dados registrados pelos usuários, por meio de tabelas e gráficos |
+| UC05: Histórico de triagem | 
+Histórico de classificação de riscos já realização |
+
 ## 5. Visão Lógica
+
+### 5.1 Visão Geral
+
+### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ## 6. Visão de Implementação
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>
