@@ -4,7 +4,8 @@
 | --- | --- | --- | --- |
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
 |23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, representação de arquitetura|Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
-                                                                                              
+| 24/08/2017 | 1.2 | Tópicos descritos:Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
+                                                                                            
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)<br /><br />
