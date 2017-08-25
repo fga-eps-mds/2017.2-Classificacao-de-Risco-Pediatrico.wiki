@@ -185,7 +185,7 @@ O produto oferece uma aplicação web com o intuito de melhorar o atual sistema 
 |Automatização e auxílio na classificação de risco do paciente durante a triagem|O software, com base nas informações dos sintomas do paciente, irá classificar a situação do mesmo em grave e não grave|
 
 ### 4.3 Licenciamento e Instalação
-O software é distribuído sob a licença mit. Que concede permissão gratuita para qualquer pessoa que obtenha o software, sendo possível modificar, copiar, publicar. Para mais informações acesse: [licença MIT](https://mit-license.org/). 
+O software é distribuído sob a licença MIT. Que concede permissão gratuita para qualquer pessoa que obtenha o software, sendo possível modificar, copiar, publicar. Para mais informações acesse: [licença MIT](https://mit-license.org/). 
 
 ## 5. Recursos do Produto
 ### 5.1 Manter Administrador e responsável da triagem
