@@ -23,7 +23,7 @@
 
 ### 1.2 Escopo
 
-<p align="justify">O projeto busca melhorar a eficiência da atual classificação de risco do Hospital Materno-Infantil de Brasília, por meio de sua automatização.</p>
+<p align="justify">O projeto busca melhorar a eficiência da atual classificação de risco do Hospital Materno-Infantil de Brasília, por meio de uma solução em software que viabiliza um maior controle e organização na classificação.</p>
 <p align="justify">O software terá como função classificar os pacientes em estados grave ou não grave, recomendando o local mais apropriado para o atendimento, de acordo com os sintomas verificados pelos responsáveis pela triagem.</p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
@@ -65,8 +65,8 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
   <tr><th> que                   </th><td>necessitam de um sistema de classificação de risco mais eficiente</td></tr>
   <tr><th> o [projeto]           </th><td>é uma aplicação web</td></tr>
   <tr><th> que                   </th><td>automatiza a classificação de risco e a torna mais intuitiva</td></tr>
-  <tr><th> diferente do          </th><td>método utilizado atualmente no hospital, já defasado</td></tr>
-  <tr><th> nosso produto         </th><td>é uma alternativa tecnológica e gratuita</td></tr>
+  <tr><th> diferente do          </th><td>método utilizado atualmente no hospital, que não é o ideal para o contexto pediátrico e não é tão claro quanto às medidas a serem tomadas</td></tr>
+  <tr><th> nosso produto         </th><td>traz uma semi-automatização para o processo de triagem</td></tr>
 </table>
 
 ## 3. Descrição dos Envolvidos e dos Usuários
@@ -167,7 +167,7 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
 |Classificar de forma adequada os pacientes a serem atendidos|Simplicidade, velocidade e eficiência|Sistema de fácil manejo  que realize a classificação de maneira confiável e evidente|Separação por cores dos pacientes em 5 categorias|Sistema de classificação mais inteligente, guiada por uma árvore de decisões pré configurada|
 
 ### 3.7 Alternativas e Concorrência
-O atual sistema de triagem dos hospitais classifica os pacientes por cores, que definem a gravidade da situação desses. Normalmente, essa classificação é feita por algum enfermeiro do hospital, seguindo o método de triagem de Manchester, mas de uma forma não automatizada.
+O atual sistema de triagem dos hospitais classifica os pacientes por cores, que definem a gravidade da situação desses. Normalmente, essa classificação é feita por algum enfermeiro do hospital, seguindo o método de triagem de Manchester, mas de uma forma não automatizada e por muitas vezes equivocada.
 
 ## 4. Visão Geral do Produto
 ### 4.1 Perspectiva do Produto
@@ -179,6 +179,7 @@ O produto oferece uma aplicação web com o intuito de melhorar o atual sistema 
 |Automatização e auxílio na classificação de risco do paciente durante a triagem|O software, com base nas informações dos sintomas do paciente, irá classificar a situação do mesmo em grave e não grave|
 
 ### 4.3 Licenciamento e Instalação
+O software é distribuído sob a [licença MIT](https://mit-license.org/). 
 
 ## 5. Recursos do Produto
 ### 5.1 Manter Administrador e responsável da triagem
