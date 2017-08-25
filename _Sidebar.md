@@ -1,4 +1,4 @@
-### [Triagem Pediátrica](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki)
+### [Classificação de risco](https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki)
 ***
 
 ### Projeto
