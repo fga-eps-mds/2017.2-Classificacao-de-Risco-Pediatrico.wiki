@@ -110,12 +110,10 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 |Caso de Uso|Descrição do caso de Uso|
 |---|---|
 | UC01: Manter Administrador | Criação, exclusão e edição de administrador|Criação, exclusão e edição de responsável pela triagem |
-| UC02: Manter responsável pela classificação de risco|Registro de sintomas do paciente por parte do responsável pela classificação de risco |
+| UC02: Manter responsável pela classificação de risco| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
 | UC03: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
-| UC04: Permitir ao usuário a análise Estatística dos Prognósticos| 
-Organização dos dados registrados pelos usuários, por meio de tabelas e gráficos |
-| UC05: Histórico de triagem | 
-Histórico de classificação de riscos já realização |
+| UC04: Permitir ao usuário a análise Estatística dos Prognósticos| Organização dos dados registrados pelos usuários, por meio de tabelas e gráficos |
+| UC05: Histórico de triagem | Histórico de classificação de riscos já realização |
 
 ## 5. Visão Lógica
 
