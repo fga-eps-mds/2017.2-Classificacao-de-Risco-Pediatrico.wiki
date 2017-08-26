@@ -1,7 +1,7 @@
 # Histórico de Versão
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
 |23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
 | 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
