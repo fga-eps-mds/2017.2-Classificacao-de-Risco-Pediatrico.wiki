@@ -2,8 +2,11 @@
 
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|  23/08/2017  | 1.0 | Abertura do documento | Victor Alves, Diego Resende |
-|  24/08/2017  | 1.1 | Adição dos casos de uso |Victor Alves, Diego Resende|
+|  23/08/2017  | 0.1 | Abertura do documento | Victor Alves, Diego Resende |
+|  24/08/2017  | 0.2 | Adição dos casos de uso | Victor Alves, Diego Resende |
+|  26/08/2017  | 0.3 | Revisão e alteração dos casos de uso | Diego Resende, Martha Dantas, Jhonatan Alves |
+|  29/08/2017  | 0.4 | Revisão e modificações simples no documento | Victor Alves |
+
 
 ## 1. UC01 - Manter Administrador
 ### 1.1 Descrição
