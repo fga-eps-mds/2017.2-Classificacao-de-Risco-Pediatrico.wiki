@@ -5,6 +5,8 @@
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
 |23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
 | 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
+| 29/08/2017 | 1.3 | Revisão dos tópicos:3; 4.1, 4.2, 4.3; 6.2; | Bruno Dantas,João Vitor,Lucas Gomes,Martha Dantas |
+
                                                                                             
 # Sumário
 
@@ -14,8 +16,7 @@
 [4. Visão de Casos de Uso](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#4-vis%C3%A3o-de-casos-de-uso)<br /><br />
 [5. Visão Lógica](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)<br /><br />
 [6. Visão de Implementação](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)<br /><br />
-[7. Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#7-tamanho-e-desempenho)<br /><br />
-[8. Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#8-qualidade)<br /><br />
+[7. Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#8-qualidade)<br /><br />
 
 
 
@@ -89,7 +90,7 @@ A View é a parte “lógica” do projeto, ela que é responsável pela comunic
 
 O sistema deve possuir uma interface amigável ao usuário para maior facilidade de utilização. Também possui como objetivos uma resposta rápida a entrada do usuário e atingir o maior percentual de acerto possível sobre a classificação de risco do paciente. Além de utilizar um padrão arquitetural que ajuda na manutenibilidade do software.
 
-O sistema irá ser desenvolvido utilizando a linguagem de programação Python na sua versão 3.0, no framework Django. Este irá funcionar em um servidor local e por conta disso não necessitará de acesso a internet.
+O sistema será desenvolvido utilizando o framework Django, que possui como base a linguagem de programação Python. Este irá funcionar em um servidor local e por conta disso não necessitará de acesso a internet.
 
 Para o armazenamento dos dados dos pacientes, o software deverá possuir um banco de dados persistentemente e de forma segura.
 
@@ -101,19 +102,21 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 | Atores | Descrição |
 |---|---|
 | Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
-| Responsável pela classificação de risco pediátrico | Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
+| Enfermeiro(a) | Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
 
 ### 4.2 Diagrama de Casos de Uso
+
+![usecase diagram 1](https://user-images.githubusercontent.com/22121504/29851036-332b08a2-8d08-11e7-8255-187072ab4859.png)
+
+<p align="justify"><strong>Imagem 2 -</strong> Diagrama dos Casos de Uso.
 
 ### 4.3 Descrição de Casos de Uso
 
 |Caso de Uso|Descrição do caso de Uso|
 |---|---|
-| UC01: Manter Administrador | Criação, exclusão e edição de administrador|Criação, exclusão e edição de responsável pela triagem |
-| UC02: Manter responsável pela classificação de risco| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
-| UC03: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
-| UC04: Permitir ao usuário a análise Estatística dos Prognósticos| Organização dos dados registrados pelos usuários, por meio de tabelas e gráficos |
-| UC05: Histórico de triagem | Histórico de classificação de riscos já realização |
+| UC01: Manter Usuário | Criação, atualização e exclusão de contas do usuário por parte do administrador |
+| UC02: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
+| UC03: Permitir ao Usuário a análise Estatística dos Prognósticos| Organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas |
 
 ## 5. Visão Lógica
 
@@ -132,20 +135,17 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ### 6.1 Model
 
-<p align="justify">As models do MTV aproximam-se as models do MVC. O framework Django facilita a interação com o banco de dados. Cada classe da model se compara a uma tabela do banco de dados, e as instâncias das classes, representam os registros dessas tabelas. Para a adição de valores ao banco de dados, basta defini-los nas respectivas variáveis. Nessa camada é possível realizar qualquer atividade sobre os dados. Tais quais acessá-los, validá-los e os comportamentos associados a eles além das relações entre os dados.</p>
+<p align="justify">As models do MTV aproximam-se as models do MVC. O framework Django facilita a interação com o banco de dados. Cada classe da model se compara a uma tabela do banco de dados, e as instâncias das classes, representam os registros dessas tabelas. Para a adição de valores ao banco de dados, basta defini-los nas respectivas variáveis. Nessa camada é possível realizar qualquer atividade sobre os dados, tais quais acessar, validar e identificar os comportamentos associados a eles.</p>
 
 ### 6.2 Template
 
-<p align="justify">O template do MTV assemelha-se as views do MVC. Nessa camada é realizada toda a interface que o usuário visualiza. Para tal utiliza-se HTML mesclado com Django, CSS além da possibilidade de serem usadas outras linguagens como javascript.</p>
+<p align="justify">A template do MTV assemelha-se as views do MVC. Nessa camada é realizada toda a interface que o usuário visualiza. Para tal utiliza-se HTML mesclado com Django, CSS além da possibilidade de serem usadas outras linguagens como javascript.</p>
 
 ### 6.3 View
 
 <p align="justify">A View do MTV é correspondente a controller do MVC. Ela é responsável por controlar a comunicação entre a model e o template. Ela seleciona quais dados serão enviados a view pela model e as solicitações feitas pelo usuário na view para a model. Também retorna respostas aos usuários como, HTML, XML e outros erros encontrados</p>
 
-
-## 7. Tamanho e Desempenho
-
-## 8. Qualidade
+## 7. Qualidade
 
 <p align="justify">O framework Django por si é uma ferramenta rica e completa, que através da sua arquitetura (MTV), torna muito simples o desenvolvimento de uma aplicação por conta da independência entre suas camadas e torna fácil a sua manutenção, contando com uma comunidade ativa e operosa.</p>
 
