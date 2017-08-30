@@ -94,7 +94,7 @@ Esse caso de uso envolve o registro dos sintomas de pacientes por parte dos resp
 Enfermeiro.
 
 ### 1.3 Condições prévias
-- O Enfermeiro deve estar logado no sistema.
+O Enfermeiro deve estar logado no sistema.
 
 ### 2. Fluxo de Eventos 
 #### 2.1 Fluxo Básico
