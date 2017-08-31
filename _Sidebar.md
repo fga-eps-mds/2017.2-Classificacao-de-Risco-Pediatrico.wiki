@@ -68,7 +68,7 @@
       <li> 
          <details><summary>Recursos Humanos</summary> 
             <ul>
-               <li>Planejamento de Recursos Humanos</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Recursos-Humanos">Planejamento de Recursos Humanos</a></li>
                <li>Relatório de Recursos Humanos</li>
             </ul>
          </details>
