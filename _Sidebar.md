@@ -20,7 +20,7 @@
       <li> 
          <details><summary>Planejamento do Projeto</summary> 
             <ul>
-               <li>Plano de Gerenciamento de Projeto</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Projeto">Plano de Gerenciamento de Projeto</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/EAP">Estrutura Analítica do Projeto (EAP)</a></li>
             </ul>
          </details>
