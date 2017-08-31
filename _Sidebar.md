@@ -4,8 +4,6 @@
 ### Projeto
 ***
 
-* [Tema](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Tema)
-
 <details>
   <h3>GPP</h3>
   <summary>Release 1</summary>
