@@ -84,8 +84,8 @@
       <li> 
          <details><summary>Aquisição</summary> 
             <ul>
-               <li>Planejamento de Aquisição</li>
-               <li>Relatório de Aquisição </li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Aquisição">Planejamento de Aquisição</a></li>
+               <li>Relatório de Aquisição</li>
             </ul>
          </details>
       </li>
