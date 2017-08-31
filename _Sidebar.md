@@ -15,8 +15,16 @@
       <li> 
          <details><summary>Iniciação</summary> 
             <ul>
-               <li>Termo de Abertura do Projeto</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/TAP">Termo de Abertura do Projeto</a></li>
                <li>Registro das Partes Interessadas</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Planejamento do Projeto</summary> 
+            <ul>
+               <li>Plano de Gerenciamento de Projeto</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/EAP">Estrutura Analítica do Projeto (EAP)</a></li>
             </ul>
          </details>
       </li>
