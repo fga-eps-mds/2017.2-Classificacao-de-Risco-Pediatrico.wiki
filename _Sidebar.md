@@ -12,6 +12,78 @@
 <details>
   <summary>Release 1</summary>
     <ul>
+      <li> 
+         <details><summary>Iniciação</summary> 
+            <ul>
+               <li>Termo de Abertura do Projeto</li>
+               <li>Registro das Partes Interessadas</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Escopo</summary> 
+            <ul>
+               <li>Planejamento do Escopo</li>
+               <li>Relatório do Escopo</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Tempo</summary> 
+            <ul>
+               <li>Planejamento do Tempo</li>
+               <li>Relatório do Tempo</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Custo</summary> 
+            <ul>
+               <li>Planejamento do Custo</li>
+               <li>Relatório de Custo</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Risco</summary> 
+            <ul>
+               <li>Planejamento do Risco</li>
+               <li>Relatório do Risco</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Qualidade</summary> 
+            <ul>
+               <li>Planejamento do Qualidade</li>
+               <li>Relatório do Qualidade</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Recursos Humanos</summary> 
+            <ul>
+               <li>Planejamento de Recursos Humanos</li>
+               <li>Relatório de Recursos Humanos</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Comunicação</summary> 
+            <ul>
+               <li>Planejamento de Comunicação</li>
+               <li>Relatório de Comunicação</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Aquisição</summary> 
+            <ul>
+               <li>Planejamento de Aquisição </li>
+               <li>Relatório de Aquisição </li>
+            </ul>
+         </details>
+      </li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento">Orçamento</a></li>
       <li>Ciclo de vida</li>
       <li>Gerenciamento de Risco</li>
