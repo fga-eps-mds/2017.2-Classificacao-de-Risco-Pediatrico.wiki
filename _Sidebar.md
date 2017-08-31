@@ -77,14 +77,14 @@
          <details><summary>Comunicação</summary> 
             <ul>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Comunicação">Planejamento de Comunicação</a></li>
-               <li>Relatório de Comunicação</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-de-Comunicação">Relatório de Comunicação</a></li>
             </ul>
          </details>
       </li>
       <li> 
          <details><summary>Aquisição</summary> 
             <ul>
-               <li>Planejamento de Aquisição </li>
+               <li>Planejamento de Aquisição</li>
                <li>Relatório de Aquisição </li>
             </ul>
          </details>
