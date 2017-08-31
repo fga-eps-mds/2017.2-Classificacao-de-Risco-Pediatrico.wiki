@@ -36,7 +36,7 @@
       <li> 
          <details><summary>Tempo</summary> 
             <ul>
-               <li>Planejamento do Tempo</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo">Planejamento do Tempo</a></li>
                <li>Relatório do Tempo</li>
             </ul>
          </details>
