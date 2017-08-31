@@ -28,7 +28,7 @@
       <li> 
          <details><summary>Escopo</summary> 
             <ul>
-               <li>Planejamento do Escopo</li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Escopo">Planejamento do Escopo</a></li>
                <li>Relatório do Escopo</li>
             </ul>
          </details>
