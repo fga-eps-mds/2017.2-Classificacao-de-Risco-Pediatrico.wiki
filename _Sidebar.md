@@ -15,6 +15,7 @@
       <li> 
          <details><summary>Iniciação</summary> 
             <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento">Orçamento Inicial</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/TAP">Termo de Abertura do Projeto</a></li>
                <li>Registro das Partes Interessadas</li>
             </ul>
