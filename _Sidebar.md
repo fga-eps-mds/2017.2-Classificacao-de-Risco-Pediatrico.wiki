@@ -5,11 +5,9 @@
 ***
 
 * [Tema](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Tema)
-* [EAP](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/EAP)
-* [TAP](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/TAP)
-* Protótipo de baixa fidelidade
-* Protótipo de alta fidelidade
+
 <details>
+  <h3>GPP</h3>
   <summary>Release 1</summary>
     <ul>
       <li> 
@@ -93,11 +91,13 @@
             </ul>
          </details>
       </li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento">Orçamento</a></li>
       <li>Ciclo de vida</li>
       <li>Gerenciamento de Risco</li>
+  <h3>MDS</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
       <li>Documento de arquitetura</li>
+      <li>Protótipo de baixa fidelidade</li>
+      <li>Protótipo de alta fidelidade</li>
     </ul>
 </details>
 <details>
