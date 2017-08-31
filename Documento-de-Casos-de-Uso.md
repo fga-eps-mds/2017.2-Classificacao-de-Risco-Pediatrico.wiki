@@ -6,6 +6,7 @@
 |  24/08/2017  | 0.2 | Adição dos casos de uso | Victor Alves, Diego Resende |
 |  26/08/2017  | 0.3 | Revisão e alteração dos casos de uso | Diego Resende, Martha Dantas, Jhonatan Alves |
 |  29/08/2017  | 0.4 | Revisão e modificações simples no documento | Victor Alves |
+|  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
 
 
 ## 1. UC01 - Manter Administrador
@@ -91,7 +92,7 @@ A nova conta de usuário estar cadastrada no sistema.
 Esse caso de uso envolve o registro dos sintomas de pacientes por parte dos responsáveis pela triagem durante o atendimento para a classificação de risco.
 
 ### 1.2 Ator Principal
-Enfermeiro.
+Atendente.
 
 ### 1.3 Condições prévias
 O Enfermeiro deve estar logado no sistema.
@@ -133,12 +134,12 @@ O usuário só poderá selecionar “sim” ou “não” para os sintomas suger
 ### 4. Condições Posteriores
 O sistema gera um relatório do paciente classificado pelo enfermeiro.
 
-## 3. UC03 - Permitir ao Usuário a Análise Estatística dos Prognósticos
+## 3. UC03 - Visualizar Estatísticas
 ### 1.1 Descrição
 O seguinte caso de uso consiste na organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas, auxiliando no estudo e planejamento para uma melhora nos atendimentos futuros.
 
 ### 1.2 Ator Principal
-Administrador.
+Administrador e Atendente.
 
 ### 1.3 Condições prévias
 O administrador deve estar logado no sistema.
@@ -147,7 +148,8 @@ O administrador deve estar logado no sistema.
 #### 2.1 Fluxo Básico
 <ol>
   <li>O usuário acessa a aba “Estatísticas”.</li>
-  <li>O sistema exibe gráficos e tabelas de dados variados em um intervalo de tempo padrão[FA01, FA02, FA03, FA04, FA05].</li>
+  <li>O usuário seleciona o tipo de dado que ele deseja visualizar[FA01, FA02, FA03, FA04, FA05].</li>
+  <li>O sistema exibe os dados desejados.</li>
   <li>Fim do caso de uso.</li>
 </ol>
 
@@ -182,6 +184,20 @@ O administrador deve estar logado no sistema.
 <ol>
   <li>O usuário seleciona a opção histórico de registro.</li>
   <li>O sistema exibe os últimos pacientes classificados pelo enfermeiro.</li>
+</ol>
+
+####[FA06] O usuário seleciona visualizar histórico de um enfermeiro.
+<ol>
+  <li>O usuário seleciona a opção “Visualizar Registro”.</li>
+  <li>O usuário pesquisa o nome do atendente.</li>
+  <li>O usuário visualiza os últimos pacientes classificados.</li> 
+</ol>
+
+####[FA07] O usuário seleciona visualizar histórico geral.
+<ol>
+  <li>O usuário seleciona a opção “Visualizar Registro”.</li>
+  <li>O usuário seleciona a opção “Visualizar Registro Geral”.</li>
+  <li>O usuário visualiza os últimos pacientes classificados por todos atendentes.</li> 
 </ol>
 
 ### 3. Regras de Negócio
