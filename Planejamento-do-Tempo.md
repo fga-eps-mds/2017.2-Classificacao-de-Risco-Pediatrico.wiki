@@ -5,6 +5,8 @@
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
 | ||  |  |
 
+## Sumário
+
 ## 1- Objetivo
 ## 2- Processo de Gerenciamento de Tempo
 ## 3- Cronograma
