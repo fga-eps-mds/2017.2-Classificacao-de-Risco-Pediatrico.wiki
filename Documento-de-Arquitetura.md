@@ -123,7 +123,7 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 ### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ### 5.1.1 Classe
-
+![Diagrama de Classe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/images/class_diagram.png)
 
 ## 6. Visão de Implementação
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>
