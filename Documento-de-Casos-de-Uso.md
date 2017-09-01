@@ -7,6 +7,7 @@
 |  26/08/2017  | 0.3 | Revisão e alteração dos casos de uso | Diego Resende, Martha Dantas, Jhonatan Alves |
 |  29/08/2017  | 0.4 | Revisão e modificações simples no documento | Victor Alves |
 |  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
+|  31/08/2017  | 0.6 | Adição do caso de uso UC04 e modificações dos tópicos: UC02 e UC03 | Diego Resende, Marco Kuroiva, Paulo Victor, Victor Alves |
 
 
 ## 1. UC01 - Manter Administrador
@@ -89,20 +90,20 @@ A nova conta de usuário estar cadastrada no sistema.
 
 ## 2. UC02 - Classificar o Paciente com Nível de Gravidade
 ### 1.1 Descrição
-Esse caso de uso envolve o registro dos sintomas de pacientes por parte dos responsáveis pela triagem durante o atendimento para a classificação de risco.
+Esse caso de uso envolve a classificação de risco com base na seleção de sintomas predefinidos no sistema.
 
 ### 1.2 Ator Principal
 Atendente.
 
 ### 1.3 Condições prévias
-O Enfermeiro deve estar logado no sistema.
+O atendeneto deve estar logado no sistema.
 
 ### 2. Fluxo de Eventos 
 #### 2.1 Fluxo Básico
 <ol>
   <li>O usuário insere dados do paciente, como nome e idade.</li>
   <li>O sistema sugere os sintomas a ser selecionados.</li>
-  <li>O enfermeiro marca “sim” ou “não” para o sintoma sugerido.</li>
+  <li>O atendente marca “sim” ou “não” para o sintoma sugerido.</li>
   <li>De acordo com os sintomas selecionados, o sistema mostra a porcentagem de gravidade do paciente.</li>
   <li>O usuário seleciona a opção “Classificar Risco” [FA01].</li>
   <li>O sistema classifica a gravidade do paciente em grave ou ambulatorial [FE01].</li>
@@ -117,29 +118,24 @@ O Enfermeiro deve estar logado no sistema.
 </ol>
 
 #### 2.3. Fluxos de Exceção
-##### [FE01] O Usurário não insere sintomas para a classificação.
+##### [FE01]  O Usurário não insere sintomas para a classificação.
 <ol>
   <li>O sistema exibe a mensagem “Não foram marcados sintomas do paciente. Por favor, selecione os sintomas do paciente .”.</li>
 </ol>
 
-##### [FE02] A senha está inválida ou nula.
-<ol>
-  <li>O sistema exibe a mensagem “Senha inválida ou nula.”.</li>
-</ol>
-
 ### 3. Regras de Negócio
-#### 3.1. Dados de Preenchimento de usuário
+#### 3.1.  Requisitos para Seleção de Sintomas
 O usuário só poderá selecionar “sim” ou “não” para os sintomas sugeridos pelo sistema.
 
 ### 4. Condições Posteriores
-O sistema gera um relatório do paciente classificado pelo enfermeiro.
+O sistema gera um relatório do paciente classificado pelo atendente com o auxílio do sistema, e o armazena no banco de dados.
 
 ## 3. UC03 - Visualizar Estatísticas
 ### 1.1 Descrição
 O seguinte caso de uso consiste na organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas, auxiliando no estudo e planejamento para uma melhora nos atendimentos futuros.
 
 ### 1.2 Ator Principal
-Administrador e Atendente.
+Administrador.
 
 ### 1.3 Condições prévias
 O administrador deve estar logado no sistema.
@@ -148,7 +144,7 @@ O administrador deve estar logado no sistema.
 #### 2.1 Fluxo Básico
 <ol>
   <li>O usuário acessa a aba “Estatísticas”.</li>
-  <li>O usuário seleciona o tipo de dado que ele deseja visualizar[FA01, FA02, FA03, FA04, FA05].</li>
+  <li>O usuário seleciona o tipo de dado que ele deseja visualizar[FA01, FA02, FA03].</li>
   <li>O sistema exibe os dados desejados.</li>
   <li>Fim do caso de uso.</li>
 </ol>
@@ -166,43 +162,55 @@ O administrador deve estar logado no sistema.
   <li>O sistema exibe gráficos/tabelas que correspondem ao tipo de dado escolhido.</li>
 </ol>
 
-##### [FA03] O usuário filtra a exibição de estatísticas por período de tempo.
+##### [FA03]  O usuário filtra a exibição de estatísticas por um período de tempo personalizado.
 <ol>
-  <li>O usuário seleciona um período de tempo em uma lista [FA04].</li>
-  <li>O sistema exibe gráficos/tabelas que correspondem ao período de tempo escolhido.</li>
-</ol>
-
-##### [FA04] O usuário filtra a exibição de estatísticas por um período de tempo personalizado.
-<ol>
-  <li>O usuário seleciona a opção “Personalizar…” na lista de períodos de tempo.</li>
-  <li>O sistema exibe um campo de personalização de data.</li>
-  <li>O usuário seleciona uma data de início e uma data de término.</li>
+  <li>O usuário modifica a data de início e a data de término.</li>
   <li>O sistema exibe gráficos/tabelas que correspondem ao intervalo de tempo escolhido.</li>
-</ol>
-
-##### [FA05] O usuário seleciona o histórico dos registros de pacientes feito por ele.
-<ol>
-  <li>O usuário seleciona a opção histórico de registro.</li>
-  <li>O sistema exibe os últimos pacientes classificados pelo enfermeiro.</li>
-</ol>
-
-####[FA06] O usuário seleciona visualizar histórico de um enfermeiro.
-<ol>
-  <li>O usuário seleciona a opção “Visualizar Registro”.</li>
-  <li>O usuário pesquisa o nome do atendente.</li>
-  <li>O usuário visualiza os últimos pacientes classificados.</li> 
-</ol>
-
-####[FA07] O usuário seleciona visualizar histórico geral.
-<ol>
-  <li>O usuário seleciona a opção “Visualizar Registro”.</li>
-  <li>O usuário seleciona a opção “Visualizar Registro Geral”.</li>
-  <li>O usuário visualiza os últimos pacientes classificados por todos atendentes.</li> 
 </ol>
 
 ### 3. Regras de Negócio
 #### 3.1. Requisitos para Seleção de Sintomas
 O administrador pode utilizar filtros pré-determinados na geração de gráficos/tabelas, bem como pode personalizar um intervalo de tempo específico, de acordo com as suas necessidades.
+
+### 4. Condições Posteriores
+Não se aplica.
+
+
+
+
+
+
+## 3. UC04 - Visualizar Histórico
+### 1.1 Descrição
+O seguinte caso de uso consiste na organização, na forma de lista, do histórico de atendimentos realizados por um atendente.
+
+### 1.2 Ator Principal
+Administrador.
+
+### 1.3 Condições prévias
+O administrador deve estar logado no sistema.
+
+### 2. Fluxo de Eventos 
+#### 2.1 Fluxo Básico
+<ol>
+  <li>O usuário seleciona a aba “Histórico”.</li>
+  <li>O sistema exibe o histórico geral de todos os atendimentos realizados recentemente [FA01, FA02].</li>
+  <li>Fim do caso de uso.</li>
+</ol>
+
+#### 2.2 Fluxos Alternativos
+##### [FA01] O usuário procura o histórico avançando as páginas.
+<ol>
+  <li>O usuário seleciona entre as opções “Próxima Página” e “Página Anterior”, caso existam.</li>
+  <li>O usuário visualiza outros pacientes classificados.</li>
+</ol>
+
+##### [FA02] O usuário filtra o histórico por atendentes.
+<ol>
+  <li>O usuário seleciona a opção “Filtrar Registro”</li>
+  <li>O usuário pesquisa o nome do atendente.</li>
+  <li>O usuário visualiza os últimos pacientes classificados por aquele atendente.</li>
+</ol>
 
 ### 4. Condições Posteriores
 Não se aplica.
