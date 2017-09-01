@@ -2,8 +2,8 @@
 
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-|  23/08/2017  | 0.1 | Abertura do documento | Victor Alves, Diego Resende |
-|  24/08/2017  | 0.2 | Adição dos casos de uso | Victor Alves, Diego Resende |
+|  23/08/2017  | 0.1 | Abertura do documento | Diego Resende, Victor Alves  |
+|  24/08/2017  | 0.2 | Adição dos casos de uso | Diego Resende, Victor Alves |
 |  26/08/2017  | 0.3 | Revisão e alteração dos casos de uso | Diego Resende, Martha Dantas, Jhonatan Alves |
 |  29/08/2017  | 0.4 | Revisão e modificações simples no documento | Victor Alves |
 |  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
