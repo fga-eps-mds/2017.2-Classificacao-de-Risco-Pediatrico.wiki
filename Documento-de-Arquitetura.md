@@ -102,7 +102,7 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 | Atores | Descrição |
 |---|---|
 | Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
-| Enfermeiro(a) | Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
+| Atendente| Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
 
 ### 4.2 Diagrama de Casos de Uso
 
@@ -120,9 +120,10 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ## 5. Visão Lógica
 
-### 5.1 Visão Geral
+### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+### 5.1.1 Classe
+
 
 ## 6. Visão de Implementação
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>
