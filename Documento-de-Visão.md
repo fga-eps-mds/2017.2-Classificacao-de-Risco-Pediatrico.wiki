@@ -7,6 +7,7 @@
 |  22/08/2017  | 1.2 | Adição do índice e Implementação do documento no Git | Lucas Oliveira |
 |  24/08/2017  | 1.3 | Revisão de tópicos 1.2, 1.3, 3.7, 4.3 | Lucas Oliveira, Bruno Dantas, João Vitor |
 |  24/08/2017  | 1.4 | Revisão de tópicos 1.1, 1.5, 2.2, 3.3, 3.4.3, 4.3  | Lucas Oliveira, Bruno Dantas, João Vitor, Martha Dantas  |
+|  04/09/2017  | 1.5 | Revisão de tópicos 1.1, 1.3, 2.1, 3.2, 3.5.1, 3.5.3, 5.1 | Bruno Dantas, João Vitor, Martha |
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Vis%C3%A3o#1-introdu%C3%A7%C3%A3o)<br /><br />
@@ -20,7 +21,7 @@
 
 ### 1.1 Finalidade
 
-<p align="justify">Este documento tem como finalidade fornecer uma visão ampla e estruturada dos objetivos e características do projeto, Classificação de Risco Pediátrico. </p>
+<p align="justify">Este documento tem como finalidade fornecer uma visão ampla e estruturada dos objetivos e características do projeto CRP(Classificação de Risco Pediátrico). </p>
 
 ### 1.2 Escopo
 
@@ -29,6 +30,8 @@
 <p align="justify">Para a realização dessa funcionalidade de classificação de risco de pacientes, irá ser utilizado aprendizado de máquina. Os dados serão inseridos e a máquina será treinada de certo modo a realizar a classificação dos pacientes.</p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
+
+CRP - Classificação de Risco Pediatrico
 
 HMIB - Hospital Materno-Infantil de Brasília
 
@@ -50,11 +53,13 @@ O produto visa aumentar a eficiência do atual sistema de classificação de ris
 
 ## 2. Posicionamento
 ### 2.1 Oportunidade de Negócios
-O sistema de triagem pediátrica atual do HMIB acaba por prejudicar o atendimento aos pacientes, por não possuir uma identificação adequada da gravidade de sua situação, direcionando-o a um local indevido e/ou desnecessário.
 
-Por se tratarem de crianças, a otimização do tempo é ainda mais crucial, visto a vulnerabilidade destas. O tempo perdido com a classificação de risco inadequada poderia ser utilizado na melhoria do atendimento das crianças. E ainda seria possível disponibilizar pessoal qualificado para outras funções pertinentes, exemplo é a alocação de enfermeiros para atender os leitos do hospital. Portanto, considerando o cenário atual na saúde pública do DF, torna-se indispensável tal otimização.
+O sistema de classificação de risco pediátrica atual do HMIB acaba por prejudicar o atendimento aos pacientes, por não possuir uma identificação adequada da gravidade de sua situação, direcionando-o a um local indevido e/ou desnecessário.
 
-Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados prévios de prognósticos médicos para auxiliar o responsável no direcionamento do atendimento dos pacientes.
+Por se tratarem de pacientes pediátricos, a otimização do tempo é ainda mais crucial, visto a vulnerabilidade destes. O tempo perdido com a classificação de risco inadequada poderia ser utilizado na melhoria do atendimento das crianças. E ainda seria possível disponibilizar pessoal qualificado para outras funções pertinentes, exemplo é a alocação de enfermeiros para atender os leitos do hospital. Portanto, considerando o cenário atual na saúde pública do DF, torna-se indispensável tal otimização.
+
+Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados prévios de prognósticos médicos para auxiliar o responsável no direcionamento do atendimento dos pacientes. 
+
 ### 2.2 Instrução do Problema
 <table>
   <tr><th> O problema de         </th><td>ineficiência do sistema de classificação de risco</td></tr>
@@ -86,8 +91,9 @@ Diante dos fatos apresentados, é proposto o projeto, que baseia-se em dados pr�
 ### 3.2 Resumo dos Usuários
 |          Nome          |       Descrição       |    Responsabilidade    |
 |:----------------------:|:---------------------:|:----------------------:|
-|Responsável pela triagem|Enfermeiro, médico ou técnicos de enfermagem do hospital|Entrar com os sintomas do paciente no sistema, e, baseado na gravidade obtida, decidir o melhor direcionamento|
-|Administrador|Enfermeiro, médico ou outro funcionário do hospital|Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores|
+| Atendente | Enfermeiro, médico ou técnicos de enfermagem do hospital | Entrar com os sintomas do paciente no sistema, e, baseado na gravidade obtida, decidir o melhor direcionamento |
+| Administrador | Enfermeiro, médico ou outro funcionário do hospital | Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores |
+| Recepcionista | Funcionário designado do HMIB | Realizar o primeiro atendimento ao paciente e cadastrar suas informações no CRP. |
 
 ### 3.3 Ambiente do Usuário
 
@@ -163,6 +169,17 @@ O usuário irá utilizar a aplicação, por meio de um computador,  em um servid
   <tr><th> Tipo                  </th><td>Funcionário apto na utilização do sistema</td></tr>
   <tr><th> Responsabilidades     </th><td>Modificar e atualizar o sistema quando necessário, referente a mudanças no hospital, no quadro do paciente, entre outros fatores</td></tr>
   <tr><th> Critérios de Sucesso  </th><td>Ter aptidão na manutenção do sistema</td></tr>
+  <tr><th> Envolvimento          </th><td>Médio</td></tr>
+  <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da nova tecnologia</td></tr>
+</table>
+
+#### 3.5.2 Administrador
+<table>
+  <tr><th> Representantes        </th><td>Funcionário do HMIB designado para a função.</td></tr>
+  <tr><th> Descrição             </th><td>Cadastrar os pacientes.</td></tr>
+  <tr><th> Tipo                  </th><td>Funcionário do HMIB.</td></tr>
+  <tr><th> Responsabilidades     </th><td>Recolher as informações cadastrais dos pacientes</td></tr>
+  <tr><th> Critérios de Sucesso  </th><td>Cadastrar todos os dados do paciente de forma correta.</td></tr>
   <tr><th> Envolvimento          </th><td>Médio</td></tr>
   <tr><th> Comentários/Problemas </th><td>Falta de conhecimento da nova tecnologia</td></tr>
 </table>
