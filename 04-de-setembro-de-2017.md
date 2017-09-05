@@ -4,7 +4,7 @@ Todos os membros de MDS.
 
 ## Pauta
 * Planejamento de atividades para a semana;
-* Discussão sobre itens abordados pelo cliente em reunião principal;
+* Discussão sobre itens abordados pelo cliente em reunião presencial;
 * Refatoração de documentos com novas informações.
 
 ## Discussões abordadas
