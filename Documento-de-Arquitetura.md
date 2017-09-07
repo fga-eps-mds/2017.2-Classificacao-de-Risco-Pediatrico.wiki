@@ -5,7 +5,7 @@
 | 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
 |23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
 | 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
-| 29/08/2017 | 1.3 | Revisão dos tópicos:3; 4.1, 4.2, 4.3; 6.2; | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 29/08/2017 | 1.3 | Revisão dos tópicos: 3; 4.1, 4.2, 4.3; 6.2; | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
 | 04/09/2017 | 1.4 | Revisão dos tópicos: 4; | Lucas Gomes, Paulo; |
 | 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3; | Bruno Dantas, João Vitor |
 
