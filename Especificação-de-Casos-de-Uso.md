@@ -8,29 +8,29 @@
 |  29/08/2017  | 0.4 | Revisão e modificações simples no documento | Victor Alves |
 |  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
 |  31/08/2017  | 0.6 | Adição do caso de uso UC04 e modificações dos tópicos: UC02 e UC03 | Diego Resende, Marco Kuroiva, Paulo Victor, Victor Alves |
+|  04/09/2017  | 0.7 | Inclusão do novo caso de uso (UC02) e revisão dos tópicos. | Diego Resende, Lucas Gomes, Paulo Victor |
+|  31/08/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Victor, Bruno Dantas, Victor Alves |
 
-
-## 1. UC01 - Manter Administrador
+## 1. UC01 - Manter Usuário
 ### 1.1 Descrição
-Com este caso de uso ocorre o gerenciamento, isto é, criação, atualização e exclusão das contas de usuário por parte do administrador.
+Com este caso de uso ocorre o gerenciamento, isto é, criação, atualização e exclusão das contas de usuário por parte do administrador. Além da criação e atualização de contas por parte do atendente e funcionário.
 
 ### 1.2 Ator Principal
-Administrador.
+Administrador, atendente e funcionário.
 
 ### 1.3 Condições prévias
-O administrador estar logado no sistema.
+O Ator estar logado no sistema.
 
 ### 2. Fluxo de Eventos 
 #### 2.1 Fluxo Básico
 <ol>
-  <li>O administrador seleciona a opção de cadastro de usuários.</li>
+  <li>O ator seleciona a opção de cadastro de usuários.</li>
   <li>O sistema exibe a página de cadastro [FA01].</li>
-  <li>O administrador preenche os campos com os dados: matrícula, nome do usuário, e-mail corporativo.</li>
-  <li>O administrador seleciona a opção “Confirmar” [FA02].</li>
+  <li>O ator preenche os campos com os dados: matrícula, nome do usuário, e-mail corporativo.</li>
+  <li>O ator seleciona a opção “Confirmar” [FA02].</li>
   <li>O sistema valida os campos preenchidos [FE01].</li>
   <li>O sistema exibe a mensagem “Cadastro efetuado com sucesso”.</li>
   <li>O sistema exibe a lista de usuários cadastrados [FA03].</li>
-  <li>Fim do caso de uso.</li>
 </ol>
 
 #### 2.2 Fluxos Alternativos
@@ -41,19 +41,19 @@ O administrador estar logado no sistema.
   <li>O sistema exibe a mensagem “usuário removido com sucesso.”</li>  
 </ol>
 
-##### [FA02] O administrador cancela o cadastro.
+##### [FA02] O ator cancela o cadastro.
 <ol>
-  <li>O administrador seleciona a opção “Cancelar Cadastro”.</li>
+  <li>O ator seleciona a opção “Cancelar Cadastro”.</li>
   <li>O sistema exibe a página de login.</li>
   <li>O cadastro é cancelado com sucesso.</li>
 </ol>
 
-##### [FA03] O administrador altera seus dados cadastrais.
+##### [FA03] O ator altera seus dados cadastrais.
 <ol>
-  <li>O administrador seleciona a opção “Alterar Dados”.</li>
+  <li>O ator seleciona a opção “Alterar Dados”.</li>
   <li>O sistema exibe a página de atualização de dados.</li>
-  <li>O administrador altera os dados desejados.</li>
-  <li>O administrador seleciona a opção “Confirmar”.</li>
+  <li>O ator altera os dados desejados.</li>
+  <li>O ator seleciona a opção “Confirmar”.</li>
   <li>O sistema valida os novos dados [FE01].</li>
   <li>O sistema exibe a página de administrador.</li>
   <li>Os dados são alterados com sucesso.</li>
@@ -88,7 +88,79 @@ O administrador estar logado no sistema.
 ### 4. Condições Posteriores
 A nova conta de usuário estar cadastrada no sistema.
 
-## 2. UC02 - Classificar o Paciente com Nível de Gravidade
+
+
+
+## 1. UC02 - Manter Paciente
+### 1.1 Descrição
+Com este caso de uso ocorre o gerenciamento, isto é, criação e atualização das contas dos pacientes por parte do funcionário e do atendente.
+
+### 1.2 Ator Principal
+Atendente e funcionário.
+
+### 1.3 Condições prévias
+O Ator estar logado no sistema.
+
+### 2. Fluxo de Eventos 
+#### 2.1 Fluxo Básico
+<ol>
+  <li>O ator seleciona a opção de cadastro de pacientes[FA02].</li>
+  <li>O sistema exibe a página de cadastro.</li>
+  <li>O ator preenche os campos com os dados: matrícula, nome do usuário, e-mail corporativo.</li>
+  <li>O ator seleciona a opção “Confirmar” [FA01].</li>
+  <li>O sistema valida os campos preenchidos [FA03][FE01].</li>
+  <li>O sistema exibe a mensagem “Cadastro efetuado com sucesso”.</li>
+  <li>O paciente é colocado na fila.</li>
+  <li>O sistema exibe a fila.</li>
+</ol>
+
+#### 2.2 Fluxos Alternativos
+##### [FA01] O ator cancela o cadastro.
+<ol>
+  <li>O ator seleciona a opção “Cancelar Cadastro”</li>
+  <li>O sistema exibe a página de login</li>
+  <li>O cadastro é cancelado com sucesso</li>  
+</ol>
+
+##### [FA02] O ator altera os dados cadastrais do paciente.
+<ol>
+  <li>O ator seleciona a opção “Alterar Dados”.</li>
+  <li>O sistema exibe a página de atualização de dados.</li>
+  <li>O ator altera os dados desejados.</li>
+  <li>O ator seleciona a opção “Confirmar”[FE01].</li>
+  <li>O sistema valida os novos dados.</li>
+  <li>Os dados são alterados com sucesso.</li>
+  <li>O sistema exibe a página do ator.</li>
+</ol>
+
+##### [FA03] O paciente já está cadastrado.
+<ol>
+  <li>O sistema verifica a existência do paciente.</li>
+  <li>O sistema retorna uma mensagem informando a existência do paciente </li>
+</ol>
+
+
+#### 2.3. Fluxos de Exceção
+##### [FE01] O campos são preenchidos de forma incorreta.
+<ol>
+  <li>O sistema exibe uma mensagem de erro.</li>
+</ol>
+
+### 3. Regras de Negócio
+#### 3.1. Dados de Preenchimento de Cadastro
+
+| Campo | Formato | Obrigatoriedade | Domínio |
+|:-----:|:-------:|:---------------:|:-------:|
+| Nome do paciente | String | Sim | - |
+| Nome do responsável | String | Sim | - |
+| Idade | Inteiro | Sim | - |
+| Sexo | Char | Sim | - |
+
+### 4. Condições Posteriores
+A nova conta de paciente estar cadastrada no sistema.
+
+
+## 2. UC03 - Classificar o Paciente com Nível de Gravidade
 ### 1.1 Descrição
 Esse caso de uso envolve a classificação de risco com base na seleção de sintomas predefinidos no sistema.
 
@@ -96,7 +168,7 @@ Esse caso de uso envolve a classificação de risco com base na seleção de sin
 Atendente.
 
 ### 1.3 Condições prévias
-O atendeneto deve estar logado no sistema.
+O atendente deve estar logado no sistema.
 
 ### 2. Fluxo de Eventos 
 #### 2.1 Fluxo Básico
@@ -130,7 +202,8 @@ O usuário só poderá selecionar “sim” ou “não” para os sintomas suger
 ### 4. Condições Posteriores
 O sistema gera um relatório do paciente classificado pelo atendente com o auxílio do sistema, e o armazena no banco de dados.
 
-## 3. UC03 - Visualizar Estatísticas
+
+## 3. UC04 - Visualizar Estatísticas
 ### 1.1 Descrição
 O seguinte caso de uso consiste na organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas, auxiliando no estudo e planejamento para uma melhora nos atendimentos futuros.
 
@@ -176,11 +249,7 @@ O administrador pode utilizar filtros pré-determinados na geração de gráfico
 Não se aplica.
 
 
-
-
-
-
-## 3. UC04 - Visualizar Histórico
+## 3. UC05 - Visualizar Histórico
 ### 1.1 Descrição
 O seguinte caso de uso consiste na organização, na forma de lista, do histórico de atendimentos realizados por um atendente.
 
