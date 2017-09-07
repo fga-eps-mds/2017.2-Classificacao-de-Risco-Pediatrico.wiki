@@ -6,6 +6,8 @@
 |23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
 | 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
 | 29/08/2017 | 1.3 | Revisão dos tópicos:3; 4.1, 4.2, 4.3; 6.2; | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 04/09/2017 | 1.4 | Revisão dos tópicos: 4; | Lucas Gomes, Paulo; |
+| 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3; | Bruno Dantas, João Vitor |
 
                                                                                             
 # Sumário
@@ -102,7 +104,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 | Atores | Descrição |
 |---|---|
 | Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
-| Atendente| Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco. |
+| Atendente| Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco, e em casos emergenciais cadastrar pacientes e gerir fila de atendimento. |
+| Funcionário| Será responsável pelo cadastro dos pacientes e pela gestão da fila de atendimento. |
 
 ### 4.2 Diagrama de Casos de Uso
 
@@ -117,6 +120,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 | UC01: Manter Usuário | Criação, atualização e exclusão de contas do usuário por parte do administrador |
 | UC02: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
 | UC03: Permitir ao Usuário a análise Estatística dos Prognósticos| Organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas |
+| UC04: Visualizar Estatísticas de Prognósticos | Permitir ao Usuário a análise estatística dos prognósticos |
+| UC05: Visualizar o Histórico de Prognósticos | Permitir ao Usuário a visualização dos históricos dos prognósticos |
 
 ## 5. Visão Lógica
 
