@@ -43,7 +43,7 @@
 ### 1.4 Referências
 
 <p align="justify">Este documento faz referência aos seguintes links e/ou documentos:</p>
-* Templates documento de arquitetura:
+Templates documento de arquitetura:
 -  [1 - Template Documento de Arquitetura - DroidMetronome](https://github.com/DroidFoundry/DroidMetronome/wiki/TEMPLATE-Documento-de-Arquitetura-de-Software)
 -  [2 - Templete Documento de Arquitetura UFPR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm#1.3%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Definitions,%20Acronyms%20and%20Abbreviations)
 
