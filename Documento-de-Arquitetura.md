@@ -110,7 +110,7 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ### 4.2 Diagrama de Casos de Uso
 
-![usecase diagram 1](https://user-images.githubusercontent.com/22121504/29851036-332b08a2-8d08-11e7-8255-187072ab4859.png)
+![diagrama de casos de uso crp](https://user-images.githubusercontent.com/22121504/30142617-3486cdc0-9358-11e7-87f4-9b03df7c951b.png)
 
 <p align="justify"><strong>Imagem 2 -</strong> Diagrama dos Casos de Uso.
 
@@ -129,7 +129,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 ### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ### 5.1.1 Classe
-![Diagrama de Classe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/images/class_diagram.png)
+
+![diagrama de classes crp](https://user-images.githubusercontent.com/22121504/30142646-5a3f16b2-9358-11e7-9d62-d8a48ae480e7.png)
 
 ## 6. Visão de Implementação
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>
