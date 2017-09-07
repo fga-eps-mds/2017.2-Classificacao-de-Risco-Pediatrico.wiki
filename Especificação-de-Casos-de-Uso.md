@@ -9,7 +9,7 @@
 |  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
 |  31/08/2017  | 0.6 | Adição do caso de uso UC04 e modificações dos tópicos: UC02 e UC03 | Diego Resende, Marco Kuroiva, Paulo Victor, Victor Alves |
 |  04/09/2017  | 0.7 | Inclusão do novo caso de uso (UC02) e revisão dos tópicos. | Diego Resende, Lucas Gomes, Paulo Victor |
-|  31/08/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Victor, Bruno Dantas, Victor Alves |
+|  05/09/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Victor, Bruno Dantas, Victor Alves |
 
 ## 1. UC01 - Manter Usuário
 ### 1.1 Descrição
