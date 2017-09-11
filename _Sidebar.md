@@ -93,7 +93,7 @@
       <li>Gerenciamento de Risco</li>
   <h3>MDS</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
-      <li>Documento de arquitetura</li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
       <li>Protótipo de baixa fidelidade</li>
       <li>Protótipo de alta fidelidade</li>
     </ul>
