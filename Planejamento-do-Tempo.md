@@ -8,6 +8,8 @@
 ## Sumário
 
 ## 1- Objetivo
+O plano de gerenciamento do tempo tem como objetivo estabelecer um guia de quando as atividades do projeto serão executadas e como estimar a duração e recursos das mesmas. De acordo com o PMBOK, o gerenciamento do tempo é determinado por uma série de processos. Estes geram artefatos que auxiliam o gerenciamento do projeto e possibilitam o controle e monitoramento das atividades.
+
 ## 2- Processo de Gerenciamento de Tempo
 ### 2.1 - Planejar o Gerenciamento do cronograma
 ### 2.2 - Definição atividades
