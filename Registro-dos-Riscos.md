@@ -8,21 +8,31 @@
 |01 de setembro de 2017|0.4|Definição do SWOT, planos de ação e EAR|Marco Kuroiva|
 |02 de setembro de 2017|0.5|Redefinição do EAR|Marco Kuroiva|
 |03 de setembro de 2017|0.6|Análise quantitativa e qualitativa dos riscos|Marco Kuroiva|
+|13 de setembro de 2017|0.7|Atualização do template e correções|Marco Kuroiva|
 
 
 ## Sumário
+[1 - Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Risco/_edit#1---objetivo)
+
+[2 - Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Risco/_edit#2---pap%C3%A9is-e-responsabilidades)
+
+
 
 ## 1 - Objetivo
 
 Este documento tem como objetivo identificar os riscos que possam ameaçar o andamento do projeto. Para se obter uma visão mais ampla desses riscos, eles são classificados tanto qualitativamente quanto quantitativamente. Após uma análise mais profunda dos riscos, é possível definir estratégias e ações para cada risco. Desta forma, este documento visa a preparação da equipe para tais eventualidades, sendo elas positivas ou negativas.
 
 
-## 2 - Processo de Gerenciamento de Risco
+## 2 - Papéis e Responsabilidades
+
+
+
 ## 3 - Identificar Riscos
 
 Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a coleta de informações, como Brainstorming, Técnica Delphi, Entrevistas e Análise da causa principal. Destas, foram utilizadas:
 * **Brainstorming:** A ideia do brainstorming é de reunir a equipe do projeto em uma sessão e aproveitar os vários pontos de vista do projeto para se obter uma lista de riscos.
 * **Análise da causa principal:** Ao realizar esta análise e identificar a causa principal de um risco, é possível identificar mais facilmente ações preventivas e de mitigação.
+* **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.
 
 ### 3.1 - Riscos Negativos
 
@@ -59,10 +69,7 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 
 ![Diagrama EAR](images/EAR.png)
 
-### 4.2 - Descrição do EAR
-
-
-### 4.3 - Análise Qualitativa dos riscos negativos
+### 4.2 - Análise Qualitativa dos riscos negativos
 
 | Risco| Descrição | Categoria do EAR | Subcategoria do EAR |
 |:----:|:---------:|:----------------:|:-------------------:|
@@ -80,7 +87,7 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 |RN12|Não fornecimento de dados por parte do cliente|Externo|Cliente|
 |RN13|Falta de disponibilidade do cliente|Externo|Cliente|
 
-### 4.4 - Análise Qualitativa dos riscos positivos
+### 4.3 - Análise Qualitativa dos riscos positivos
 
 | Risco| Descrição | Categoria do EAR | Subcategoria do EAR |
 |:----:|:---------:|:----------------:|:-------------------:|
@@ -90,7 +97,7 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 |RP4|Alta disponibilidade do cliente|Externo|Cliente|
 |RP5|O software despertar interesse de terceiros|Externo|Mercado|
 
-## 5- Análise Quantitativa
+## 5 - Análise Quantitativa
 
 Esta análise visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível traçar uma matriz, onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado.
 
@@ -124,7 +131,9 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 
 ![Tabela de prioridade](images/tabela_prioridade.png)
 
-### 5.4 - Análise quantitativa dos riscos negativos
+## 6 - Análise Qualitativa
+
+### 6.1 - Análise qualitativa dos riscos negativos
 
 |Risco|Descrição|Probabilidade|Impacto|Prioridade|
 |:---:|:-------:|:-----------:|:-----:|:--------:|
@@ -143,7 +152,7 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RN13|Falta de disponibilidade do cliente|Baixa|Muito Alto||
 
 
-### 5.5 - Análise quantitativa dos riscos positivos
+### 6.2 - Análise qualitativa dos riscos positivos
 
 |Risco|Descrição|Probabilidade|Impacto|Prioridade|
 |:---:|:-------:|:-----------:|:-----:|:--------:|
@@ -154,9 +163,9 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RP5|O software despertar interesse de terceiros|Baixa|Baixo||
 
 
-## 6 - Planejar Respostas aos Riscos
+## 7 - Planejar Respostas aos Riscos
 
-### 6.1 - Respostas aos riscos negativos
+### 7.1 - Respostas aos riscos negativos
 
 |Risco|Descrição|Estraégia|Plano de Resposta|
 |:---:|:-------:|:-------:|:---------------:|
@@ -175,7 +184,7 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RN13|Falta de disponibilidade do cliente|Aceitar|-|
 
 
-### 6.2 - Respostas ao riscos positivos
+### 7.2 - Respostas ao riscos positivos
 
 |Risco|Descrição|Estratégia|Plano de Respostas|
 |:---:|:-------:|:--------:|:----------------:|
@@ -185,6 +194,6 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RP4|Alta disponibilidade do cliente|Explorar|Realizar reuniões e validações sempre que possível|
 |RP5|O software despertar interesse de terceiros|Explorar|Avaliar novas possibilidades para o projeto|
 
-## 8- Referências
+## 8 - Referências
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
