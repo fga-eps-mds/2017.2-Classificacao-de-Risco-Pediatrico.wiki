@@ -52,7 +52,7 @@
       <li> 
          <details><summary>Risco</summary> 
             <ul>
-               <li><a href="">Plano de Gerenciamento de Riscos</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Riscos</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos">Registro dos Riscos</a></li>
             </ul>
          </details>
