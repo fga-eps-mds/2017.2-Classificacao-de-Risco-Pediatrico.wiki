@@ -40,7 +40,7 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 Uma das ferramentas para agrupar as possíveis causas de riscos que o PMBOK recomenda é a Estrutura Analítica de Riscos (EAR). Trata-se de uma árvore que possui uma hierarquia com categorias e subcategorias que ajuda a equipe a considerar a fonte do risco para poder tratá-lo adequadamente. Cada projeto pode ter a sua própria EAR, que considere as características específicas da organização.
 Para o atual projeto, foi definida a seguinte EAR:
 
-![EAR](images/EAR)
+![EAR](images/EAR.png)
 
 ## 4 - Registro-dos-Riscos
 
