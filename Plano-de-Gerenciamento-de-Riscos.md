@@ -1,0 +1,131 @@
+## Histórico de Versões
+
+|    Data    |  Versão |        Descrição       |        Autores          |
+|:----------:|:-------:|:----------------------:|:-----------------------:|
+|31 de agosto de 2017| 0.1| Definição de Template| Thiago Lima|
+|13 de setembro de 2017|1.0|Primeira versão do documento|Marco Kuroiva|
+
+
+## Sumário
+
+
+
+## 1 - Introdução
+
+Este documento visa estabelecer o processo do qual será utilizado para conduzir as atividades de gerenciamento de risco do projeto. Para isso, será definido um conjunto de técnicas e de identificação de risco, a forma com que os riscos serão categorizados e sub categorizados, as ferramentas utilizadas para realizar análises quantitativa e qualitativa de cada risco, como o planejamento de respostas será feito, entre outras atividades.
+
+## 2 - Gerenciamento dos Riscos do Projeto
+
+O Gerenciamento dos Riscos é parte fundamental de um projeto de Software. Nele, estão incluídas atividades como processos de planejamento, identificação, análise, planejamento de respostas e controle de riscos. para a definição e realização dessas atividades, será utilizado como guia o Project Management Body of Knowledge (PMBOK).
+
+### 2.1 - Metodologia
+
+Este projeto se baseia no guia PMBOK e abordará algumas de suas técnicas e práticas que serão aplicadas pelas equipes de Gestão de Portfólios e Projetos de Software (GPP) e Métodos de Desenvolvimento de Software (MDS).
+
+### 2.2 - Responsabilidades
+
+Como os riscos devem ser monitorados e controlados, para garantir que cada risco receba atenção adequada, devem ser definidos responsáveis para cada um.
+Os responsáveis devem ser da equipe de gerenciamento (GPP) e seguir o plano de ação definido no Plano de Gerenciamento de Risco.
+
+## 3 - Identificação dos Riscos
+
+Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a coleta de informações, como Brainstorming, Técnica Delphi, SWOT, Entrevistas e Análise da causa principal. Destas, foram utilizadas:
+* **Brainstorming:** A ideia do brainstorming é de reunir a equipe do projeto em uma sessão e aproveitar os vários pontos de vista do projeto para se obter uma lista de riscos.
+* **Análise da causa principal:** Ao realizar esta análise e identificar a causa principal de um risco, é possível identificar mais facilmente ações preventivas e de mitigação.
+* **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.
+
+
+### 3.1 - Categorização dos Riscos
+
+Uma das ferramentas para agrupar as possíveis causas de riscos que o PMBOK recomenda é a Estrutura Analítica de Riscos (EAR). Trata-se de uma árvore que possui uma hierarquia com categorias e subcategorias que ajuda a equipe a considerar a fonte do risco para poder tratá-lo adequadamente. Cada projeto pode ter a sua própria EAR, que considere as características específicas da organização.
+Para o atual projeto, foi definida a seguinte EAR:
+
+![EAR](images/EAR)
+
+## 4 - Registro-dos-Riscos
+
+Os riscos são organizados em 2 grandes grupos: **positivos** e **negativos**, desta forma, a equipe se torna capaz de visualizar e se preparar tanto para as ameaças quanto para as oportunidades do projeto.
+
+### 4.1 - Documentação dos Riscos
+
+A os riscos identificados devem ser organizados, no primeiro momento, em uma tabela com as colunas:
+
+|Risco|Descrição|Impacto|
+|:---:|:-------:|:-----:|
+
+Na coluna “Riscos”, deve-se identificar o risco com o prefixo “RP”, para riscos positivos ou “RN” para riscos negativos, seguido do seu número; na coluna “Descrição”, uma breve explicação sobre o risco e em “Impacto”, identificar as consequências provocadas pela concretização deste risco.
+
+## 5 - Análise Qualitativa dos Riscos
+
+De acordo com o PMBOK, a análise qualitativa dos riscos é “o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto”.
+Para a realização desta análise, o PMBOK apresenta a matriz de probabilidade e impacto, que visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível definir a matriz onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado. Observe nas tabelas abaixo, como esses dados devem ser representados:
+
+### 5.1 - Probabilidade
+
+|Classificação da probabilidade|Intervalo|Representação na matriz|
+|:---:|:---:|:---:|
+|Muito baixa|Menor que 20%|1|
+|Baixa|Entre 21% e 40%|2|
+|Média|Entre 41% a 60%|3|
+|Alta|Entre 61% e 80%|4|
+|Muito Alta|Acima de 80%|5|
+
+### 5.2 - Impacto
+
+|Classificação do Impacto|Representação na matriz|
+|:---:|:---:|
+|Muito baixa|1|
+|Baixa|2|
+|Média|3|
+|Alta|4|
+|Muito Alta|5|
+
+### 5.3 - Prioridade
+
+A tabela abaixo, é uma matriz que define a prioridade de um determinado risco, baseando-se no cálculo de Probabilidade x Impacto.
+
+![Tabela prob x impact](images/tabela_prob_impact.png)
+
+A partir dos índices de Prioridade definidos acima, classificamos da seguinte forma:
+
+![Tabela de prioridade](images/tabela_prioridade.png)
+
+## 6 - Análise Quantitativa dos Riscos
+
+De acordo com o PMBOK, “realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto”. As informações quantitativas obtidas a partir dessa análise corroboram com a tomada de decisões e planos de ação de cada risco identificado.
+No atual projeto, a análise quantitativa apresentará como saídas a atualização da:
+Análise probabilística do projeto: Algumas estimativas são feitas e os custos e cronograma passam por uma reavaliação, de modo que, uma reserva de contingência deve ser definida. No projeto atual, a reserva de custo representará 15% do orçamento.
+Lista priorizada de riscos quantificados: Esta lista inclui os riscos que apresentam maior ameaça ou maior oportunidade para o projeto.
+
+## 7 - Planejamento de Respostas aos Riscos
+
+Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações.
+O PMBOK apresenta quatro estratégias para os riscos negativos:
+
+**Prevenir:** A prevenção de riscos é uma estratégia de resposta ao risco em que a equipe do projeto age para eliminar a ameaça ou proteger o projeto contra o seu impacto. Ela envolve a alteração do plano de gerenciamento do projeto para eliminar totalmente a ameaça.
+
+**Transferir:** Transferir o risco simplesmente passa a responsabilidade de gerenciamento para outra parte, mas não o elimina.
+
+**Mitigar:** Mitigação de riscos é uma estratégia de resposta ao risco em que a equipe do projeto age para reduzir a probabilidade de ocorrência, ou impacto do risco.
+
+**Aceitar:** A aceitação de risco é uma estratégia de resposta pela qual a equipe do projeto decide reconhecer a existência do risco e não agir.Essa estratégia indica que a equipe do projeto decidiu não alterar o plano de gerenciamento do projeto para lidar com um risco, ou não conseguiu identificar outra estratégia de resposta adequada.
+
+Existem também quatro outras estratégias para os riscos positivos:
+
+**Explorar:** A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada.
+
+**Melhorar:** A estratégia melhorar é usada para aumentar a probabilidade e/ou os impactos positivos de uma oportunidade.
+
+**Compartilhar:** Compartilhar um risco positivo envolve a alocação integral ou parcial da responsabilidade da oportunidade a um terceiro que tenha mais capacidade de explorar a oportunidade para benefício do projeto.
+
+**Aceitar:** Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
+
+
+## 8 - Controle dos Riscos
+
+Segundo o PMBOK, controlar os riscos é o processo de implementação de planos de respostas aos riscos, acompanhamento dos riscos identificados, monitoramento dos riscos residuais, identificação de novos riscos e avaliação da eficácia do processo de riscos durante todo o projeto.
+Durante o projeto, o riscos se encontrarão sob constante reavaliação e para a realização de um controle efetivo, a equipe estará sujeita a reuniões periódicas, execução do plano de comunicação, do plano de qualidade, monitoramento do EVM, entre outros. Desta forma, a equipe de Gerência estará sempre ciente dos custos, do andamento do projeto e da qualidade do produto, para que, caso haja necessidade, um plano de ação possa ser tomado em relação à algum risco.
+
+## 9 - Referências
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
