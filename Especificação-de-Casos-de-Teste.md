@@ -7,6 +7,20 @@
 | 08/09/2017 | 0.3 | Adição dos TC-UC03, TC-UC04 e TC-UC05 | Bruno Dantas, Paulo Vitor, Victor Alves |
 | 09/09/2017 | 0.4 | Revisão do documento | Victor Alves |
 
+
+# Sumário
+
+[1. TC-UC01 - Manter Usuário](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste/_edit#tc-uc01---manter-usu%C3%A1rio)
+
+[2. TC-UC02 - Manter Paciente](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste/_edit#tc-uc02---manter-paciente)
+
+[3. TC-UC03 - Classificar o Paciente com Nível de Gravidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste/_edit#tc-uc03---classificar-paciente-com-n%C3%ADvel-de-gravidade)
+
+[4. TC-UC04 - Visualizar Estatísticas de Prognósticos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste/_edit#tc-uc04---visualizar-estat%C3%ADsticas-de-progn%C3%B3sticos)
+
+[5. TC-UC05 - Visualizar o Histórico de Prognósticos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste/_edit#tc-uc05---visualizar-o-hist%C3%B3rico-de-progn%C3%B3stico)
+
+
 ## TC-UC01 - Manter Usuário
 
 ### Suíte de Teste de Cadastro
@@ -766,9 +780,9 @@
 </li>
 </ul>
 
-##TC-UC04 - Visualizar Estatísticas de Prognósticos
+## TC-UC04 - Visualizar Estatísticas de Prognósticos
 
-##Suíte de Teste de Estatísticas
+## Suíte de Teste de Estatísticas
  
 ### TC01 - Aba “Estatísticas” 
 
@@ -788,15 +802,6 @@
 <li><strong> Dados necessários:</strong>Tipo de dado selecionado.
 </li>
 </ul>
- 
-### TC03 - Seleção Específica de Gráfico/Tabela 
-
-<ul>
-<li><strong> Descrição: </strong></li>
-<li><strong> Pré-condições: </strong></li>
-<li><strong> Pós-condições: </strong></li>
-<li><strong> Dados necessários:</strong></li>
-</ul>
   
 ### TC03 - Seleção Específica de Gráfico/Tabela 
 
@@ -806,26 +811,8 @@
 <li><strong> Pós-condições: </strong>O administrador se encontra na página de detalhes sobre o gráfico/tabela escolhido.</li>
 <li><strong> Dados necessários:</strong>Tipo de dado e gráfico/tabela selecionados.</li>
 </ul>
-  
-### TC03 - Seleção Específica de Gráfico/Tabela 
 
-<ul>
-<li><strong> Descrição: </strong></li>
-<li><strong> Pré-condições: </strong></li>
-<li><strong> Pós-condições: </strong></li>
-<li><strong> Dados necessários:</strong></li>
-</ul>
-  
 ### TC04 - Filtro por Período de Tempo 
-
-<ul>
-<li><strong> Descrição: </strong></li>
-<li><strong> Pré-condições: </strong></li>
-<li><strong> Pós-condições: </strong></li>
-<li><strong> Dados necessários:</strong></li>
-</ul>
-  
-### TC03 - Seleção Específica de Gráfico/Tabela 
 
 <ul>
 <li><strong> Descrição: </strong>Esse caso de teste verifica se as caixas de data de início e data de término respondem corretamente ao preenchimento, modificando a página de estatísticas conforme os valores de datas preenchidos.</li>
