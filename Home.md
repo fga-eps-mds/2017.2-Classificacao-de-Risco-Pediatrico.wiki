@@ -9,12 +9,13 @@ Membros da equipe de MDS:
 
 |                                   |  Matrícula |        GitHub       |           E-mail           |
 |:---------------------------------:|:----------:|:-------------------:|:--------------------------:|
-|      Lucas Oliveira      | 15/0137184 |       LGomees       |   lucasgomesjk@gmail.com   |
-| Wellingthon Lima         | 15/0152183 |      wdresende      |     wdresende@gmail.com    |
-|     João Vitor           | 15/0132590 |      joaovitor3     |    joaovytor0@gmail.com    |
-|        Martha Dantas     | 14/0154671 |       MarthaDs      |    marthadntas@gmail.com   |
 |       Bruno Dantas       | 15/0120371 | BrunoOliveiraDantas | oliveiradantas96@gmail.com |
-|        Victor Gomide     | 15/0150741 |  victoralvesgomide  |   victoragomide@gmail.com  |
+|        João Vitor        | 15/0132590 |     joaovitor3      |    joaovytor0@gmail.com    |
+|      Lucas Oliveira      | 15/0137184 |       LGomees       |   lucasgomesjk@gmail.com   |
+|      Martha Dantas       | 14/0154671 |      MarthaDs       |    marthadntas@gmail.com   |
+|    Paulo Victor Lopes    | 16/0016428 |      Poulvilho      | pv.paulovictor.vp@gmail.com|
+|      Victor Gomide       | 15/0150741 |  victoralvesgomide  |   victoragomide@gmail.com  |
+|     Wellingthon Lima     | 15/0152183 |      wdresende      |     wdresende@gmail.com    |
 
 Membros da equipe de GPP:
 
