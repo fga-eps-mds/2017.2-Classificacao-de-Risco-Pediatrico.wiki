@@ -6,6 +6,9 @@ De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível
 ![](images/decomposicaoAtividades.png)
 [Clique aqui para ampliar](images/decomposicaoAtividades.png)
 
+![](images/atividadesComHoras.png)
+[Clique aqui para ampliar](images/atividadesComHoras.png)
+
 
 |    Código    |  Atividade | 
 |:----------:|:------------:|
