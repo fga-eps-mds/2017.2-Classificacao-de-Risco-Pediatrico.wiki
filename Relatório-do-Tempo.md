@@ -3,6 +3,10 @@
 
 De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível decompor os pacotes de trabalho da EAP em componentes menores que são as atividades.
 
+![](images/decomposicaoAtividades.png)
+[Clique aqui para ampliar](images/decomposicaoAtividades.png)
+
+
 |    Código    |  Atividade | 
 |:----------:|:------------:|
 | 1.0	| Classificação de Risco pediátrico|
