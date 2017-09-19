@@ -1,5 +1,5 @@
 
-[![Logo](https://imgur.com/a/ptN4A)](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki)
+![Logo](https://imgur.com/a/ptN4A.jpg)
 ### Projeto
 ***
 
