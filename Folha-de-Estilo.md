@@ -39,7 +39,7 @@ O nível de recuo deve ser de apenas quatros espaços em vez do TAB. Esse é o p
 No python aspas simples e duplas são as mesmas coisas. Porém por padrão serão utilizadas aspas duplas em todas strings.
 
 ### 4.2 Espaços em brancos em expressões e condições
-#### Dentro de de parênteses, colchetes e chaves
+#### 4.2.1 Dentro de de parênteses, colchetes e chaves
 
 ##### Exemplo Bom:
 ```ruby
@@ -51,7 +51,7 @@ spam(ham[1], {eggs: 2})
 spam( ham[ 1 ], { eggs: 2 } )
 ```
 
-#### Entre uma vírgula e fechamento de parêntese
+#### 4.2.2 Entre uma vírgula e fechamento de parêntese
 
 ##### Exemplo Bom:
 ```ruby
@@ -61,18 +61,18 @@ foo = (0,)
 ```ruby
 bar = (0, )
 ```
-#### Imediatamente antes de vírgula, ponto vírgula e dois pontos
+#### 4.2.3 Imediatamente antes de vírgula, ponto vírgula e dois pontos
 
 ##### Exemplo Bom:
 ```ruby
 if x == 4: print x, y; x, y = y, x
 ```
-#### Exemplo Ruim:
+##### Exemplo Ruim:
 ```ruby
 if x == 4 : print x , y ; x , y = y , x
 ```
 
-#### Imediatamente antes de abertura de parênteses que inicia lista de argumentos de uma chamada de função 
+#### 4.2.4 Imediatamente antes de abertura de parênteses que inicia lista de argumentos de uma chamada de função 
 
 ##### Exemplo Bom: 
 ```ruby
@@ -82,18 +82,18 @@ spam(1)
 ```ruby
 spam (1)
 ```
-#### Imediatamente antes da abertura de chaves que iniciam indexamento 
+#### 4.2.5 Imediatamente antes da abertura de chaves que iniciam indexamento 
 
 ##### Exemplo Bom: 
 ```ruby
 dct[‘key’] = lst[index]
 ```
 
-Exemplo Ruim:
+##### Exemplo Ruim:
 ```ruby
 dct [‘key’] = lst [index]
 ```
-#### Mais de um espaço em atribuições ou operações  
+#### 4.2.6 Mais de um espaço em atribuições ou operações  
 
 ##### Exemplo Bom: 
 ```ruby
@@ -106,7 +106,7 @@ x       = 1
 long_variable      = 3
 ```
 
-#### Utilizar um espaço em branco para os seguintes operadores (=, +, -,  <, >, +=, -=, !=,  >=, <=, *, and, or, not in, is, is not) e sem espaço em branco quando o operador realizar uma conta como no exemplo abaixo
+#### 4.2.7 Utilizar um espaço em branco para os seguintes operadores (=, +, -,  <, >, +=, -=, !=,  >=, <=, *, and, or, not in, is, is not) e sem espaço em branco quando o operador realizar uma conta como no exemplo abaixo
 
 ##### Exemplo Bom: 
 ```ruby
@@ -125,7 +125,7 @@ hypot2=x * x+y * y
 c=(a + b)*(a - b)
 ```
 
-#### Não utilizar espaço em branco entre (=) quando indicado para atribuir palavra chave
+#### 4.2.8 Não utilizar espaço em branco entre (=) quando indicado para atribuir palavra chave
 
 ##### Exemplo Bom: 
 ```ruby
@@ -138,7 +138,7 @@ def complex(real, img=0.0):
 def complex(real, img = 0.0):
 	return magic(r = real, i = imag)
 ```
-#### Assinaturas de métodos devem seguir as mesmas regras de espaços para vírgulas 
+#### 4.2.9 Assinaturas de métodos devem seguir as mesmas regras de espaços para vírgulas 
 ```ruby
 def munge(input: AnyStr): ...
 def munge() -> AnyStr: ...
@@ -156,7 +156,7 @@ def munge()->AnyStr: …
 ```
 
 ### 4.3 Condições
-#### Múltiplas condições não devem ser em apenas uma linha
+#### 4.3.1 Múltiplas condições não devem ser em apenas uma linha
 ##### Exemplo Bom: 
 ```ruby
 if foo == 'blah':
@@ -227,9 +227,9 @@ another comment line
 
 ## 7. Nomenclatura
 
-### Todas as variáveis do projeto devem ser em inglês.
-### Os nomes das classes devem seguir o CamelCase.
-### O snake_case devem ser utilizados como:
+#### 7.1 Todas as variáveis do projeto devem ser em inglês.
+#### 7.2 Os nomes das classes devem seguir o CamelCase.
+#### 7.3 O snake_case devem ser utilizados como:
 <ul>
 <li>símbolos</li>
 <li>métodos</li>
@@ -238,12 +238,12 @@ another comment line
 <li>nomes de diretórios</li>
 </ul>
 
-### Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
-### Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
+#### 7.4 Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
+#### 7.5 Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
 
 ## 8. Referências
-#### Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.
-#### Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
+Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.
+Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
 
 
 
