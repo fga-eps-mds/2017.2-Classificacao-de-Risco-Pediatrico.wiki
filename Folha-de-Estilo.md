@@ -8,12 +8,14 @@
                                                                                             
 # Sumário
 
-[1. Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)<br /><br />
-[2. Como deve ser feito](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
-[3. Identação e Espaçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#3-metas-de-arquitetura)<br /><br />
-[4. Sintaxe](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#4-vis%C3%A3o-de-casos-de-uso)<br /><br />
-[5. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)<br /><br />
-[6. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)<br /><br />
+[1. Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#1-objetivo)<br /><br />
+[2. Como deve ser feito](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#2-como-deve-ser-feito)<br /><br />
+[3. Identação e Espaçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#3-indenta%C3%A7%C3%A3o-e-espa%C3%A7amento)<br /><br />
+[4. Sintaxe](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#4-sintaxe)<br /><br />
+[5. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5importa%C3%A7%C3%B5es)<br /><br />
+[6. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#6-coment%C3%A1rios)<br /><br />
+[7. Nomenclatura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#7-nomenclatura)<br /><br />
+[8. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#8-refer%C3%AAncias)<br /><br />
 
 
 
@@ -242,7 +244,7 @@ another comment line
 #### 7.5 Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
 
 ## 8. Referências
-Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.
+Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.<br />
 Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
 
 
