@@ -3,9 +3,8 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
-|31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
+|02 de setembro de 2017| 0.2| Definição do Plano| Thiago Lima|
 |19 de setembro de 2017| 0.3| Adicionando referência| Thiago Lima|
-| ||  |  |
 
 ## Sumário
 
