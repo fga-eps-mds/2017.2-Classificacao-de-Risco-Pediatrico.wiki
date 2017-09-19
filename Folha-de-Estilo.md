@@ -3,7 +3,7 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | :---: | :---: | :---: | :---: |
 | 14/09/2017 | 0.1 | Abertura do documento | Diego Resende, João Vitor, Lucas Gomes, Victor Alves |
-| 18/09/2017 | 0.2 | | Bruno Dantas, João Vitor, Paulo Victor |
+| 18/09/2017 | 0.2 | Desenvolvimento dos tópicos | Bruno Dantas, João Vitor, Paulo Victor |
 
                                                                                             
 # Sumário
