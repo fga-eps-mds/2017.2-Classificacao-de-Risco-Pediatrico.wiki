@@ -66,47 +66,47 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 
 ## Importações 
 
-### Importações sempre devem ser feitas em linhas separadas.
-#### Exemplo Bom:
+#### Importações sempre devem ser feitas em linhas separadas.
+##### Exemplo Bom:
 >import os
 >import sys
 
-#### Exemplo Ruim:
+##### Exemplo Ruim:
 >import os,sys
 
-#### Sem problemas dessa forma:
+##### Sem problemas dessa forma:
 >from subprocess import Popen, PIPE
 
 ## Comentários
 
-### Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
+#### Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
 
-#Exemplo Bom
+##### Exemplo Bom
 
 ># I'm a long comment, you should've notice that my lenght is being
 ># Greater quickly.
 
-#### Exemplo Ruim
+##### Exemplo Ruim
 ># i'm a long comment, you should've notice that my lenght is being
 ># greater quickly
 
 
 
-### Os comentários deve ser escritos em inglês.
+#### Os comentários deve ser escritos em inglês.
 
-### Use comentários de bloco em vez de comentários de linha.
+#### Use comentários de bloco em vez de comentários de linha.
 
-#### Exemplo Bom:
+##### Exemplo Bom:
 ># Aaaaa.
 ># Comment line.
 ># Another comment line.
 
 
-#### Exemplo Ruim:
+##### Exemplo Ruim:
 >"""
-comment line
-another comment line
-"""<
+>comment line
+>another comment line
+>"""
 
 
 
