@@ -46,62 +46,64 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 spam(ham[1], {eggs: 2})
 ```
 ##### Exemplo Ruim: 
-'''ruby
+
+```ruby
 spam( ham[ 1 ], { eggs: 2 } )
-'''
+```
+
 #### Entre uma vírgula e fechamento de parêntese
 
 ##### Exemplo Bom:
-'''ruby
+```ruby
 foo = (0,)
-'''
+```
 ##### Exemplo Ruim:
-'''ruby
+```ruby
 bar = (0, )
-'''
+```
 #### Imediatamente antes de vírgula, ponto vírgula e dois pontos
 
 ##### Exemplo Bom:
-'''ruby
+```ruby
 if x == 4: print x, y; x, y = y, x
-'''
+```
 #### Exemplo Ruim:
-'''ruby
+```ruby
 if x == 4 : print x , y ; x , y = y , x
-'''
+```
 
 ## Importações 
 
 #### Importações sempre devem ser feitas em linhas separadas.
 ##### Exemplo Bom:
-'''ruby
+```ruby
 import os
 import sys
-'''
+```
 ##### Exemplo Ruim:
-'''ruby
+```ruby
 import os,sys
-'''
+```
 
 ##### Sem problemas dessa forma:
-'''ruby 
+```ruby
 from subprocess import Popen, PIPE
-'''
+```
 
 ## Comentários
 
 #### Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
 
 ##### Exemplo Bom
-'''ruby
+```ruby
 # I'm a long comment, you should've notice that my lenght is being
 # Greater quickly.
-'''
+```
 ##### Exemplo Ruim
-'''ruby
+```ruby
 # i'm a long comment, you should've notice that my lenght is being
 # greater quickly
-'''
+```
 
 
 #### Os comentários deve ser escritos em inglês.
@@ -109,19 +111,19 @@ from subprocess import Popen, PIPE
 #### Use comentários de bloco em vez de comentários de linha.
 
 ##### Exemplo Bom:
-'''ruby
+```ruby
 # Aaaaa.
 # Comment line.
 # Another comment line.
-'''
+```
 
 ##### Exemplo Ruim:
-'''ruby
+```ruby
 """
 comment line
 another comment line
 """
-'''
+```
 
 
 
