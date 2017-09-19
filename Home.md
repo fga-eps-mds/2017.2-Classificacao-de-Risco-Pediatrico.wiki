@@ -1,4 +1,4 @@
-![Bebe vestido de médico](http://i.imgur.com/jsz9Ys4.jpg)
+![logocrp](https://user-images.githubusercontent.com/18038966/30608197-f9852cb2-9d4d-11e7-9723-a2da776a16c7.png)
 
 <p align="justify">
 Wiki das matérias <b>Métodos de Desenvolvimento de Software</b> (MDS) e <b>Gestão de Portfólios e Projetos de Software</b> (GPP) da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo 04 - 2017/2
