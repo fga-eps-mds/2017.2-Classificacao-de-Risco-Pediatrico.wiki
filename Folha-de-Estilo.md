@@ -42,9 +42,9 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 #### Dentro de de parênteses, colchetes e chaves
 
 ##### Exemplo Bom:
-'''ruby
+```ruby
 spam(ham[1], {eggs: 2})
-'''
+```
 ##### Exemplo Ruim: 
 '''ruby
 spam( ham[ 1 ], { eggs: 2 } )
