@@ -1,5 +1,5 @@
 
-![logocrp](https://user-images.githubusercontent.com/18038966/30607076-3e0f7bb6-9d4a-11e7-8e49-ede0111ae6ec.png)
+![logocrp](https://user-images.githubusercontent.com/18038966/30608197-f9852cb2-9d4d-11e7-9723-a2da776a16c7.png)
 ### Projeto
 ***
 
