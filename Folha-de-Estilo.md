@@ -42,54 +42,66 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 #### Dentro de de parênteses, colchetes e chaves
 
 ##### Exemplo Bom:
->spam(ham[1], {eggs: 2})
-
+'''ruby
+spam(ham[1], {eggs: 2})
+'''
 ##### Exemplo Ruim: 
->spam( ham[ 1 ], { eggs: 2 } )
-
+'''ruby
+spam( ham[ 1 ], { eggs: 2 } )
+'''
 #### Entre uma vírgula e fechamento de parêntese
 
 ##### Exemplo Bom:
->foo = (0,)
-
+'''ruby
+foo = (0,)
+'''
 ##### Exemplo Ruim:
->bar = (0, )
-
+'''ruby
+bar = (0, )
+'''
 #### Imediatamente antes de vírgula, ponto vírgula e dois pontos
 
 ##### Exemplo Bom:
->if x == 4: print x, y; x, y = y, x
-
+'''ruby
+if x == 4: print x, y; x, y = y, x
+'''
 #### Exemplo Ruim:
->if x == 4 : print x , y ; x , y = y , x
-
+'''ruby
+if x == 4 : print x , y ; x , y = y , x
+'''
 
 ## Importações 
 
 #### Importações sempre devem ser feitas em linhas separadas.
 ##### Exemplo Bom:
->import os
->import sys
-
+'''ruby
+import os
+import sys
+'''
 ##### Exemplo Ruim:
->import os,sys
+'''ruby
+import os,sys
+'''
 
 ##### Sem problemas dessa forma:
->from subprocess import Popen, PIPE
+'''ruby 
+from subprocess import Popen, PIPE
+'''
 
 ## Comentários
 
 #### Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
 
 ##### Exemplo Bom
-
-># I'm a long comment, you should've notice that my lenght is being
-># Greater quickly.
-
+'''ruby
+# I'm a long comment, you should've notice that my lenght is being
+# Greater quickly.
+'''
 ##### Exemplo Ruim
-># i'm a long comment, you should've notice that my lenght is being
-># greater quickly
-
+'''ruby
+# i'm a long comment, you should've notice that my lenght is being
+# greater quickly
+'''
 
 
 #### Os comentários deve ser escritos em inglês.
@@ -97,16 +109,19 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 #### Use comentários de bloco em vez de comentários de linha.
 
 ##### Exemplo Bom:
-># Aaaaa.
-># Comment line.
-># Another comment line.
-
+'''ruby
+# Aaaaa.
+# Comment line.
+# Another comment line.
+'''
 
 ##### Exemplo Ruim:
->"""
->comment line
->another comment line
->"""
+'''ruby
+"""
+comment line
+another comment line
+"""
+'''
 
 
 
