@@ -3,6 +3,8 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
+|31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
+|19 de setembro de 2017| 0.3| Adicionando referência| Thiago Lima|
 | ||  |  |
 
 ## Sumário
@@ -11,8 +13,13 @@
 O plano de gerenciamento do tempo tem como objetivo estabelecer um guia de quando as atividades do projeto serão executadas e como estimar a duração e recursos das mesmas. De acordo com o PMBOK, o gerenciamento do tempo é determinado por uma série de processos. Estes geram artefatos que auxiliam o gerenciamento do projeto e possibilitam o controle e monitoramento das atividades.
 
 ## 2- Processo de Gerenciamento de Tempo
+
 ### 2.1 - Planejar o Gerenciamento do cronograma
+
+Esta atividade consiste no desenvolvimento do plano para gerenciar o cronograma. Define quais são as atividades, seus atributos, sequência e desenvolvimento de artefatos que auxiliem na gerencia do tempo. O plano informa com cada uma dessas atividades será feita.
+
 ### 2.2 - Definição atividades
+
 Está parte do processo do gerenciamento de cronograma refere-se ao detalhamento das atividades do projeto como um todo. Para executar essa atividade, cada pacote de trabalho da EAP é dividido em pacotes menores e/ou atividades de forma que possam ser gerenciados de uma forma melhor. Estas atividades compõem o cronograma.
 A ferramenta utilizada, de acordo com o PMBOK, é a decomposição:
 “Decomposição é uma técnica usada para dividir e subdividir o escopo do projeto e suas entregas em partes menores e mais fáceis de gerenciar. Estas atividades representam o esforço necessário para completar um pacote de trabalho. O processo Definir as atividades define as saídas finais como atividades ao invés de entregas, como é feito no processo Criar a EAP”
@@ -42,6 +49,5 @@ De acordo com o PMBOK: “Desenvolver o cronograma é o processo de análise de 
 ### 2.6 - Controlar o cronograma
 “Controlar o cronograma é o processo de monitoramento do andamento das atividades do projeto para atualização no seu progresso e gerenciamento das mudanças feitas na linha de base do cronograma para realizar o planejado. O principal benefício deste processo é fornecer os meios de se reconhecer o desvio do planejado e tomar medidas corretivas e preventivas, minimizando assim o risco.”(PMBOK). 
 
-## 3- Cronograma
-## 4- Gráfico
-## 5- Referências
+## 3- Referências
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed - EUA: Project Management Institute, 2013.
