@@ -1,5 +1,5 @@
 
-![Logo](https://imgur.com/a/ptN4A)
+![logocrp](https://user-images.githubusercontent.com/18038966/30607076-3e0f7bb6-9d4a-11e7-8e49-ede0111ae6ec.png)
 ### Projeto
 ***
 
