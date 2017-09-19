@@ -45,37 +45,37 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 <code>spam(ham[1], {eggs: 2})</code>
 
 ##### Exemplo Ruim: 
-'spam( ham[ 1 ], { eggs: 2 } )'
+<code>spam( ham[ 1 ], { eggs: 2 } )</code>
 
 #### Entre uma vírgula e fechamento de parêntese
 
 ##### Exemplo Bom:
-'foo = (0,)'
+<code>foo = (0,)</code>
 
 ##### Exemplo Ruim:
-'bar = (0, )'
+<code>bar = (0, )</code>
 
 #### Imediatamente antes de vírgula, ponto vírgula e dois pontos
 
 ##### Exemplo Bom:
-'if x == 4: print x, y; x, y = y, x'
+<code>if x == 4: print x, y; x, y = y, x</code>
 
 #### Exemplo Ruim:
-'if x == 4 : print x , y ; x , y = y , x'
+<code>if x == 4 : print x , y ; x , y = y , x</code>
 
 
 ## Importações 
 
 ### Importações sempre devem ser feitas em linhas separadas.
 #### Exemplo Bom:
-'import os'
-'import sys'
+<code>import os</code>
+<code>import sys</code>
 
 #### Exemplo Ruim:
-'import os,sys'
+<code>import os,sys</code>
 
 #### Sem problemas dessa forma:
-'from subprocess import Popen, PIPE'
+<code>from subprocess import Popen, PIPE</code>
 
 ## Comentários
 
@@ -83,12 +83,12 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 
 #Exemplo Bom
 
-'# I'm a long comment, you should've notice that my lenght is being'
-'# Greater quickly.'
+<code># I'm a long comment, you should've notice that my lenght is being
+# Greater quickly.</code>
 
 #### Exemplo Ruim
-'# i'm a long comment, you should've notice that my lenght is being'
-'# greater quickly'
+<code># i'm a long comment, you should've notice that my lenght is being
+# greater quickly</code>
 
 
 
@@ -97,16 +97,16 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 ### Use comentários de bloco em vez de comentários de linha.
 
 #### Exemplo Bom:
-'# Aaaaa.
+<code># Aaaaa.
 # Comment line.
-# Another comment line.'
+# Another comment line.</code>
 
 
 #### Exemplo Ruim:
-'“””
+<code>“””
 comment line
 another comment line
-“””'
+“””</code>
 
 
 
