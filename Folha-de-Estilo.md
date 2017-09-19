@@ -42,7 +42,7 @@ No python aspas simples e duplas são as mesmas coisas. Porém por padrão serã
 #### Dentro de de parênteses, colchetes e chaves
 
 ##### Exemplo Bom:
-<code>spam(ham[1], {eggs: 2})</code>
+>spam(ham[1], {eggs: 2})
 
 ##### Exemplo Ruim: 
 <code>spam( ham[ 1 ], { eggs: 2 } )</code>
