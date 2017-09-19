@@ -72,9 +72,109 @@ if x == 4: print x, y; x, y = y, x
 if x == 4 : print x , y ; x , y = y , x
 ```
 
-## Importações 
+#### Imediatamente antes de abertura de parênteses que inicia lista de argumentos de uma chamada de função 
 
-#### Importações sempre devem ser feitas em linhas separadas.
+##### Exemplo Bom: 
+```ruby
+spam(1)
+```
+##### Exemplo Ruim:
+```ruby
+spam (1)
+```
+#### Imediatamente antes da abertura de chaves que iniciam indexamento 
+
+##### Exemplo Bom: 
+```ruby
+dct[‘key’] = lst[index]
+```
+
+Exemplo Ruim:
+```ruby
+dct [‘key’] = lst [index]
+```
+#### Mais de um espaço em atribuições ou operações  
+
+##### Exemplo Bom: 
+```ruby
+x = 1
+long_variable = 3
+```
+##### Exemplo Ruim:
+```ruby
+x       = 1
+long_variable      = 3
+```
+
+#### Utilizar um espaço em branco para os seguintes operadores (=, +, -,  <, >, +=, -=, !=,  >=, <=, *, and, or, not in, is, is not) e sem espaço em branco quando o operador realizar uma conta como no exemplo abaixo
+
+##### Exemplo Bom: 
+```ruby
+i = i + 1
+submitted += 1
+x = x*2 - 1
+hypot2 = x*x + y*y
+c = (a+b) * (a-b)
+```
+##### Exemplo Ruim:
+```ruby
+i=i+1
+submitted+=1
+x=x * 2-1
+hypot2=x * x+y * y
+c=(a + b)*(a - b)
+```
+
+#### Não utilizar espaço em branco entre (=) quando indicado para atribuir palavra chave
+
+##### Exemplo Bom: 
+```ruby
+def complex(real, img=0.0):
+	return magic(r=real, i=imag)
+```
+
+##### Exemplo Ruim:
+```ruby
+def complex(real, img = 0.0):
+	return magic(r = real, i = imag)
+```
+#### Assinaturas de métodos devem seguir as mesmas regras de espaços para vírgulas 
+```ruby
+def munge(input: AnyStr): ...
+def munge() -> AnyStr: ...
+```
+##### Exemplo Bom: 
+```ruby
+def munge(input: AnyStr): ...
+def munge() -> AnyStr: ...
+``` 
+
+##### Exemplo Ruim:
+```ruby
+def munge(input:AnyStr): ...
+def munge()->AnyStr: …
+```
+
+### 4.3 Condições
+#### Múltiplas condições não devem ser em apenas uma linha
+##### Exemplo Bom: 
+```ruby
+if foo == 'blah':
+    do_blah_thing()
+do_one()
+do_two()
+do_three()
+```
+
+##### Exemplo Ruim:
+```ruby
+if foo == 'blah': do_blah_thing()
+do_one(); do_two(); do_three()
+```
+
+## 5.Importações 
+
+#### 5.1 Importações sempre devem ser feitas em linhas separadas.
 ##### Exemplo Bom:
 ```ruby
 import os
@@ -90,9 +190,9 @@ import os,sys
 from subprocess import Popen, PIPE
 ```
 
-## Comentários
+## 6. Comentários
 
-#### Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
+#### 6.1 Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
 
 ##### Exemplo Bom
 ```ruby
@@ -106,9 +206,9 @@ from subprocess import Popen, PIPE
 ```
 
 
-#### Os comentários deve ser escritos em inglês.
+#### 6.2 Os comentários deve ser escritos em inglês.
 
-#### Use comentários de bloco em vez de comentários de linha.
+#### 6.3 Use comentários de bloco em vez de comentários de linha.
 
 ##### Exemplo Bom:
 ```ruby
@@ -124,6 +224,27 @@ comment line
 another comment line
 """
 ```
+
+## 7. Nomenclatura
+
+### Todas as variáveis do projeto devem ser em inglês.
+### Os nomes das classes devem seguir o CamelCase.
+### O snake_case devem ser utilizados como:
+<ul>
+<li>símbolos</li>
+<li>métodos</li>
+<li>variáveis</li>
+<li>nomes de arquivos</li>
+<li>nomes de diretórios</li>
+</ul>
+
+### Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
+### Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
+
+## 8. Referências
+#### Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.
+#### Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
+
 
 
 
