@@ -6,11 +6,7 @@ De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível
 [Clique aqui para ampliar](images/decomposicaoAtividades.png)
 
 
-# Sequenciamento das atividades
-
-# Estimativa de recursos
-
-# Estimativa de duração
+# Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração
 
 ![](images/atividadesComHoras.png)
 [Clique aqui para ampliar](images/atividadesComHoras.png)
