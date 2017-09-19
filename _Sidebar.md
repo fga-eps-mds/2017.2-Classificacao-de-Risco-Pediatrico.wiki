@@ -1,5 +1,5 @@
 
-![Logo](https://imgur.com/a/ptN4A.jpg)
+![Logo](https://i.imgur.com/a/ptN4A.jpg)
 ### Projeto
 ***
 
