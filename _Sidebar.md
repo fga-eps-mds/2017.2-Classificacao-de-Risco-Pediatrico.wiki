@@ -1,5 +1,5 @@
 
-![Logo](<blockquote class="imgur-embed-pub" lang="en" data-id="a/ptN4A"><a href="//imgur.com/ptN4A">CRP</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![Logo](https://imgur.com/a/ptN4A)
 ### Projeto
 ***
 
