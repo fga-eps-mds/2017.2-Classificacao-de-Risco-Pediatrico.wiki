@@ -45,7 +45,7 @@ A técnica escolhida para estimar a duração das atividades é a estimativa em 
 ### 2.6 - Desenvolvimento do cronograma
 De acordo com o PMBOK: “Desenvolver o cronograma é o processo de análise de sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando criar o modelo do cronograma do projeto. O principal benefício deste processo é que a inserção das atividades do cronograma, suas durações, recursos, disponibilidades de recursos e relacionamentos lógicos na ferramenta de elaboração do cronograma gera um modelo de cronograma com datas planejadas para a conclusão das atividades do projeto.”
 
-### 2.6 - Controlar o cronograma
+### 2.7 - Controlar o cronograma
 “Controlar o cronograma é o processo de monitoramento do andamento das atividades do projeto para atualização no seu progresso e gerenciamento das mudanças feitas na linha de base do cronograma para realizar o planejado. O principal benefício deste processo é fornecer os meios de se reconhecer o desvio do planejado e tomar medidas corretivas e preventivas, minimizando assim o risco.”(PMBOK). 
 
 ## 3- Referências
