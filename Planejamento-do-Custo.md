@@ -3,8 +3,8 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
-| ||  |  |
-
+|5 de setembro de 2017| 0.2 | Criando itens 1, 2, 3 e 4 | Anderson Silva|
+|14 de setembro de 2017| 0.3 | Criando itens 5 e 6 | Anderson Silva|
 ## Sumário
 
 ## 1- Objetivo
@@ -59,6 +59,12 @@ Controlar os custos é o processo de monitoramento do andamento do projeto para 
 | Valor planejado | Valor planejado (**VP**) é o orçamento autorizado designado ao trabalho agendado. | 
 | Valor agregado | Valor agregado (**VA**) é a medida do trabalho executado expressa em termos do orçamento autorizado para tal trabalho. É o orçamento associado ao trabalho autorizado que foi concluído. |
 | Custo real | Custo real (**CR**) é o custo realizado incorrido no trabalho executado de uma atividade, durante um período específico. É o custo total incorrido na execução do trabalho que o VA mediu. |
+
+[]()
+
+|    Indicador    |  Significado | Formula         
+|:----------:|:-------:|:-------:|
+
 
 
 
