@@ -16,7 +16,8 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 
 <p align="justify">O gerenciamento dos custos do projeto deve considerar os requisitos das partes interessadas para gerenciamento de custos. As diferentes partes interessadas medirão os custos do projeto de maneiras diferentes em tempos diferentes.(PMBOK)</p>
 
-[link img](https://imgur.com/a/tHZf7.jpg)
+![](images/custosDependencias.png)
+
 
 <p align="justify">Como pode ser observado pela imagem acima Planejar o Gerenciamento dos Custos é uma atividade que está agregada a diversas outras atividades, principalmente podemos citar a EAP, que é essencial para entendimento do projeto e seus entregáveis e também o cronograma que especifica a melhor os pacotes de entregáveis.</p>   
 
@@ -28,9 +29,9 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 
 <p align="justify">São usadas três estimativas para definir uma faixa aproximada do custo da atividade:</p>
 
-<p align="justify">* Mais provável (cM ). O custo da atividade, baseado num esforço de avaliação realista para o trabalho necessário e quaisquer outros gastos previstos.</p>
-<p align="justify">* Otimista (cO ). Os custos da atividade são baseados na análise do melhor cenário para a atividade.</p>
-<p align="justify">* Pessimista (cP). Os custos da atividade são baseados na análise do pior cenário para a atividade.</p>
+* Mais provável (cM ). O custo da atividade, baseado num esforço de avaliação realista para o trabalho necessário e quaisquer outros gastos previstos.
+* Otimista (cO ). Os custos da atividade são baseados na análise do melhor cenário para a atividade.
+* Pessimista (cP). Os custos da atividade são baseados na análise do pior cenário para a atividade.
 
 <p align="justify">Dependendo dos valores de distribuição assumidos na faixa das três estimativas, o custo esperado cE pode ser calculado usando uma fórmula. Duas fórmulas comumente usadas são as distribuições beta e triangular.</p>
 
