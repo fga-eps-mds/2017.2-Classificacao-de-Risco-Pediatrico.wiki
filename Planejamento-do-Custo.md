@@ -62,11 +62,22 @@ Controlar os custos é o processo de monitoramento do andamento do projeto para 
 
 []()
 
+Ainda é necessário discorrer sobre indicadores que possam nos ajudar a entender a atual situação do projeto. Os indicadores são:
+
+
 |    Indicador    |  Significado | Formula         
 |:----------:|:-------:|:-------:|
-
-
-
+|Variação de Custos - VC|A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real|**VC = VA – CR**. VC > 0 Custo mais baixo que o planejado. VC < 0 Custo mais alto que o planejado. VC = 0 Custo conforme planejado|
+|Variação de Prazos - VP| A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado|**VP = VA – VP**. VP > 0 Adiantado. VP < 0 Atrasado. VP = 0 No prazo|
+|Índice de Desempenho de Custos|Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real| **DC = VA/CR**. IDC > 1 Custo mais baixo que o planejado. IDC < 1 Custo mais alto que o planejado . IDC = 1 Custo conforme planejado|
+|Índice de Desempenho dos Prazos| Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado| **IDP= VA/VP**. IDP > 1 Adiantado. IDP < 1 Atrasado. IDP = 1 No prazo|
 
 ## 5- Análise Tempo x Orçamento
+
+Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o **Desempenho dos custos**, nos indica se estamos conseguindo comprir o orçamento e também podemos fazer uso do **Desempenho de prazos** para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar muito bem a viabilidade do projeto. 
+
+()[].
+
 ## 6- Referências
+
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed - EUA: Project Management Institute, 2013.
