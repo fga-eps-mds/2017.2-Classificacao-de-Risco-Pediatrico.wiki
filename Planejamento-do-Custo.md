@@ -62,6 +62,7 @@ As fórmulas são:
 | Custo real | Custo real (**CR**) é o custo realizado incorrido no trabalho executado de uma atividade, durante um período específico. É o custo total incorrido na execução do trabalho que o VA mediu. |
 
 ![](images/valorAgregadoExemplo.png)
+
 [Clique aqui para ampliar](images/valorAgregadoExemplo.png)
 
 <p align="justify">Ainda é necessário discorrer sobre indicadores que possam nos ajudar a entender a atual situação do projeto. Os indicadores são:</p>
@@ -78,8 +79,8 @@ As fórmulas são:
 
 <p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o **Desempenho dos custos**, nos indica se estamos conseguindo comprir o orçamento e também podemos fazer uso do **Desempenho de prazos** para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar muito bem a viabilidade do projeto.</p> 
 
-!()[images/orcamentoTempo.png]
-(Clique aqui para ampliar)[images/orcamentoTempo.png]
+![](images/orcamentoTempo.png)
+[Clique aqui para ampliar](images/orcamentoTempo.png)
 
 
 ## 6- Referências
