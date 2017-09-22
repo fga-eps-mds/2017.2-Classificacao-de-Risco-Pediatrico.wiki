@@ -8,8 +8,15 @@
 
 
 # Sumário
+[1- Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#1---introdu%C3%A7%C3%A3o)
 
+[2- Planejamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#2---planejamento)
 
+[3- Garantia de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#3---garantia-de-qualidade)
+
+[4- Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#4---monitoramento-e-controle)
+
+[5- Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#5---refer%C3%AAncias)
 
 ## 1 - Introdução
 
@@ -19,7 +26,7 @@ De acordo com o PMBOK, o gerenciamento da qualidade do projeto trabalha para gar
 
 Para realização de medições efetivas dentro do contexto de software, a seleção das métricas, a forma de coleta e as ferramentas são parte fundamental, o que pode ser definido durante a etapa de planejamento.
 
-### 2.1 - Ferramentas e Técnicas do PLano
+### 2.1 - Ferramentas e Técnicas do Plano
 
 #### 2.1.1 - Custo de Qualidade
 
@@ -62,6 +69,7 @@ Realizar a garantia da qualidade é o processo de auditoria dos requisitos de qu
 
 ## 4 - Monitoramento e Controle
 Controlar a qualidade é o processo de monitoramento e registro dos resultados da execução das atividades de qualidade para avaliar o desempenho e recomendar as mudanças necessárias. Os principais benefícios deste processo incluem: (1) identificar as causas da baixa qualidade do processo ou do produto e recomendar e/ou tomar medidas para eliminá-las; e (2) validar a conformidade das entregas e do trabalho do projeto com os requisitos necessários à aceitação final especificados pelas principais partes interessadas. (PMBOK, pág 248)
+
 No contexto do atual projeto, serão utilizadas ferramentas para coleta das métricas que apontarão as causas da baixa qualidade do software. Já validação será feita com a aplicação de uma técnica de revisão (Walkthrough), que serve para confirmar que os requisitos estão sendo atendidos.
 
 ### 4.1 - Ferramentas para a coleta das métricas
