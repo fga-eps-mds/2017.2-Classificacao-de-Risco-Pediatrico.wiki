@@ -8,15 +8,15 @@
 
 
 # Sumário
-[1- Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#1---introdu%C3%A7%C3%A3o)
+[1- Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#1---introdu%C3%A7%C3%A3o)
 
-[2- Planejamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#2---planejamento)
+[2- Planejamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#2---planejamento)
 
-[3- Garantia de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#3---garantia-de-qualidade)
+[3- Garantia de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#3---garantia-de-qualidade)
 
-[4- Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#4---monitoramento-e-controle)
+[4- Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#4---monitoramento-e-controle)
 
-[5- Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Genrenciamento-de-Qualidade#5---refer%C3%AAncias)
+[5- Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#5---refer%C3%AAncias)
 
 ## 1 - Introdução
 
