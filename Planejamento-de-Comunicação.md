@@ -1,1 +1,38 @@
-Descrição
+## Histórico de Versões
+
+|    Data    |  Versão |        Descrição       |        Autores          |
+|:----------:|:-------:|:----------------------:|:-----------------------:|
+|09 de setembro de 2017| 1.0| Criação do Template inicial| Jhonatan Alves|
+|10 de setembro de 2017| 1.1| Definição do Plano| Jhonatan Alves|
+
+## Sumário
+
+## 1 - Objetivo
+
+<p align = "justify"> Este documento tem como objetivo especificar a estratégia de comunicação interna e externa da equipe envolvida no projeto. A estratégia de comunicação definida tem como objetivo fazer com que todas as partes interessadas estejam em sintonia e que o andamento do projeto não seja prejudicado por informações omitidas ou não comunicadas como deveriam.
+
+## 2 - Ferramentas de comunicação
+
+**Logo** |  **Ferramenta**  |                           **Propósito**                               |
+:----:|:----------------:|:---------------------------------------------------------------------:|
+| |<i>Slack</i>|Meio de comunicação interna principal. A comunicação entre os membros do time deve ser feita preferencialmente por essa ferramenta.|
+| |<i>WhatsApp</i>|Meio de comunicação principal com o cliente.|
+| |<i>Bitrix24</i>|Organização de atividades e seus respectivos prazos e responsáveis.|
+| |<i>Discord</i>|Realização de reuniões não presenciais entre os membros da equipe.|
+| |<i>Google Hangouts</i>|Realização de reuniões não presenciais entre os membros da equipe onde seja necessário o compartilhamento de tela ou utilização de algum outro recurso não disponível no <i>Discord</i>.|
+| |<i>GitHub</i>|Versionamento do código e apresentação dos documentos na Wiki.|
+| |<i>Google Drive</i>|Armazenamento de arquivos e documentos compartilhados entre os membros da equipe.|
+
+## 3 - Estratégia de comunicação
+
+### 3.1 - Comunicação Interna
+
+<p align = "justify"> A comunicação entre os membros da equipe será feita preferencialmente através da ferramenta _Slack_ citada acima. No início de cada semana será realizada uma conferência através do _Discord_ para definição das atividades a serem realizadas ao longo da semana e seus responsáveis. Caso haja a necessidade de reuniões não presenciais entre membros do time elas serão feitas utilizando o _Discord_ ou o _Google Hangouts_, dependendo dos recursos de cada ferramenta que sejam necessários e da preferência dos membros.
+
+### 3.2 - Comunicação Externa
+
+<p align = "justify"> Os contatos com o cliente serão feitos principalmente através de um grupo no _WhatsApp_ onde estão os membros da equipe e o cliente ou em reuniões presenciais de acordo com a necessidade em local a se determinar.
+
+## 4 - Referências
+
+<p align = "justify"> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed - EUA: Project Management Institute, 2013.
