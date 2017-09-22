@@ -61,7 +61,7 @@
       <li> 
          <details><summary>Qualidade</summary> 
             <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Qualidade">Planejamento do Qualidade</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade">Planejamento de Gerenciamento de Qualidade</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Qualidade">Relatório do Qualidade</a></li>
             </ul>
          </details>
