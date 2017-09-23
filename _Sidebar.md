@@ -101,8 +101,8 @@
   <h3>MDS</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Alta-e-Baixa-Fidelidade#prot%C3%B3tipo-de-baixa-fidelidade">Protótipo de Baixa Fidelidade</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Alta-e-Baixa-Fidelidade#prot%C3%B3tipo-de-alta-fidelidade">Protótipo de Alta Fidelidade</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-baixa-fidelidade">Protótipo de Baixa Fidelidade</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-alta-fidelidade">Protótipo de Alta Fidelidade</a></li>
     </ul>
 </details>
 <details>
