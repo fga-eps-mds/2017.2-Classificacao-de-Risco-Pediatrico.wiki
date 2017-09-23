@@ -4,6 +4,7 @@
 | :---: | :---: | :---: | :---: |
 | 14/09/2017 | 0.1 | Abertura do documento | Diego Resende, João Vitor, Lucas Gomes, Victor Alves |
 | 18/09/2017 | 0.2 | Desenvolvimento dos tópicos | Bruno Dantas, João Vitor, Paulo Victor |
+| 23/09/2017 | 1.0 | Adição do Tópico de Padronização | João Vitor, Lucas Gomes, Diego Resende |
 
                                                                                             
 # Sumário
