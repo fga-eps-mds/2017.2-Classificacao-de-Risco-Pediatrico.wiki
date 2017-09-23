@@ -132,7 +132,7 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ![diagrama de classes crp](https://user-images.githubusercontent.com/18452377/30777460-6378cf5c-a091-11e7-88ba-6188eaae370a.png)
 
-### 5.1.1 Classe
+### 5.1.1 Pacote
 
 ![diagrama de pacotes crp](https://user-images.githubusercontent.com/18452377/30777518-7358e104-a092-11e7-83e2-ec88828d56cf.png)
 
