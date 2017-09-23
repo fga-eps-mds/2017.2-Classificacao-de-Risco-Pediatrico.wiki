@@ -9,12 +9,12 @@
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#1-introdu%C3%A7%C3%A3o)<br /><br />
-[- 1.1 Finalidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#11-finalidade)<br /><br />
-[- 1.2 Escopo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#12-escopo)<br /><br />
+- [1.1 Finalidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#11-finalidade)<br /><br />
+- [- 1.2 Escopo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#12-escopo)<br /><br />
 [2. Definições](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
-[- 2.1 [RN01]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
-[- 2.2 [RN02]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#22-rn02)<br /><br />
-[- 2.3 [RN03]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#23-rn03)<br /><br />
+- [2.1 [RN01]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#2-representa%C3%A7%C3%A3o-da-arquitetura)<br /><br />
+- [2.2 [RN02]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#22-rn02)<br /><br />
+- [2.3 [RN03]](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#23-rn03)<br /><br />
 
 
 ## 1. Introdução
