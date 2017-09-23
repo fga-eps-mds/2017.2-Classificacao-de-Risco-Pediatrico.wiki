@@ -12,10 +12,11 @@
 [2. Como deve ser feito](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#2-como-deve-ser-feito)<br /><br />
 [3. Identação e Espaçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#3-indenta%C3%A7%C3%A3o-e-espa%C3%A7amento)<br /><br />
 [4. Sintaxe](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#4-sintaxe)<br /><br />
-[5. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5importa%C3%A7%C3%B5es)<br /><br />
-[6. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#6-coment%C3%A1rios)<br /><br />
-[7. Nomenclatura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#7-nomenclatura)<br /><br />
-[8. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#8-refer%C3%AAncias)<br /><br />
+[5. Padronização]()<br /><br />
+[6. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5importa%C3%A7%C3%B5es)<br /><br />
+[7. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#6-coment%C3%A1rios)<br /><br />
+[8. Nomenclatura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#7-nomenclatura)<br /><br />
+[9. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#8-refer%C3%AAncias)<br /><br />
 
 
 
@@ -174,9 +175,19 @@ if foo == 'blah': do_blah_thing()
 do_one(); do_two(); do_three()
 ```
 
-## 5.Importações 
+## 5. Padronização
 
-#### 5.1 Importações sempre devem ser feitas em linhas separadas.
+#### 5.1 Flake8
+Para a garantia de uma formatação padronizada do código, utilizaremos o plugin [Flake8](https://pypi.python.org/pypi/flake8). O Flake8 combina 3 ótimas ferramentas em um só pacote:
+<ul> 
+<li>Pep8 que verifica se o estilo do código respeita o padrão adotado pela comunidade descrito na Python Enhancement Proposal 8.</li>
+<li>PyFlakes que analisa estaticamente seu código detectando inúmeros anti-patterns e erros lógicos como módulos importados que não são utilizados, uso de variáveis não declaradas, entre muitas outras coisas.</li>
+<li>Codepaths que realiza a análise da complexidade ciclomática do código com base nas métricas de McCabe.</li>
+</ul>
+   
+## 6. Importações 
+
+#### 6.1 Importações sempre devem ser feitas em linhas separadas.
 ##### Exemplo Bom:
 ```ruby
 import os
@@ -192,9 +203,9 @@ import os,sys
 from subprocess import Popen, PIPE
 ```
 
-## 6. Comentários
+## 7. Comentários
 
-#### 6.1 Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
+#### 7.1 Os comentários devem ser frases completas, e iniciadas com letras maiúsculas.
 
 ##### Exemplo Bom
 ```ruby
@@ -208,9 +219,9 @@ from subprocess import Popen, PIPE
 ```
 
 
-#### 6.2 Os comentários deve ser escritos em inglês.
+#### 7.2 Os comentários deve ser escritos em inglês.
 
-#### 6.3 Use comentários de bloco em vez de comentários de linha.
+#### 7.3 Use comentários de bloco em vez de comentários de linha.
 
 ##### Exemplo Bom:
 ```ruby
@@ -227,11 +238,11 @@ another comment line
 """
 ```
 
-## 7. Nomenclatura
+## 8. Nomenclatura
 
-#### 7.1 Todas as variáveis do projeto devem ser em inglês.
-#### 7.2 Os nomes das classes devem seguir o CamelCase.
-#### 7.3 O snake_case devem ser utilizados como:
+#### 8.1 Todas as variáveis do projeto devem ser em inglês.
+#### 8.2 Os nomes das classes devem seguir o CamelCase.
+#### 8.3 O snake_case devem ser utilizados como:
 <ul>
 <li>símbolos</li>
 <li>métodos</li>
@@ -240,10 +251,10 @@ another comment line
 <li>nomes de diretórios</li>
 </ul>
 
-#### 7.4 Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
-#### 7.5 Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
+#### 8.4 Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
+#### 8.5 Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
 
-## 8. Referências
+## 9. Referências
 Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.<br />
 Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
 
