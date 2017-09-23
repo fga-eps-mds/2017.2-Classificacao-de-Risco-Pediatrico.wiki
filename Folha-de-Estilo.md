@@ -12,7 +12,7 @@
 [2. Como deve ser feito](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#2-como-deve-ser-feito)<br /><br />
 [3. Identação e Espaçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#3-indenta%C3%A7%C3%A3o-e-espa%C3%A7amento)<br /><br />
 [4. Sintaxe](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#4-sintaxe)<br /><br />
-[5. Padronização]()<br /><br />
+[5. Padronização](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5-padroniza%C3%A7%C3%A3o)<br /><br />
 [6. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5importa%C3%A7%C3%B5es)<br /><br />
 [7. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#6-coment%C3%A1rios)<br /><br />
 [8. Nomenclatura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#7-nomenclatura)<br /><br />
