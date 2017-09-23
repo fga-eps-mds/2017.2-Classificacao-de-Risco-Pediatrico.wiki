@@ -69,15 +69,23 @@
       <li> 
          <details><summary>Recursos Humanos</summary> 
             <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Recursos-Humanos">Planejamento de Recursos Humanos</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-de-Recursos-Humanos">Relatório de Recursos Humanos</a></li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Partes Interessadas</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas">Plano de Gerenciamento de Partes Interessadas</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Partes-Interessadas">Relatório de Partes Interessadas</a></li>
             </ul>
          </details>
       </li>
       <li> 
          <details><summary>Comunicação</summary> 
             <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Comunicação">Planejamento de Comunicação</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunicação">Plano de Gerenciamento de Comunicação</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-de-Comunicação">Relatório de Comunicação</a></li>
             </ul>
          </details>
@@ -85,7 +93,7 @@
       <li> 
          <details><summary>Aquisição</summary> 
             <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-de-Aquisição">Planejamento de Aquisição</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisição">Plano de Gerenciamento de Aquisição</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-de-Aquisição">Relatório de Aquisição</a></li>
             </ul>
          </details>
