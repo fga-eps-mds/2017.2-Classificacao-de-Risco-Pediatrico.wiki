@@ -3,8 +3,8 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | :---: | :---: | :---: | :---: |
 | 30/08/2017 | 0.1 |Criação do Documento | Victor Alves |
-|30/08/2017|0.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
-| 23/09/2017 | 0.3 | Estruturação do Documento| Victor Alves, Martha Dantas|
+|30/08/2017|0.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação | Vitor Alves, Martha Dantas|
+| 23/09/2017 | 0.3 | Estruturação do Documento| Victor Alves, Diego Resende|
                                                                                             
 # Sumário
 
