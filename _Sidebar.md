@@ -115,7 +115,7 @@
 ### Time
 ***
 
-* Cronograma de treinamentos
+* Cronograma de Treinamentos
 
 <details>
   <summary>Release 1</summary>
@@ -134,7 +134,7 @@
       </li>
       <li>
       <details>
-        <summary>Controle de horas</summary>
+        <summary>Controle de Horas</summary>
           <ul>
             <li>Geral</li>
             <li>
