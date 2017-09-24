@@ -98,13 +98,11 @@
             </ul>
          </details>
       </li>
-      <li>Ciclo de vida</li>
-      <li>Gerenciamento de Risco</li>
   <h3>MDS</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
-      <li>Protótipo de baixa fidelidade</li>
-      <li>Protótipo de alta fidelidade</li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-baixa-fidelidade">Protótipo de Baixa Fidelidade</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-alta-fidelidade">Protótipo de Alta Fidelidade</a></li>
     </ul>
 </details>
 <details>
@@ -117,7 +115,7 @@
 ### Time
 ***
 
-* Cronograma de treinamentos
+* Cronograma de Treinamentos
 
 <details>
   <summary>Release 1</summary>
@@ -136,7 +134,7 @@
       </li>
       <li>
       <details>
-        <summary>Controle de horas</summary>
+        <summary>Controle de Horas</summary>
           <ul>
             <li>Geral</li>
             <li>
@@ -166,9 +164,9 @@
       </li>
       <li>
       <details>
-        <summary>Atas das reuniões onlines</summary>
+        <summary>Atas das Reuniões Online</summary>
           <ul>
-            <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/6-de-agosto-de-2017">Reunião 1 - 06/08/17</a></li>
+            <li><a href="http://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/6-de-agosto-de-2017">Reunião 1 - 06/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/7-de-agosto-de-2017">Reunião 2 - 07/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/14-de-agosto-de-2017">Reunião 3 - 14/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/15-de-agosto-de-2017">Reunião 4 - 15/08/17</a></li>
@@ -178,8 +176,6 @@
       </details>
       </li>
       <li>Plano de comunicação</li>
-      <li>Ciclo de vida</li>
-      <li>Gerenciamento de Risco</li>
     </ul>
 </details>
 <details>

@@ -130,7 +130,11 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ### 5.1.1 Classe
 
-![diagrama de classes crp](https://user-images.githubusercontent.com/22121504/30142646-5a3f16b2-9358-11e7-9d62-d8a48ae480e7.png)
+![diagrama de classes crp](https://user-images.githubusercontent.com/18452377/30777460-6378cf5c-a091-11e7-88ba-6188eaae370a.png)
+
+### 5.1.1 Pacote
+
+![diagrama de pacotes crp](https://user-images.githubusercontent.com/18452377/30777518-7358e104-a092-11e7-83e2-ec88828d56cf.png)
 
 ## 6. Visão de Implementação
 <p align="justify">A arquitetura a ser utilizada será o MTV, já utilizada no django e possui algumas similaridades com o padrão arquitetural MVC utilizado em outros frameworks, como por exemplo o rails. O MTV separa o projeto estruturalmente em três partes:</p>

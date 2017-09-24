@@ -34,7 +34,7 @@
 <p align = "justify"> O Registro das Partes Interessadas é o resultado do processo de identificação destas, ele contém os detalhes a respeito das partes identificadas.
 
 |    ID    |  Tipo |        Nome       |        Papel no projeto          |        Responsabilidade no projeto          |
-|:----------:|:-------:|:----------------------:|:-----------------------:|
+|:-------:|:-------:|:-------:|:-------:|:-------:|
 |01|Externa| Dr. Getulio Filho|Cliente||
 |02|Interna|Carla Rocha|Orientadora|Supervisionar e orientar as equipes de gerência e desenvolvimento|
 |03|Interna|Equipe de Gerência|Equipe de Gerência|Gerenciar o projeto e a equipe de desenvolvimento|

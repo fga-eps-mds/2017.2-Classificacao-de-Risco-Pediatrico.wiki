@@ -1,8 +1,4 @@
-### Protótipo de Alta Fidelidade
-
-O protótipo de alta fidelidade foi feito utilizando-se a ferramenta web Quant-UX. Para testá-lo, clique [aqui](https://www.quant-ux.com/test.html?h=a2aa10a5Ea6VysMma02tqrpA5aCSu3C4mHaZ8SaF7pEmdHp9PGWuxiOBavjq).
-
-### Protótipo de Baixa Fidelidade
+## Protótipo de Baixa Fidelidade
 
 Para o protótipo de baixa fidelidade, foram realizados desenhos representativos em grupo de cada uma das páginas da aplicação web. Seguem abaixo os desenhos:
 
@@ -20,3 +16,7 @@ Para o protótipo de baixa fidelidade, foram realizados desenhos representativos
 
 * Páginas de Histórico Pessoal e Geral, respectivamente:  
 ![photo5059906293338318805](https://user-images.githubusercontent.com/28573046/30777185-9718b8dc-a08b-11e7-92e7-e6659e1a4c06.jpg)
+
+## Protótipo de Alta Fidelidade
+
+O protótipo de alta fidelidade foi feito utilizando-se a ferramenta web Quant-UX. Para testá-lo, clique [aqui](https://www.quant-ux.com/test.html?h=a2aa10a5Ea6VysMma02tqrpA5aCSu3C4mHaZ8SaF7pEmdHp9PGWuxiOBavjq).
