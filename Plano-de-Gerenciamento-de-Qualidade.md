@@ -80,4 +80,6 @@ As principais ferramentas para a realização da coleta das métricas são:
 * Radon: Analisa métricas “cruas” como quantidade de linhas, quantidade comentários, além da complexidade ciclomática
 
 ## 5 - Referências
-PSM. Measures for Success: Lessons Learned from Applying PSM. EUA: Department of Defense US Army, 2004.
+
+* BASILI, Victor R (1992). Software modeling and measurement: the Goal/Question/Metric paradigm.
+*  PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
