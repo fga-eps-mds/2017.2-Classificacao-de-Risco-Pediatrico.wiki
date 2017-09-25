@@ -124,7 +124,6 @@
       <details>
         <summary>Treinamentos</summary>
           <ul>
-            <li>Planejamento</li>
             Materiais criados:
          <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/dojo_git">Git</a></li>   
          <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/dojo_docker">Docker</a></li> 
@@ -142,20 +141,21 @@
                 <summary>Individual</summary>
                 MDS
                 <ul>
-                  <li>Lucas Gomes</li>
-                  <li>Wellingthon Diego</li>
-                  <li>João Vitor</li>
-                  <li>Martha Dantas</li>
-                  <li>Bruno Oliveira</li>
-                  <li>Victor Alves</li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Lucas-Gomes">Lucas Gomes</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Wellingthon-Diego">Wellingthon Diego</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/João-Vitor">João Vitor</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Martha-Dantas">Martha Dantas</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Bruno-Oliveira">Bruno Oliveira</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Victor-Alves">Victor Alves</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Paulo-Victor">Paulo Victor</a></li>
                 </ul>
                 GPP
                 <ul>
-                  <li>Jhonatan Alves</li>
-                  <li>Marco Kuroiva</li>
-                  <li>Marcelo Cristiano</li>
-                  <li>Thiago Lima</li>
-                  <li>Anderson Silva</li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Jhonatan-Alves">Jhonatan Alves</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Marco-Kuroiva">Marco Kuroiva</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Marcelo-Cristiano">Marcelo Cristiano</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Thiago-Lima">Thiago Lima</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Anderson-Silva">Anderson Silva</a></li>
                 </ul>
               </details>
             </li>
