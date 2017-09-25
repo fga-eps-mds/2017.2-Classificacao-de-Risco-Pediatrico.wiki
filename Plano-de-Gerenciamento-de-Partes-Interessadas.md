@@ -7,6 +7,25 @@
 
 ## Sumário
 
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#1---objetivo">1 - Objetivo</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2---processo-de-gerenciamento-das-partes-interessadas">2 - Processo de Gerenciamento das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#21---identificar-as-partes-interessadas">2.1 - Identificar as Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#22---planejar-o-gerenciamento-das-partes-interessadas">2.2 - Planejar o Gerenciamento das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#23---gerenciar-o-engajamento-das-partes-interessadas">2.3 - Gerenciar o Engajamento das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#24---controlar-o-n%C3%ADvel-de-engajamento-das-partes-interessadas">2.4 - Controlar o Nível de Engajamento das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3---registro-das-partes-interessadas">3 - Registro das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#4---an%C3%A1lise-e-avalia%C3%A7%C3%A3o-das-partes-interessadas">4 - Análise e Avaliação das Partes Interessadas </a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#5---refer%C3%AAncias">5 - Referências</a>
+
+
 ## 1 - Objetivo
 
 <p align = "justify"> Este plano contém as atividades para a identificação das partes interessadas, seus papéis, expectativas e quais impactos elas têm sobre o projeto.
