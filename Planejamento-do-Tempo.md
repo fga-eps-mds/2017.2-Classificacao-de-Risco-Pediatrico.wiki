@@ -5,10 +5,9 @@
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
 |02 de setembro de 2017| 0.2| Definição do Plano| Thiago Lima|
 |19 de setembro de 2017| 0.3| Adicionando referência| Thiago Lima|
+|25 de setembro de 2017| 1.0| Adicionando sumário| Thiago Lima|
 
 ## Sumário
-
-# Sumário
 
 [1. Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#1--objetivo)
 
