@@ -24,7 +24,7 @@
 
 ### 2.3 - <i>Bitrix24</i>
 
-<p align = "justify"> 
+<p align = "justify"> Ferramenta utilizada para gerenciamento de atividades. Os membros da equipe não tinham tanta familiaridade com a ferramenta, mas nada que comprometesse o projeto.
 
 ### 2.4 - <i>Discord</i>
 
@@ -36,16 +36,16 @@
 
 ### 2.6 - <i>GitHub</i>
 
-<p align = "justify"> 
+<p align = "justify"> Ferramenta já utilizada por vários membros, o que facilitou sua utilização. Os membros que não conheciam o suficiente da ferramenta receberam treinamento e no final a ferramenta foi bastante útil tanto para controle de versão do código quanto para apresentação da nossa Wiki.
 
 ### 2.7 - <i>Google Drive</i>
 
-<p align = "justify"> 
+<p align = "justify"> Ferramenta de armazenamento de arquivos. O ponto positivo dessa ferramenta é que, além de bastante acessível à todos, também conta com a possibilidade de edição colaborativa de arquivos como documentos de texto, planilhas e apresentações.
 
 ## 3 - Comunicação Interna
 
-<p align = "justify"> 
+<p align = "justify"> A comunicação interna ocorreu através das ferramentas pré-definidas e de forma satisfatória, a comunicação diária pelo <i>Slack</i> ocorreu de forma eficiente e sem problemas, assim como as reuniões no <i>Discord</i>.
 
 ## 4 - Comunicação Externa
 
-<p align = "justify"> 
+<p align = "justify"> A comunicação com o cliente foi feita em um grupo de <i>WhatsApp</i> onde estavam presentes, além do cliente, os membros da equipe. Também foi utilizado o <i>Google Hangouts</i> para uma reunião a distância com o cliente pois era o meio mais prático para o mesmo, além de possibilitar o compartilhamento de tela por parte da equipe.
