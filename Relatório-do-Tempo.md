@@ -10,11 +10,13 @@
 
 [1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
 
-[2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#cronograma)
+[2. Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração]()
 
-[3. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#gráfico)
+[3. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#cronograma)
 
-[4. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#referências)
+[4. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#gráfico)
+
+[5. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#referências)
 
 
 # Definição atividades
@@ -25,12 +27,16 @@ De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível
 [Clique aqui para ampliar](images/decomposicaoAtividades.png)
 
 
-# Cronograma
-
-Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração podem ser vistos na imagem abaixo.
+# Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração
 
 ![](images/atividadesComHoras.png)
 [Clique aqui para ampliar](images/atividadesComHoras.png)
+
+# Cronograma
+
+![](images/CronogramaV3.png)
+[Clique aqui para ampliar](images/CronogramaV3.png)
+
 
 # Gráfico
 
