@@ -4,7 +4,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |20 de setembro de 2017| 1.0| Criação do Template inicial| Jhonatan Alves|
 |23 de setembro de 2017| 1.1| Atualização dos dados das reuniões e treinamentos realizados| Jhonatan Alves|
-|23 de setembro de 2017| 1.2| Matriz de conhecimento atualizada| Jhonatan Alves|
+|25 de setembro de 2017| 1.2| Adicionado controle de horas e atas de reunião| Jhonatan Alves|
 
 ## Sumário
 
