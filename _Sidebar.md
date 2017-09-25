@@ -171,6 +171,8 @@
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Grupo4/wiki/15-de-agosto-de-2017">Reunião 4 - 15/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/21-de-agosto-de-2017">Reunião 5 - 21/08/17</a></li>
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/27-de-agosto-de-2017">Reunião 6 - 27/08/17</a></li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/11-de-setembro-de-2017">Reunião 7 - 11/09/17</a></li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/18-de-setembro-de-2017">Reunião 8 - 18/09/17</a></li>
          </ul>
       </details>
       </li>
