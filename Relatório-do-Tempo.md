@@ -10,7 +10,7 @@
 
 [1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
 
-[2. Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração]()
+[2. Sequenciamento das atividades, Estimativa de recursos e Estimativa de duração](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#sequenciamento-das-atividades-estimativa-de-recursos-e-estimativa-de-duração)
 
 [3. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#cronograma)
 
