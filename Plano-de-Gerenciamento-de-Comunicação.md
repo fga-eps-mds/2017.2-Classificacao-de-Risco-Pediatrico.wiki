@@ -39,11 +39,11 @@
 
 ### 3.1 - Comunicação Interna
 
-<p align = "justify"> A comunicação entre os membros da equipe será feita preferencialmente através da ferramenta _Slack_ citada acima. No início de cada semana será realizada uma conferência através do _Discord_ para definição das atividades a serem realizadas ao longo da semana e seus responsáveis. Caso haja a necessidade de reuniões não presenciais entre membros do time elas serão feitas utilizando o _Discord_ ou o _Google Hangouts_, dependendo dos recursos de cada ferramenta que sejam necessários e da preferência dos membros.
+<p align = "justify"> A comunicação entre os membros da equipe será feita preferencialmente através da ferramenta <i>Slack</i> citada acima. No início de cada semana será realizada uma conferência através do <i>Discord</i> para definição das atividades a serem realizadas ao longo da semana e seus responsáveis. Caso haja a necessidade de reuniões não presenciais entre membros do time elas serão feitas utilizando o <i>Discord</i> ou o <i>Google Hangouts</i>, dependendo dos recursos de cada ferramenta que sejam necessários e da preferência dos membros.
 
 ### 3.2 - Comunicação Externa
 
-<p align = "justify"> Os contatos com o cliente serão feitos principalmente através de um grupo no _WhatsApp_ onde estão os membros da equipe e o cliente ou em reuniões presenciais de acordo com a necessidade em local a se determinar.
+<p align = "justify"> Os contatos com o cliente serão feitos principalmente através de um grupo no <i>WhatsApp</i> onde estão os membros da equipe e o cliente ou em reuniões presenciais de acordo com a necessidade em local a se determinar.
 
 ## 4 - Referências
 
