@@ -1,3 +1,11 @@
+# Sumário
+
+[1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#1-introdu%C3%A7%C3%A3o)<br /><br />
+[2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#2-posicionamento)<br /><br />
+[3. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#3-descri%C3%A7%C3%A3o-dos-envolvidos-e-dos-usu%C3%A1rios)<br /><br />
+[4. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#4-vis%C3%A3o-geral-do-produto)<br /><br />
+
+
 # Definição atividades
 
 De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível decompor os pacotes de trabalho da EAP em componentes menores que são as atividades.
