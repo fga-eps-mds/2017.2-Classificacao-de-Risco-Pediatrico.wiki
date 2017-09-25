@@ -115,8 +115,6 @@
 ### Time
 ***
 
-* Cronograma de Treinamentos
-
 <details>
   <summary>Release 1</summary>
     <ul>
