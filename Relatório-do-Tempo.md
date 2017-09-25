@@ -2,15 +2,18 @@
 
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
-| de setembro de 2017| 0.1| Adicionando Definição de Atividades| Thiago Lima|
-| de setembro de 2017| 0.2| Adicionando Cronograma| Thiago Lima|
+| 16 de setembro de 2017| 0.1| Adicionando Definição de Atividades| Thiago Lima|
+| 18 de setembro de 2017| 0.2| Adicionando Cronograma| Thiago Lima|
 | 25 de setembro de 2017| 1.0| Adicionando Gráfico| Thiago Lima|
 
 # Sumário
 
 [1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
+
 [2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#cronograma)
+
 [3. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#gráfico)
+
 [4. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#referências)
 
 
