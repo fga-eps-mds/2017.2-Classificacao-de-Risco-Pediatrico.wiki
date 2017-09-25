@@ -136,7 +136,7 @@
       <details>
         <summary>Controle de Horas</summary>
           <ul>
-            <li>Geral</li>
+            <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Controle-de-horas---Geral">Geral</a></li>
             <li>
               <details>
                 <summary>Individual</summary>
