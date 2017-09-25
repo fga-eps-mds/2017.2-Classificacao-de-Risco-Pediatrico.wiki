@@ -1,16 +1,12 @@
 # Sumário
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#1---objetivo">1. Definição atividades</a>
-
-
-
 [1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
 
-[2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#2-posicionamento)
+[2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#cronograma)
 
-[3. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#3-descri%C3%A7%C3%A3o-dos-envolvidos-e-dos-usu%C3%A1rios)
+[3. Gráfico](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#gráfico)
 
-[4. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#4-vis%C3%A3o-geral-do-produto)<br /><br />
+[4. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#referências)
 
 
 # Definição atividades
