@@ -142,7 +142,7 @@
                 MDS
                 <ul>
                   <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Lucas-Gomes">Lucas Gomes</a></li>
-                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Wellingthon-Diego">Wellingthon Diego</a></li>
+                  <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Diego-Resende">Diego Resende</a></li>
                   <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/João-Vitor">João Vitor</a></li>
                   <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Martha-Dantas">Martha Dantas</a></li>
                   <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Bruno-Oliveira">Bruno Oliveira</a></li>
