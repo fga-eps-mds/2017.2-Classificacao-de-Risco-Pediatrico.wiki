@@ -7,25 +7,25 @@
 
 ## Sumário
 
-<a href="">1 - Objetivo</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#1---objetivo">1 - Objetivo</a>
 
-<a href="">2 - Origem de recursos humanos</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#2---origem-de-recursos-humanos">2 - Origem de recursos humanos</a>
 
-<a href="">3 - Papéis e Responsabilidades</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#3---pap%C3%A9is-e-responsabilidades">3 - Papéis e Responsabilidades</a>
 
-<a href="">4 - Equipe do Projeto</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#4-equipe-do-projeto">4 - Equipe do Projeto</a>
 
-><a href="">4.1 - Equipe de Gerenciamento</a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#41-equipe-de-gerenciamento">4.1 - Equipe de Gerenciamento</a>
 
-><a href="">4.2 - Equipe de Desenvolvimento</a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#42-equipe-de-desenvolvimento">4.2 - Equipe de Desenvolvimento</a>
 
-<a href="">5 - Gerenciamento dos membros do projeto</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#5---gerenciamento-dos-membros-do-projeto">5 - Gerenciamento dos membros do projeto</a>
 
-<a href="">6 - Treinamentos</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#6---treinamentos">6 - Treinamentos</a>
 
-<a href="">7 - Controle e Acompanhamento da equipe</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#7---controle-e-acompanhamento-da-equipe">7 - Controle e Acompanhamento da equipe</a>
 
-<a href="">8 - Referências</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#8---refer%C3%AAncias">8 - Referências</a>
 
 ## 1 - Objetivo
 
