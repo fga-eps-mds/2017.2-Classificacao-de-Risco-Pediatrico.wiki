@@ -16,6 +16,8 @@ De acordo com o PMBOK, no processo de Definir atividades (item 6.2) é possível
 
 # Gráfico
 
+![](images/cronogramaFinal.png)
+[Clique aqui para ampliar](images/cronogramaFinal.png)
 
 # Referências
 
