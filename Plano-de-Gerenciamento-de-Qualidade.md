@@ -39,6 +39,8 @@ O Custo de Qualidade reflete em todas as atividades do projeto que surgiram a pa
 
 Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica.(PMBOK, pág 242)
 
+Neste projeto, as métricas serão definidas de acordo com a aplicação da abordagem do GQM, que será explicitado adiante e detalhado no documento [GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM).
+
 #### 2.1.3 - Auditorias de Qualidade
 
 Uma auditoria da qualidade é uma revisão estruturada e independente para determinar se as atividades do projeto estão cumprindo as políticas, os processos e os procedimentos da organização e do projeto. Os objetivos de uma auditoria da qualidade podem incluir:
@@ -61,7 +63,7 @@ Para a definição e seleção das métricas, será utilizada a abordagem GQM (G
 * Nível Operacional (Question - Pergunta): De cada objetivo, derivam-se questões, que tentam caracterizar o objetivo a partir de determinado ponto de vista.
 * Nível Quantitativo (Metric - Métrica): As métricas são definidas com o objetivo de responder às perguntas.
 
-Todo o GQM se encontra no seguinte documento: link
+Todo o GQM se encontra no seguinte documento: [GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM)
 
 ## 3 - Garantia de Qualidade
 
@@ -75,9 +77,9 @@ No contexto do atual projeto, serão utilizadas ferramentas para coleta das mét
 ### 4.1 - Ferramentas para a coleta das métricas
 As principais ferramentas para a realização da coleta das métricas são:
 * Pylint : Ajuda a identificar duplicação de código;
-* Flake8: Monitora se a folha de estilo está sendo seguida e a complexidade ciclomática
+* Flake8: Monitora se a folha de estilo está sendo seguida
 * Pytest-cov: Analisa a cobertura dos testes
-* Radon: Analisa métricas “cruas” como quantidade de linhas, quantidade comentários, além da complexidade ciclomática
+* Radon: Analisa métricas simples como quantidade de linhas e quantidade comentários, e complexidade ciclomática
 
 ## 5 - Referências
 
