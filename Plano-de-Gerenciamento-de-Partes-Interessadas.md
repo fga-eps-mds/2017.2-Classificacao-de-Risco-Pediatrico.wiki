@@ -11,13 +11,13 @@
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#2---processo-de-gerenciamento-das-partes-interessadas">2 - Processo de Gerenciamento das Partes Interessadas </a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#21---identificar-as-partes-interessadas">2.1 - Identificar as Partes Interessadas </a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#21---identificar-as-partes-interessadas">2.1 - Identificar as Partes Interessadas </a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#22---planejar-o-gerenciamento-das-partes-interessadas">2.2 - Planejar o Gerenciamento das Partes Interessadas </a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#22---planejar-o-gerenciamento-das-partes-interessadas">2.2 - Planejar o Gerenciamento das Partes Interessadas </a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#23---gerenciar-o-engajamento-das-partes-interessadas">2.3 - Gerenciar o Engajamento das Partes Interessadas </a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#23---gerenciar-o-engajamento-das-partes-interessadas">2.3 - Gerenciar o Engajamento das Partes Interessadas </a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#24---controlar-o-n%C3%ADvel-de-engajamento-das-partes-interessadas">2.4 - Controlar o Nível de Engajamento das Partes Interessadas </a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#24---controlar-o-n%C3%ADvel-de-engajamento-das-partes-interessadas">2.4 - Controlar o Nível de Engajamento das Partes Interessadas </a>
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas#3---registro-das-partes-interessadas">3 - Registro das Partes Interessadas </a>
 
