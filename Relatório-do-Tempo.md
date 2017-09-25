@@ -6,7 +6,7 @@
 | 18 de setembro de 2017| 0.2| Adicionando Cronograma| Thiago Lima|
 | 25 de setembro de 2017| 1.0| Adicionando Gráfico| Thiago Lima|
 
-# Sumário
+## Sumário
 
 [1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
 
