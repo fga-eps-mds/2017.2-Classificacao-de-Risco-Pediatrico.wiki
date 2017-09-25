@@ -2,7 +2,9 @@
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#1---objetivo">1. Definição atividades</a>
 
-[1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo)
+
+
+[1. Definição atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo#definição-atividades)
 
 [2. Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-do-Tempo%C3%A3o#2-posicionamento)
 
