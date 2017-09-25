@@ -7,6 +7,26 @@
 
 ## Sumário
 
+<a href="">1 - Objetivo</a>
+
+<a href="">2 - Origem de recursos humanos</a>
+
+<a href="">3 - Papéis e Responsabilidades</a>
+
+<a href="">4 - Equipe do Projeto</a>
+
+><a href="">4.1 - Equipe de Gerenciamento</a>
+
+><a href="">4.2 - Equipe de Desenvolvimento</a>
+
+<a href="">5 - Gerenciamento dos membros do projeto</a>
+
+<a href="">6 - Treinamentos</a>
+
+<a href="">7 - Controle e Acompanhamento da equipe</a>
+
+<a href="">8 - Referências</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Neste plano está descrita a organização em relação aos recursos humanos do projeto. Isso inclui como serão alocados, que responsabilidades terão e como serão gerenciados.
@@ -23,9 +43,9 @@
 |MDS|Desenvolvedores de software|Determinar o escopo, modelar e implementar a solução de software de forma com que atenda ao que foi proposto.|
 |Coachs|Consultores técnicos|Auxiliar a equipe nos desenvolvimento das atividades para construção da solução de software.|
 
-## 4. Equipe do Projeto
+## 4 - Equipe do Projeto
 
-### 4.1. Equipe de Gerenciamento
+### 4.1 - Equipe de Gerenciamento
 
 |    Nome    |  Papel |
 |:----------:|:-------:|
@@ -35,7 +55,7 @@
 |Marco Kuroiva|Gerentes de projeto|
 |Thiago Lima|Gerentes de projeto|
 
-### 4.2. Equipe de Desenvolvimento
+### 4.2 - Equipe de Desenvolvimento
 
 |    Nome    |  Papel |
 |:----------:|:-------:|
