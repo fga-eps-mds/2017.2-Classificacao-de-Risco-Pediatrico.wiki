@@ -7,6 +7,18 @@
 
 ## Sumário
 
+<a href="">1 - Objetivo</a>
+
+<a href="">2 - Ferramentas de comunicação</a>
+
+<a href="">3 - Estratégia de comunicação</a>
+
+><a href="">3.1 - Comunicação Interna</a>
+
+><a href="">3.2 - Comunicação Externa</a>
+
+<a href="">4 - Referências</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Este documento tem como objetivo especificar a estratégia de comunicação interna e externa da equipe envolvida no projeto. A estratégia de comunicação definida tem como objetivo fazer com que todas as partes interessadas estejam em sintonia e que o andamento do projeto não seja prejudicado por informações omitidas ou não comunicadas como deveriam.
