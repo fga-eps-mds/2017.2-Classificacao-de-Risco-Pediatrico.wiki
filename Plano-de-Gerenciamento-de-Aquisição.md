@@ -7,6 +7,26 @@
 
 ## Sumário
 
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#1---objetivo">1 - Objetivo</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#2---processo-de-aquisi%C3%A7%C3%A3o">2 - Processo de aquisição</a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#21---conduzir-as-aquisi%C3%A7%C3%B5es">2.1 - Conduzir as Aquisições</a>
+
+>><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#211---solicita%C3%A7%C3%A3o-de-nova-aquisi%C3%A7%C3%A3o">2.1.1 - Solicitação de nova aquisição</a>
+
+>><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#212---avalia%C3%A7%C3%A3o-da-aquisi%C3%A7%C3%A3o">2.1.2 - Avaliação da aquisição</a>
+
+>><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#213---sele%C3%A7%C3%A3o-dos-fornecedores">2.1.3 - Seleção dos fornecedores</a>
+
+>><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#214-efetua%C3%A7%C3%A3o-da-compra-do-produto-ou-servi%C3%A7o">2.1.4 Efetuação da compra do produto ou serviço</a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#22---controlar-as-aquisi%C3%A7%C3%B5es">2.2 - Controlar as Aquisições</a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#23---encerrar-as-aquisi%C3%A7%C3%B5es">2.3 - Encerrar as Aquisições</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%A3o#3---refer%C3%AAncias">3 - Referências</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Este plano tem como objetivo definir como será feito o processo de aquisição de produtos e serviços necessários no projeto. Serão descritos os procedimentos necessários para a escolha, avaliação e finalmente a aquisição.
