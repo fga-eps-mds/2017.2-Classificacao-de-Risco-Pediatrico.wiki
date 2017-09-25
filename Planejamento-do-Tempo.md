@@ -8,6 +8,28 @@
 
 ## Sumário
 
+# Sumário
+
+[1. Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#1--objetivo)
+
+[2. Processo de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#2--processo-de-gerenciamento-de-tempo)
+
+[2. 1. Planejar o Gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#21---planejar-o-gerenciamento-do-cronograma) 
+
+[2. 2. Definição das Atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#22---definição-atividades) 
+
+[2. 3. Sequenciamento das Atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#23---sequenciamento-das-atividades) 
+
+[2. 4. Estimativa de Recursos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#24---estimativa-de-recursos) 
+
+[2. 5. Estimativa de Duração](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#25---estimativa-de-duração) 
+
+[2. 6. Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#26---desenvolvimento-do-cronograma) 
+
+[2. 7. Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#27---controlar-o-cronograma) 
+
+[3. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#3--referências)
+
 ## 1- Objetivo
 O plano de gerenciamento do tempo tem como objetivo estabelecer um guia de quando as atividades do projeto serão executadas e como estimar a duração e recursos das mesmas. De acordo com o PMBOK, o gerenciamento do tempo é determinado por uma série de processos. Estes geram artefatos que auxiliam o gerenciamento do projeto e possibilitam o controle e monitoramento das atividades.
 
