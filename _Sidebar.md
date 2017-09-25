@@ -173,7 +173,6 @@
          </ul>
       </details>
       </li>
-      <li>Plano de comunicação</li>
     </ul>
 </details>
 <details>
