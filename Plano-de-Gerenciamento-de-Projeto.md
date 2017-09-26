@@ -3,6 +3,7 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |24 de setembro de 2017| 1.0| Criação do Template inicial| Jhonatan Alves|
+|25 de setembro de 2017| 1.1| Atualizando Ciclo de Vida e Planos| Jhonatan Alves|
 
 ## Sumário
 
@@ -12,7 +13,9 @@
 
 ## 2 - Ciclo de vida do projeto
 
-<p align = "justify"> 
+<p align = "justify"> Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido.
+
+
 
 ## 3 - Baselines
 
@@ -24,7 +27,18 @@
 
 ## 5 - Planos de Gerenciamento
 
-<p align = "justify"> 
+<p align = "justify"> Para gerenciar as atividades necessárias para a realização do projeto de forma a atender os objetivos propostos foram elaborados os seguintes planos:
+
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Escopo">Plano de gerenciamento de Escopo</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-gerenciamento-de-requisitos">Plano de Gerenciamento de Requisitos</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo">Plano de Gerenciamento de Tempo</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Plano de Gerenciamento de Custo</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Riscos">Plano de Gerenciamento de Riscos</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade">Plano de Gerenciamento de Qualidade</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas">Plano de Gerenciamento de Partes Interessadas</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunicação">Plano de Gerenciamento de Comunicação</a>
+* <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisição">Plano de Gerenciamento de Aquisição</a>
 
 ## 6 - Referências
 
