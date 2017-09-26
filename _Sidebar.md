@@ -102,8 +102,12 @@
   <h3>MDS</h3>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Visão">Documento de Visão</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-baixa-fidelidade">Protótipo de Baixa Fidelidade</a></li>
-      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade#prot%C3%B3tipo-de-alta-fidelidade">Protótipo de Alta Fidelidade</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Prot%C3%B3tipos-de-Baixa-e-Alta-Fidelidade">Protótipos de Alta e Baixa Fidelidade</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste">Especificação de Casos de Testes</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso">Especificação de Casos de Uso</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
+      <li><a href="
+https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios">Regras de Negócio</a></li>
     </ul>
 </details>
 <details>
