@@ -78,7 +78,7 @@ Para o atual projeto, foi definida a seguinte EAR:
 |Controle|Inclui os riscos de durante o monitoramento de atividades e controle das mesmas|
 |Comunicação|São os riscos relacionados ao uso de ferramentas de comunicação e a forma com que a informação flui entre os membros da organização|
 
-## 4 - Registro-dos-Riscos
+## 4 - Registro dos Riscos
 
 Os riscos são organizados em 2 grandes grupos: **positivos** e **negativos**, desta forma, a equipe se torna capaz de visualizar e se preparar tanto para as ameaças quanto para as oportunidades do projeto.
 
@@ -95,7 +95,7 @@ Na coluna “Riscos”, deve-se identificar o risco com o prefixo “RP”, para
 
 De acordo com o PMBOK, a análise qualitativa dos riscos é “o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto”.
 
-Para a realização desta análise, o PMBOK apresenta a matriz de probabilidade e impacto, que visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível definir a matriz onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado. Observe como esses dados devem ser representados nos tópicos [5.1](LINK), [5.2](LINK) e [5.3](LINK)
+Para a realização desta análise, o PMBOK apresenta a matriz de probabilidade e impacto, que visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível definir a matriz onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado. Observe como esses dados devem ser representados nos tópicos [5.1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Riscos#51---probabilidade), [5.2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Riscos#52---impacto) e [5.3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Riscos#53---prioridade)
 
 Do ponto de vista quantitativo, a análise "é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto”. As informações quantitativas obtidas a partir dessa análise corroboram com a tomada de decisões e planos de ação de cada risco identificado.
 
