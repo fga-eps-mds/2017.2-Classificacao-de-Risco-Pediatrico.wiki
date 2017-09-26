@@ -41,10 +41,9 @@ O arquivo apps/users/views.py possui um número aceitável de comentários, repr
 
 ## 2.5 - Duplicidade de Código
 
-![dup_1](images/dup_1.png)
-
 De acordo com o CodeCLimate, que pussui "Mass" como unidade indicadora de duplicidade de código e define 32 como tolerância, existem algumas Issues no projeto provocadas por esta métrica. Observe abaixo:
 
+![dup_1](images/dup_1.png)
 
 # 3 - Conclusões
 
