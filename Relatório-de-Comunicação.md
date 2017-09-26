@@ -6,6 +6,28 @@
 
 ## Sumário
 
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#1---objetivo">1 - Objetivo</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#2---ferramentas">2 - Ferramentas</a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#21---slack">2.1 - <i>Slack</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#22---whatsapp">2.2 - <i>WhatsApp</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#23---bitrix24">2.3 - <i>Bitrix24</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#24---discord">2.4 - <i>Discord</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#25---google-hangouts">2.5 - <i>Google Hangouts</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#26---github">2.6 - <i>GitHub</i></a>
+
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#27---google-drive">2.7 - <i>Google Drive</i></a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#3---comunica%C3%A7%C3%A3o-interna">3 - Comunicação Interna</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Comunica%C3%A7%C3%A3o#4---comunica%C3%A7%C3%A3o-externa">4 - Comunicação Externa</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Este relatório apresenta a avaliação da execução do plano de comunicação. Isso inclui a avaliação das ferramentas utilizadas e se a comunicação interna e externa atendeu às necessidades.
