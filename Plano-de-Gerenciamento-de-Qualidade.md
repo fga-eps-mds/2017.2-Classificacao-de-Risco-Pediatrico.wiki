@@ -5,6 +5,7 @@
 |17 de setembro de 2017|0.1| Abertutra do documento e definição de Template|Marco Kuroiva|
 |17 de setembro de 2017|0.2| Definição do GQM|Marco Kuroiva|
 |20 de setembro de 2017|1.0| Redefinição do template e primeira versão completa|Marco Kuroiva|
+|26 de setembro de 2017|1.1| Atualização das Ferramentas|Marco Kuroiva|
 
 
 # Sumário
@@ -76,12 +77,12 @@ No contexto do atual projeto, serão utilizadas ferramentas para coleta das mét
 
 ### 4.1 - Ferramentas para a coleta das métricas
 As principais ferramentas para a realização da coleta das métricas são:
-* Pylint : Ajuda a identificar duplicação de código;
 * Flake8: Monitora se a folha de estilo está sendo seguida
 * Pytest-cov: Analisa a cobertura dos testes
 * Radon: Analisa métricas simples como quantidade de linhas e quantidade comentários, e complexidade ciclomática
+* Codeclimate : Ajuda a identificar Duplicação de Código.
 
 ## 5 - Referências
 
 * BASILI, Victor R (1992). Software modeling and measurement: the Goal/Question/Metric paradigm.
-*  PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
