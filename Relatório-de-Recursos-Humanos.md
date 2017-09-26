@@ -62,8 +62,8 @@ Equipe de Gerência:
 
 <p align = "justify"> O quadro de conhecimento foi utilizado pela equipe de gerência para ter uma visão do conhecimento dos membros da equipe em áreas necessárias para o desenvolvimento das atividades do projeto e tomar medidas para que possíveis deficiências atrapalhassem o desenvolvimento das mesmas. Abaixo temos o quadro de conhecimento da equipe em diferentes momentos.
 
-![Quadro em 22/08](images/quadro_conhecimento_0)
+![Quadro em 22/08](images/quadro_conhecimento_0.png)
 _Quadro de Conhecimento em 22 de agosto de 2017_
 
-![Quadro em 22/09](images/quadro_conhecimento_1)
+![Quadro em 22/09](images/quadro_conhecimento_1.png)
 _Quadro de Conhecimento em 22 de setembro de 2017_
