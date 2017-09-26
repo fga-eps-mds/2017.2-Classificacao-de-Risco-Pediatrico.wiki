@@ -30,19 +30,18 @@ Por ter sido mantida com rigorosidade, todas as violações à folha de estilo f
 
 ## 2.4 - Comentários por linha de código
 
-![comments_models1.png](images/comments_models1.png)
+![comments_models1.png](images/comment_models1.png)
 
 Como podemos observar, no arquivo apps/users/models.py, não existe nenhuma linha de comentários, sendo assim. Este arquivo representa uma parte do código onde a prática de comentários precisa ser incentivada.
 
-![comments_views1](images/comments_views1.png)
+![comments_views1](images/comment_views1.png)
 
 O arquivo apps/users/views.py possui um número aceitável de comentários, representando, um valor que representa 11% do total de linhas.
 
 
 ## 2.5 - Duplicidade de Código
 
-![]()
-![]()
+![dup_1](images/dup_1.png)
 
 De acordo com o CodeCLimate, que pussui "Mass" como unidade indicadora de duplicidade de código e define 32 como tolerância, existem algumas Issues no projeto provocadas por esta métrica. Observe abaixo:
 
