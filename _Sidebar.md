@@ -106,8 +106,7 @@
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste">Especificação de Casos de Testes</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso">Especificação de Casos de Uso</a></li>
       <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo">Folha de Estilo</a></li>
-      <li><a href="
-https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios">Regras de Negócio</a></li>
+      <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios">Regras de Negócio</a></li>
     </ul>
 </details>
 <details>
