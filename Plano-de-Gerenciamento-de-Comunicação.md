@@ -27,7 +27,7 @@
 
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
-| |<i>Slack</i>|Meio de comunicação interna principal. A comunicação entre os membros do time deve ser feita preferencialmente por essa ferramenta.|
+| ![slack](images/logo_slack.png) |<i>Slack</i>|Meio de comunicação interna principal. A comunicação entre os membros do time deve ser feita preferencialmente por essa ferramenta.|
 | |<i>WhatsApp</i>|Meio de comunicação principal com o cliente.|
 | |<i>Bitrix24</i>|Organização de atividades e seus respectivos prazos e responsáveis.|
 | |<i>Discord</i>|Realização de reuniões não presenciais entre os membros da equipe.|
