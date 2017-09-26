@@ -29,11 +29,9 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-do-Tempo) já foi estimada, e temos o [valor hora](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Or%C3%A7amento) que foi calculado para alunos da UnB Gama, de 13,50 reais, podemos então realizar nossa estimativa de custos com base no tempo estimado multiplicado pelo valor definido para os membros.
 
 <p align="justify">Para ilustrar, considerando que uma atividade demore 10 horas para ser realizada, para estimar o custo basta multiplicar o número de horas pelo o valor acordado pela mão de obra. Então 10 * 13,50,
- logo essa atividade tem valor estimado em 135 reais.</p>
+ logo essa atividade tem valor estimado em 135 reais. Para ter um orçamento ainda mais preciso é necessário acrescentar um percentual para possíveis eventualidades, e imprevistos que possam ocorrer no projeto, então acrescentado 20% sobre o valor calculado, logo o preço estimado da atividade exemplo é de 135 + 20%, resultando em 162 reais.</p>
 
 ## 4- Controlar Custos
-
-<p align="justify">Controlar os custos é o processo de monitoramento do andamento do projeto para atualização no seu orçamento e gerenciamento das mudanças feitas na linha de base de custos. O principal benefício deste processo é fornecer os meios de se reconhecer a variação do planejado a fim de tomar medidas corretivas e preventivas, minimizando assim o risco (PMBOK).</p>
 
 ### 4.1- Gerenciamento do Valor Agregado 
 

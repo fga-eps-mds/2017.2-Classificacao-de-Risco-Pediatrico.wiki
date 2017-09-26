@@ -2,14 +2,15 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | :---: | :---: | :---: | :---: |
-| 22/08/2017 | 1.0 |Abertura do documento | Bruno Dantas |
-|23/08/2017|1.1|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação |Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas|
-| 24/08/2017 | 1.2 | Tópicos descritos:Representação de arquitetura, Metas e restrições de Arquitetura e Visão de casos de uso| Bruno Dantas, João Vitor|
-| 29/08/2017 | 1.3 | Revisão dos tópicos: 3; 4.1, 4.2, 4.3; 6.2; | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
-| 04/09/2017 | 1.4 | Revisão dos tópicos: 4; | Lucas Gomes, Paulo; |
-| 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3; | Bruno Dantas, João Vitor |
+| 22/08/2017 | 1.0 | Abertura do documento | Bruno Dantas |
+| 23/08/2017 | 1.1 | Tópicos descritos: finalidade, escopo, visão geral e visão de implementação | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 24/08/2017 | 1.2 | Tópicos descritos: representação de arquitetura, metas e restrições de arquitetura e visão de casos de uso | Bruno Dantas, João Vitor |
+| 29/08/2017 | 1.3 | Revisão dos tópicos: 3, 4.1, 4.2, 4.3 e  6.2 | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 04/09/2017 | 1.4 | Revisão dos tópicos: 4 | Lucas Gomes, Paulo Victor |
+| 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
+| 11/09/2017 | 1.6 | Adição do diagrama de pacotes | Victor Alves |
 
-                                                                                            
+                     
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)<br /><br />
@@ -21,7 +22,6 @@
 [7. Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#8-qualidade)<br /><br />
 
 
-
 ## 1. Introdução
 
 ### 1.1 Finalidade
@@ -30,23 +30,23 @@
 
 ### 1.2 Escopo
 
-<p align="justify">O projeto tem como objetivo solucionar a ineficiência do sistema de classificação de risco de pacientes. Dito isso, o presente documento trará especificações das arquiteturas utilizadas durante o desenvolvimento do projeto. Será apresentado às restrições da arquitetura,  visão de casos de uso, diagrama de classe, especificações de implementação, além de desempenho e qualidade.</p>
+<p align="justify">O projeto tem como objetivo solucionar a ineficiência do sistema de classificação de risco de pacientes. Dito isso, o presente documento trará especificações das arquiteturas utilizadas durante o desenvolvimento do projeto. Serão apresentadas as restrições de arquitetura,  visão de casos de uso, diagrama de classes e especificações de implementação, além de desempenho e qualidade.</p>
 
 ### 1.3 Definições, Acrônimos e Abreviações
 
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
-- MTV - Model, template, view.
-- MVC - Model, view, controller.
-- UC - Casos de Uso.
+- MTV - Model-Template-View
+- MVC - Model-View-Controller
+- UC - Caso de Uso
 
 ### 1.4 Referências
 
 <p align="justify">Este documento faz referência aos seguintes links e/ou documentos:</p>
 
--  [1 - Template Documento de Arquitetura - DroidMetronome](https://github.com/DroidFoundry/DroidMetronome/wiki/TEMPLATE-Documento-de-Arquitetura-de-Software)
+-  [Template Documento de Arquitetura - DroidMetronome](https://github.com/DroidFoundry/DroidMetronome/wiki/TEMPLATE-Documento-de-Arquitetura-de-Software)
 
--  [2 - Templete Documento de Arquitetura - UFPR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm#1.3%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Definitions,%20Acronyms%20and%20Abbreviations)
+-  [Template Documento de Arquitetura - UFPR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm#1.3%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20Definitions,%20Acronyms%20and%20Abbreviations)
 
 -  [Padrões Arquiteturais MVC x Arquitetura do Django](https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padr%C3%B5es-Arquiteturais---MVC-X-Arquitetura-do-Django)
 
@@ -83,7 +83,7 @@ A View é a parte “lógica” do projeto, ela que é responsável pela comunic
 
 ![fundamentos-de-django-mini-curso-gratuito-2-638](https://user-images.githubusercontent.com/22121504/29645196-4481529c-8852-11e7-90c4-d0bc8bd62193.jpg)
 
-<p align="justify"><strong>Imagem 1 -</strong> Diagrama do funcionamento do MTV Fonte:</p>
+<p align="justify"><strong>Imagem 1 -</strong> Diagrama do funcionamento do MTV. Fonte:</p>
 
  -  [https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014](https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014)
 
@@ -91,12 +91,11 @@ A View é a parte “lógica” do projeto, ela que é responsável pela comunic
 
 ## 3. Metas de Arquitetura
 
-O sistema deve possuir uma interface amigável ao usuário para maior facilidade de utilização. Também possui como objetivos uma resposta rápida a entrada do usuário e atingir o maior percentual de acerto possível sobre a classificação de risco do paciente. Além de utilizar um padrão arquitetural que ajuda na manutenibilidade do software.
+O sistema deve possuir uma interface amigável ao usuário para maior facilidade de utilização. Também possui como objetivos uma resposta rápida à entrada do usuário e um alcance do maior percentual de acerto possível sobre a classificação de risco do paciente, além da utilização de um padrão arquitetural que ajuda na manutenibilidade do software.
 
 O sistema será desenvolvido utilizando o framework Django, que possui como base a linguagem de programação Python. Este irá funcionar em um servidor local e por conta disso não necessitará de acesso a internet.
 
-Para o armazenamento dos dados dos pacientes, o software deverá possuir um banco de dados persistentemente e de forma segura.
-
+Para o armazenamento dos dados dos pacientes, o software deverá possuir um banco de dados de forma persistente e segura.
 
 ## 4. Visão de Casos de Uso
 
@@ -104,8 +103,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 | Atores | Descrição |
 |---|---|
-| Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
-| Atendente| Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco, e em casos emergenciais cadastrar pacientes e gerir fila de atendimento. |
+| Administrador| Irá gerenciar o software e efetuar a análise estatística dos prognósticos.|
+| Atendente| Será o usuário principal da plataforma, através do qual irá ser possível fazer as classificações de risco, e em casos emergenciais cadastrar pacientes e gerir fila de atendimento. |
 | Funcionário| Será responsável pelo cadastro dos pacientes e pela gestão da fila de atendimento. |
 
 ### 4.2 Diagrama de Casos de Uso
