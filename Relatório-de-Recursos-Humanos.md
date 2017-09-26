@@ -8,6 +8,16 @@
 
 ## Sumário
 
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Recursos-Humanos#1---objetivo">1 - Objetivo</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Recursos-Humanos#2---reuni%C3%B5es">2 - Reuniões</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Recursos-Humanos#3---desenvolvimento-da-equipe">3 - Desenvolvimento da Equipe</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Recursos-Humanos#4---horas-trabalhadas">4 - Horas trabalhadas</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Recursos-Humanos#5---quadro-de-conhecimento">5 - Quadro de conhecimento</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Neste documento temos o acompanhamento da equipe durante o projeto. Abaixo estão os registros das reuniões e treinamentos realizados para o desenvolvimento do projeto, de acordo com o <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos">Plano de Gerenciamento de Recursos Humanos</a>.
