@@ -15,6 +15,8 @@
 
 |Nome do produto|Descrição|Marca|Quantidade|Fornecedor|Preço unitário|Preço total|
 |:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
-|Plano de Internet|Internet banda larga 15 MB|N/A|12|Net e Vivo|R$ 84,90/mês|R$ 1.018,80|
-||||||||
-||||||||
+|Plano de Internet|Internet banda larga 15 MB|N/A|12 (por 4 meses)|Net e Vivo|R$ 114,90/mês|R$ 5.519,52|
+|MacBook Pro|Notebook Apple MacBook Pro 13" i5|Apple|3|Apple|R$ 9.000,00|R$ 27.000,00|
+|Inspiron 15 5000|Dell Inspiron 15 5000 i5|Dell|9|Dell|R$ 2.500,00|R$ 22.500,00|
+|Post-It|Pacote com 100 Post-Its|3M|1|NG Papelaria e Armarinho|R$ 9,00|R$ 9,00|
+|Cartolina|Cartolina cor preta|N/A|2|NG Papelaria e Armarinho|R$ 2,00|R$ 2,00|
