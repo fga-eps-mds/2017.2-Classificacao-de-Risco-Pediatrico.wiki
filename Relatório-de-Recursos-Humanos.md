@@ -26,7 +26,7 @@
 * <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/11-de-setembro-de-2017">Reunião 8 - 11/09/17</a>
 * <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/18-de-setembro-de-2017">Reunião 9 - 18/09/17</a>
 
-## 3 - Treinamentos
+## 3 - Desenvolvimento da Equipe
 
 <p align = "justify"> Foram realizados treinamentos para que a equipe estivesse familiarizada com as ferramentas a serem utilizadas no projeto. Abaixo temos o relatório dos treinamentos executados.
 
