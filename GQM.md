@@ -5,6 +5,7 @@
 |17 de setembro de 2017|1.0|Abertura do documento e primeira versão.|Marco Kuroiva|
 |22 de setembro de 2017|1.1| Redefinição das métricas |Marco Kuroiva|
 |23 de setembro de 2017|1.2| Detalhamento das métricas|Marco Kuroiva|
+|25 de setembro de 2017|1.3| Atualização das métricas|Marco Kuroiva|
 
 # Sumário
 
@@ -39,17 +40,17 @@ Garantir a qualidade do software representa uma série de vantagens no contexto 
 
 ### 2.2 - Questões
 
-**Q1 - O código está bem modularizado?**
+**Q1 - Quão manutenível está o código?**
 
-Diz respeito à uma boa prática da programação, que reflete na atomicidade dos métodos. Um código bem modularizado é mais fácil de se entender, manter e testar, além de obedecer o paradigma orientado a objetos.
+Tornar o código manutenível é de grande importância para qualquer organização. No futuro, isso pode significar a diferença entre evoluir o produto ou ter que refazê-lo. No geral, começar um projeto do zero é muito mais caro, portanto é importante prezar pela manutenibilidade do mesmo.
 
 **Q2 - O código foi testado?**
 
 Testar o código estabelece a confiança de que o sistema realiza aquilo que deveria realizar e que não realiza aquilo que não deveria. Trata-se de uma das formas mais diretas de se medir qualidade de um software e o seu principal objetivo é encontrar defeitos.
 
-**Q3 - O código segue uma folha de estilo?**
+**Q3 - O código está inteligível?**
 
-Seguir uma folha de estilo significa estabelecer um padrão estético para o código, tornando-o mais impessoal e evitando más práticas que possam ameaçar a sua legibilidade.
+Existem vários fatores que podem interferir na dificuldade de se entender um código, seguir uma folha de estilo, e documentar a nível de código são práticas que podem deixá-lo muito mais claro.
 
 ### 2.3 - Métricas
 
@@ -64,42 +65,41 @@ Seguir uma folha de estilo significa estabelecer um padrão estético para o có
 |Análise|AMLOC <= 10 - Bom (Esperado)</br>10 > AMLOC <= 13 Regular</br>AMLOC >13 Ruim |
 |Providênicias|Identificar métodos com um número elevado de linhas e considerar a sua refatoração.|
 
-|Métrica|M2 - Cobertura de Testes|
+
+|Métrica|M1 - Complexidade Ciclomática|
+|:--:|:--:|
+|Objetivo da Medição|Encontrar código altamente complexo e avaliar se ele precisa ser refatorado|
+|Descrição|A complexidade ciclomática traduz o número de “caminhos” que o algoritmo pode seguir em um determinado bloco de código. É considerado um sinal de instabilidade quando um bloco possui uma complexidade exagerada.|
+|Fórmula|Se o bloco de código for representado em um grafo direcionado:<br/>E-N+2xP<br/>Onde:<br/>E = Quantidade de setas<br/>N = Quantidade de nós<br/>P = Quantidade de componentes conectados|
+|Escala|Intervalar|
+|Coleta|Responsáveis: Equipe de GPP<br/>Periodicidade: Ao fim de cada iteração ou sprint |
+|Procedimentos|Executar o Radon a partir do comando “radon cc <diretório>”|
+|Análise|De acordo com a documentação da ferramenta Radon:<br/> 1-5 : A : baixo risco, bloco simples<br/>6-10 : B : baixo risco, bloco bem estruturado<br/>11-20: C: risco moderado, um pouco complexo<br/>21-30: D: risco acima do moderado, bloco complexo<br/>31-40: E: alto risco, complexidade alarmante<br/>41+: F: altíssimo risco, bloco instável|
+|Providênicias|Caso de um indicador com o ranking abaixo de ‘C’, considerar a refatoração do método|
+
+|Métrica|M2 - Duplicidade de Código|
+|:--:|:--:|
+|Objetivo da Medição|Identificar códigos parecidos ou idênticos.|
+|Descrição|Existe um princípio na programação chamado DRY (Don’t Repeat Yourself), ele se baseia na ideia de que o código deve ser singular, evitando redundâncias e futuras contradições no código que poderiam gerar bugs|
+|Fórmula|-|
+|Escala|Nominal (Mass)|
+|Coleta|Responsáveis: Equipe de GPP<br/>Periodicidade: Ao fim de cada iteração ou sprint|
+|Procedimentos|Verificar as issues de duplicação no codeclimate|
+|Análise|Se: <br/>Mass < 100 - ok <br/> 100 > Mass < 300 - avaliar  <br/>Mass > 300 - refatorar|
+|Providênicias|Considerar criar uma história técnica para a refatoração do código|
+
+|Métrica|M3 - Cobertura de Testes|
 |:--:|:--:|
 |Objetivo da Medição|Avaliar o percentual do código que passou por procedimentos de testes unitários.|
 |Descrição|Trata-se da razão entre o número total de linhas de código e o número de linhas testadas.|
-|Fórmula|LOC/linhas testadas|
+|Fórmula|linhas testadas/LOC*100 %|
 |Escala|Racional|
 |Coleta|Responsáveis: Equipe de GPP<br/>Periodicidade: Ao fim de cada iteração ou sprint|
 |Procedimentos|Executar  comando “py.test --cov=<diretório>”, para um relatório na web, execute ‘coverage html”|
 |Análise|Para a primeira release: Esperado >= 30%<br/> Para a segunda release: Esperado >= 90%|
 |Providênicias|Alocar mais membros para a realização de testes<br/>Gerar mais histórias técnicas focadas em testes<br/>Aplicar a política de sempre testar assim que implementar|
 
-
-|Métrica|M3 - Complexidade Ciclomática|
-|:--:|:--:|
-|Objetivo da Medição||
-|Descrição||
-|Fórmula||
-|Escala||
-|Coleta|Responsáveis: Equipe de GPP<br/>Periodicidade: Ao fim de cada iteração ou sprint |
-|Procedimentos|Executar o Radon a partir do comando “radon cc <diretório>”|
-|Análise|De acordo com a documentação da ferramenta Radon:<br/> 1-5 : A : baixo risco, bloco simples<br/>6-10 : B : baixo risco, bloco bem estruturado<br/>11-20: C: risco moderado, um pouco complexo<br/>21-30: D: risco acima do moderado, bloco complexo<br/>31-40: E: alto risco, complexidade alarmante<br/>41+: F: altíssimo risco, bloco instável|
-|Providênicias|Caso de um indicador com o ranking abaixo de ‘C’, considerar a refatoração do método|
-
-|Métrica|M4 - Duplicidade de Código|
-|:--:|:--:|
-|Objetivo da Medição|Identificar códigos parecidos ou idênticos.|
-|Descrição|Código duplicado é um indicador de que um bloco de código poderia ser separado em um método e para ser utilizado mais uma vez, ao invés de repeti-lo.|
-|Fórmula|-|
-|Escala||
-|Coleta|Responsáveis: Equipe de GPP<br/>Periodicidade: Ao fim de cada iteração ou sprint|
-|Procedimentos||
-|Análise||
-|Providênicias|Considerar criar uma história técnica para a refatoração do código|
-
-
-|Métrica|M5 - Violações à Folha de Estilo|
+|Métrica|M4 - Violações à Folha de Estilo|
 |:--:|:--:|
 |Objetivo da Medição|Certificar de que a folha de estilo está sendo rigorosamente obedecida|
 |Descrição|Contagem do número de vezes que alguma regra da folha de estilo foi violada|
@@ -109,6 +109,17 @@ Seguir uma folha de estilo significa estabelecer um padrão estético para o có
 |Procedimentos|Executar o comando “flake8 --count .”|
 |Análise|Não será aceita nenhuma violação à folha de estilo|
 |Providênicias|O código deve passar pela análise do flake8 antes de ser commitado|
+
+|Métrica|M5 - Comentários por liha de código|
+|:--:|:--:|
+|Objetivo da Medição|Garantir que o código esteja bem documentado a nível de código.|
+|Descrição|Os comentários são a documentação a nível de código, e se bem aplicados, tornam o código mais fácil de ser compreendido.|
+|Fórmula|Linhas de Comentários/Linhas de Código|
+|Escala|Racional|
+|Coleta|Responsáveis: Equipe de GPP</br>Periodicidade: Ao fim de cada iteração ou sprint|
+|Procedimentos|Executar o comando “radon raw <diretório>”|
+|Análise|Estudos realizados por Capers Jones na IBM indicaram que a densidade de um comentário a cada 10 sentenças parecia ser o número ótimo para clareza do código|
+|Providênicias|Caso o número esteja abaixo de 0.1 em algum bloco de código, incentivar o uso de comentários nos códigos como uma forma de documentação.|
 
 
 ### 2.4 - Rastreabilidade
