@@ -23,7 +23,9 @@
 
 ## 4 - Monitoramento e Controle
 
-<p align = "justify"> 
+<p align = "justify"> O monitoramento será realizado pela equipe de GPP até a finalização do projeto. Todos os planos serão válidos até o fim e mutáveis, caso haja necessidade de mudanças. Na primeira fase, por a metodologia exigir, é bem destacado a função de gerente que monitora o acompanhamento da equipe de desenvolvimento. Com base no PMBOK e no RUP, são confeccionado os planos que auxiliem na gerência e alguns artefatos que dão base para o desenvolvimento do software, respectivamente.
+
+<p align = "justify"> Na segunda fase os membros da equipe de desenvolvimento e da equipe de gerência são desenvolvedores independente dos papéis do SCRUM. Entretanto, a equipe de gerência continuará com o monitoramento e controle dos riscos, custos, cronograma, entre outros.
 
 ## 5 - Planos de Gerenciamento
 
