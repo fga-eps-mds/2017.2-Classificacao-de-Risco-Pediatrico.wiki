@@ -47,6 +47,7 @@
             <ul>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo</a></li>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relatório-de-Custo">Relatório de Custo</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Desempenho-das-Itera%C3%A7%C3%B5es">Relatório de desempenho</a></li>
             </ul>
          </details>
       </li>
