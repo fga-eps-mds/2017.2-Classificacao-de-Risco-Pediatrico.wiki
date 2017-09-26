@@ -5,7 +5,7 @@
 
 
 # 1 - Introdução
-Este documento é resultado do Plano de Gerenciamento de Qualidade(link) e visa a interpretação dos indicadores das métricas definidas no documento do GQM(link).
+Este documento é resultado do [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade) e visa a interpretação dos indicadores das métricas definidas no documento do [GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM).
 
 # 2 - Indicadores
 ## 2.1 - Cobertura de Testes
