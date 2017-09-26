@@ -66,7 +66,7 @@ Este documento tem como objetivo identificar os riscos que possam ameaçar o and
 
 |Membro de GPP|Responsabilidade|
 |:-----------------:|:----------:|
-|   Anderson Silva  | Todos os riscos na categoria "Organizacional"  |
+|   Anderson Silva  | Riscos na categoria "Organizacional"  |
 |   Jhonatan Alves  | Riscos na categoria de "Gerenciamento do Projeto"|
 |   Marco Kuroiva   | Riscos na subcategoria de "Requisitos" e "Qualidade" |
 | Marcelo Cristiano | Riscos da subcategoria "Técnico" e "Interfaces" |
@@ -109,8 +109,6 @@ Este documento tem como objetivo identificar os riscos que possam ameaçar o and
 
 
 ## 4 - Análise dos Riscos
-
-Esta análise visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível traçar uma matriz, onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado.
 
 ### 4.1 - Análise dos riscos negativos
 
