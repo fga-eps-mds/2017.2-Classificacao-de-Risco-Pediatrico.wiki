@@ -6,8 +6,23 @@
 |22 de setembro de 2017|1.1| Redefinição das métricas |Marco Kuroiva|
 |23 de setembro de 2017|1.2| Detalhamento das métricas|Marco Kuroiva|
 |25 de setembro de 2017|1.3| Atualização das métricas|Marco Kuroiva|
+|26 de setembro de 2017|1.3.1| Atualização Sumário|Jhonatan Alves|
 
 # Sumário
+
+[1 - Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#1---introdu%C3%A7%C3%A3o)
+
+[2 - Definição do GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#2---defini%C3%A7%C3%A3o-do-gqm)
+
+>[2.1 - Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#21---objetivos)
+
+>[2.2 - Questões](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#22---quest%C3%B5es)
+
+>[2.3 - Métricas](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#23---m%C3%A9tricas)
+
+>[2.4 - Rastreabilidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#24---rastreabilidade)
+
+[3 - Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM#3---refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ## 1 - Introdução
 
