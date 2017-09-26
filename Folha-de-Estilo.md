@@ -5,6 +5,7 @@
 | 14/09/2017 | 0.1 | Abertura do documento | Diego Resende, João Vitor, Lucas Gomes, Victor Alves |
 | 18/09/2017 | 0.2 | Desenvolvimento dos tópicos | Bruno Dantas, João Vitor, Paulo Victor |
 | 23/09/2017 | 1.0 | Adição do Tópico de Padronização | João Vitor, Lucas Gomes, Diego Resende |
+| 25/09/2017 | 1.1 | Adição do Tópico Commit | Bruno Dantas | 
 
                                                                                             
 # Sumário
@@ -17,7 +18,8 @@
 [6. Importações](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#5importa%C3%A7%C3%B5es)<br /><br />
 [7. Comentários](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#6-coment%C3%A1rios)<br /><br />
 [8. Nomenclatura](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#7-nomenclatura)<br /><br />
-[9. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo#8-refer%C3%AAncias)<br /><br />
+[9. Commit](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo/_edit#9-commit)<br /><br />
+[10. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Folha-de-Estilo/_edit#10-refer%C3%AAncias)<br /><br />
 
 
 
@@ -255,7 +257,43 @@ another comment line
 #### 8.4 Os nomes de pacotes e módulos devem ser curtos, todos com letras minúsculas. Os sublinhados podem ser usados no nome do módulo se melhorar a legibilidade.
 #### 8.5 Os nomes das funções devem ser minúsculas, com palavras separadas por sublinhados, conforme necessário, para melhorar a legibilidade.
 
-## 9. Referências
+## 9. Commit
+
+### 9.1 A política de commit possui várias tags, que permite toda a equipe entenda de forma clara e rápida do que trata se o conteúdo do commit.
+
+### 9.2 Essas tags são representadas com letras maiúsculas,  escritas em inglês e entre colchetes. São elas:
+
+#### 9.2.1 CODE - usada sempre que feita alguma alteração na parte de codificação.
+
+##### Exemplo:
+
+[CODE] First commit.
+
+#### 9.2.2 TEST - usada sempre que feita alguma alteração na parte de testes.
+
+##### Exemplo:
+
+[TEST] Configuring tests on travis.yml.
+
+#### 9.2.3 CI - usado sempre que feita alguma alteração na configuração do projeto.
+
+##### Exemplo:
+
+[CI] Configuring continuous integration.
+
+#### 9.2.4 FILE - usada sempre que feita alguma alteração em algum arquivo ou documento.
+
+##### Exemplo:
+
+[FILE] Create gitignore.
+
+### 9.3 Após as tags deve ser utilizado um espaçamento e iniciar uma frase em inglês que descreva a alteração feita, esta deve começar com letra maiúscula e terminar com ponto final.
+
+##### Exemplo:
+
+[CODE] Second commit.
+
+## 10. Referências
 Disponível em <https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo> Acesso em 18 de Novembro de 2017.<br />
 Disponível em <https://www.python.org/dev/peps/pep-0008/> Acesso em 18 de Novembro de 2017.
 
