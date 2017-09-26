@@ -4,6 +4,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |06 de setembro de 2017| 1.0| Criação do Template inicial| Jhonatan Alves|
 |09 de setembro de 2017| 1.1| Finalização dos tópicos Gerenciamento dos membros do projeto, Treinamento e Controle e Acompanhamento da equipe| Jhonatan Alves|
+|25 de setembro de 2017| 1.0| Atualização do tópico Desenvolvimento da Equipe| Jhonatan Alves|
 
 ## Sumário
 
@@ -21,7 +22,7 @@
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#5---gerenciamento-dos-membros-do-projeto">5 - Gerenciamento dos membros do projeto</a>
 
-<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#6---treinamentos">6 - Treinamentos</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#6---desenvolvimento-da-equipe">6 - Desenvolvimento da Equipe</a>
 
 <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#7---controle-e-acompanhamento-da-equipe">7 - Controle e Acompanhamento da equipe</a>
 
@@ -71,9 +72,9 @@
 
 <p align = "justify"> Caso haja problemas em relação aos membros da equipe como desistência ou impossibilidade de continuar no projeto as ações a serem tomadas estão descritas no Plano de Gerenciamento de Riscos e consistem basicamente em realocar as atividades de tal membro entre os demais.
 
-## 6 - Treinamentos
+## 6 - Desenvolvimento da Equipe
 
-<p align = "justify"> As atividades de treinamento serão realizadas com base no perfil da equipe para que todos estejam alinhado em relação às necessidades de conhecimento para o desenvolvimento das atividades do projeto. No Relatório de Recursos Humanos estão descritos os treinamentos a serem realizados e o acompanhamento dos já realizados.
+<p align = "justify"> As atividades de desenvolvimento da equipe serão treinamentos realizados com base no perfil da equipe para que todos estejam alinhado em relação às necessidades de conhecimento para o desenvolvimento das atividades do projeto. No Relatório de Recursos Humanos estão descritos os treinamentos a serem realizados e o acompanhamento dos já realizados.
 
 ## 7 - Controle e Acompanhamento da equipe
 
