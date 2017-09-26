@@ -7,6 +7,10 @@
 
 ## Sumário
 
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%A3o#1---objetivo">1 - Objetivo</a>
+
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%A3o#2---produtos-e-servi%C3%A7os">2 - Produtos e Serviços</a>
+
 ## 1 - Objetivo
 
 <p align = "justify"> Este relatório apresenta as aquisições realizadas no projeto e seus dados de acordo com o especificado no <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Aquisição">Plano de Gerenciamento de Aquisição</a>.
