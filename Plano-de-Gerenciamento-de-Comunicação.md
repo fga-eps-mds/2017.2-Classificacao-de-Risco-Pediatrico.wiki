@@ -7,17 +7,17 @@
 
 ## Sumário
 
-<a href="">1 - Objetivo</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#1---objetivo">1 - Objetivo</a>
 
-<a href="">2 - Ferramentas de comunicação</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#2---ferramentas-de-comunica%C3%A7%C3%A3o">2 - Ferramentas de comunicação</a>
 
-<a href="">3 - Estratégia de comunicação</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#3---estrat%C3%A9gia-de-comunica%C3%A7%C3%A3o">3 - Estratégia de comunicação</a>
 
-><a href="">3.1 - Comunicação Interna</a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#31---comunica%C3%A7%C3%A3o-interna">3.1 - Comunicação Interna</a>
 
-><a href="">3.2 - Comunicação Externa</a>
+><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#32---comunica%C3%A7%C3%A3o-externa">3.2 - Comunicação Externa</a>
 
-<a href="">4 - Referências</a>
+<a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#4---refer%C3%AAncias">4 - Referências</a>
 
 ## 1 - Objetivo
 
