@@ -103,8 +103,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 | Atores | Descrição |
 |---|---|
-| Administrador| Irá gerenciar o software, ele que permitirá a análise estatística dos prognósticos.|
-| Atendente| Será o usuário principal da plataforma, através dela que irá ser possível fazer as classificações de risco, e em casos emergenciais cadastrar pacientes e gerir fila de atendimento. |
+| Administrador| Irá gerenciar o software e efetuar a análise estatística dos prognósticos.|
+| Atendente| Será o usuário principal da plataforma, através do qual irá ser possível fazer as classificações de risco, e em casos emergenciais cadastrar pacientes e gerir fila de atendimento. |
 | Funcionário| Será responsável pelo cadastro dos pacientes e pela gestão da fila de atendimento. |
 
 ### 4.2 Diagrama de Casos de Uso
