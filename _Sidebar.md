@@ -79,7 +79,6 @@
          <details><summary>Partes Interessadas</summary> 
             <ul>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Partes-Interessadas">Plano de Gerenciamento de Partes Interessadas</a></li>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-de-Partes-Interessadas">Relatório de Partes Interessadas</a></li>
             </ul>
          </details>
       </li>
