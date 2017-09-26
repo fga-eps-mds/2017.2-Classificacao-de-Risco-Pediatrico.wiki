@@ -15,11 +15,14 @@
 
 <p align = "justify"> Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido.
 
+<p align = "justify"> Este projeto será desenvolvido em duas partes adotando diferentes metodologias em cada uma. Na primeira fase do projeto será adotada a metodologia tradicional, onde teremos um processo definido e faremos a primeira entrega com base nas atividades desenvolvidas nesse ciclo. Para a segunda entrega do projeto teremos um ciclo adaptativo baseando se na metodologia ágil para o desenvolvimento das atividades da segunda entrega. Haverá um processo de transição de uma metodologia a outra a ser gerenciado pela equipe de gerência de forma que seja feita com os menores riscos possíveis ao desenvolvimento do projeto.
 
+## 3 - Baseline de Escopo
 
-## 3 - Baselines
+<p align = "justify"> Abaixo temos a estrutura analítica do projeto utilizada no gerenciamento de escopo do projeto.
 
-<p align = "justify"> 
+![EAP](images/EAPV3.png)
+<p align = "center"><i>EAP - Estrutura Analítica do Projeto versão 0.3</i>
 
 ## 4 - Monitoramento e Controle
 
