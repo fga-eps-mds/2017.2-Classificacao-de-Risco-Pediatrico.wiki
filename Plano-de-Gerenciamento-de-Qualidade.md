@@ -6,6 +6,7 @@
 |17 de setembro de 2017|0.2| Definição do GQM|Marco Kuroiva|
 |20 de setembro de 2017|1.0| Redefinição do template e primeira versão completa|Marco Kuroiva|
 |26 de setembro de 2017|1.1| Atualização das Ferramentas|Marco Kuroiva|
+|26 de setembro de 2017|1.1.1| Atualização Sumário|Jhonatan Alves|
 
 
 # Sumário
@@ -13,9 +14,23 @@
 
 [2- Planejamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#2---planejamento)
 
+>[2.1 - Ferramentas e Técnicas do Plano](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#21---ferramentas-e-t%C3%A9cnicas-do-plano)
+
+>>[2.1.1 - Custo de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#211---custo-de-qualidade)
+
+>>[2.1.2 - Métricas de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#212---m%C3%A9tricas-de-qualidade)
+
+>>[2.1.3 - Auditorias de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#213---auditorias-de-qualidade)
+
+>>[2.1.4 - Inspeção](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#214---inspe%C3%A7%C3%A3o)
+
+>>[2.1.5 - GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#215---gqm)
+
 [3- Garantia de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#3---garantia-de-qualidade)
 
 [4- Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#4---monitoramento-e-controle)
+
+>[4.1 - Ferramentas para a coleta das métricas](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#41---ferramentas-para-a-coleta-das-m%C3%A9tricas)
 
 [5- Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade#5---refer%C3%AAncias)
 
