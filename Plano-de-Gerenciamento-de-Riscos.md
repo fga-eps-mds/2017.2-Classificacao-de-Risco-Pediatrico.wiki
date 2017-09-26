@@ -4,6 +4,7 @@
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |31 de agosto de 2017| 0.1| Definição de Template| Thiago Lima|
 |13 de setembro de 2017|1.0|Primeira versão do documento|Marco Kuroiva|
+|26 de setembro de 2017|1.1| Correções nas Análises dos Riscos| Marco Kuroiva|
 
 
 ## Sumário
@@ -35,12 +36,47 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 * **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.
 
 
-### 3.1 - Categorização dos Riscos
+### 3.1 - Estrutura Analítica dos Riscos
 
-Uma das ferramentas para agrupar as possíveis causas de riscos que o PMBOK recomenda é a Estrutura Analítica de Riscos (EAR). Trata-se de uma árvore que possui uma hierarquia com categorias e subcategorias que ajuda a equipe a considerar a fonte do risco para poder tratá-lo adequadamente. Cada projeto pode ter a sua própria EAR, que considere as características específicas da organização.
+Uma das ferramentas para agrupar as possíveis causas de riscos que o PMBOK recomenda é a Estrutura Analítica dos Riscos (EAR). Trata-se de uma árvore que possui uma hierarquia com categorias e subcategorias que ajuda a equipe a considerar a fonte do risco para poder tratá-lo adequadamente. Cada projeto pode ter a sua própria EAR, que considere as características específicas da organização.
 Para o atual projeto, foi definida a seguinte EAR:
 
 ![EAR](images/EAR.png)
+
+#### 3.2 - Descrição da EAR
+
+* Técnico
+
+|Subcategoria|Descrição|
+|:----------:|:-------:|
+|Requisitos|Envolve os riscos que podem ser gerados em decorrência de erros na elicitação de requisitos|
+|Tecnologia|São os riscos relacionados à tecnologia utilizada para o desenvolvimento, como ferramentas e ambiente|
+|Interfaces|São os riscos gerados a partir da complexidade do desenvolvimento e à usabiliade do produto|
+|Qualidade| Inclui os riscos relacionados às características e métricas do produto final|
+
+* Externo
+
+|Subcategoria|Descrição|
+|:----------:|:-------:|
+|Mercado|Envolve os riscos relacionados às variáveis de negócios, concorrância e mercado|
+|Cliente|São os riscos que relacionados ao cliente e ao que ele pode fornecer à organização|
+
+* Organizacional
+
+|Subcategoria|Descrição|
+|:----------:|:-------:|
+|Dependências do Projeto|Envolve os riscos de fatores organizacionais que possam afetar as atividades da organização|
+|Financiamento|São os riscos financeiros do pojeto|
+|Priorização|Inclui os riscos de tomada de decisão das atividades|
+|Recursos Humanos|São os riscos relacionados aos membros da organização|
+
+* Gerenciamento de Projeto
+
+|Subcategoria|Descrição|
+|:----------:|:-------:|
+|Planejamento|Sâo riscos gerados nas atividades de planejamento do projeto|
+|Controle|Inclui os riscos de durante o monitoramento de atividades e controle das mesmas|
+|Comunicação|São os riscos relacionados ao uso de ferramentas de comunicação e a forma com que a informação flui entre os membros da organização|
 
 ## 4 - Registro-dos-Riscos
 
@@ -50,15 +86,22 @@ Os riscos são organizados em 2 grandes grupos: **positivos** e **negativos**, d
 
 A os riscos identificados devem ser organizados, no primeiro momento, em uma tabela com as colunas:
 
-|Risco|Descrição|Impacto|
-|:---:|:-------:|:-----:|
+|Risco|Descrição|Impacto| Categoria do EAR | Subcategoria do EAR |
+|:---:|:-------:|:-----:|:----------------:|:-------------------:|
 
 Na coluna “Riscos”, deve-se identificar o risco com o prefixo “RP”, para riscos positivos ou “RN” para riscos negativos, seguido do seu número; na coluna “Descrição”, uma breve explicação sobre o risco e em “Impacto”, identificar as consequências provocadas pela concretização deste risco.
 
-## 5 - Análise Qualitativa dos Riscos
+## 5 - Análise dos Riscos
 
 De acordo com o PMBOK, a análise qualitativa dos riscos é “o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto”.
-Para a realização desta análise, o PMBOK apresenta a matriz de probabilidade e impacto, que visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível definir a matriz onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado. Observe nas tabelas abaixo, como esses dados devem ser representados:
+
+Para a realização desta análise, o PMBOK apresenta a matriz de probabilidade e impacto, que visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível definir a matriz onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado. Observe como esses dados devem ser representados nos tópicos [5.1](LINK), [5.2](LINK) e [5.3](LINK)
+
+Do ponto de vista quantitativo, a análise "é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto”. As informações quantitativas obtidas a partir dessa análise corroboram com a tomada de decisões e planos de ação de cada risco identificado.
+
+No atual projeto, a análise quantitativa apresentará como saídas a atualização da:
+* Análise probabilística do projeto: Algumas estimativas são feitas e os custos e cronograma passam por uma reavaliação, de modo que, uma reserva de contingência deve ser definida. Neste projeto, a reserva de custo representará 15% do orçamento.
+* Lista priorizada de riscos quantificados: Esta lista inclui os riscos que apresentam maior ameaça ou maior oportunidade para o projeto.
 
 ### 5.1 - Probabilidade
 
@@ -90,14 +133,8 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 
 ![Tabela de prioridade](images/tabela_prioridade.png)
 
-## 6 - Análise Quantitativa dos Riscos
 
-De acordo com o PMBOK, “realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto”. As informações quantitativas obtidas a partir dessa análise corroboram com a tomada de decisões e planos de ação de cada risco identificado.
-No atual projeto, a análise quantitativa apresentará como saídas a atualização da:
-Análise probabilística do projeto: Algumas estimativas são feitas e os custos e cronograma passam por uma reavaliação, de modo que, uma reserva de contingência deve ser definida. No projeto atual, a reserva de custo representará 15% do orçamento.
-Lista priorizada de riscos quantificados: Esta lista inclui os riscos que apresentam maior ameaça ou maior oportunidade para o projeto.
-
-## 7 - Planejamento de Respostas aos Riscos
+## 6 - Planejamento de Respostas aos Riscos
 
 Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações.
 O PMBOK apresenta quatro estratégias para os riscos negativos:
@@ -121,11 +158,11 @@ Existem também quatro outras estratégias para os riscos positivos:
 **Aceitar:** Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente.
 
 
-## 8 - Controle dos Riscos
+## 7 - Controle dos Riscos
 
 Segundo o PMBOK, controlar os riscos é o processo de implementação de planos de respostas aos riscos, acompanhamento dos riscos identificados, monitoramento dos riscos residuais, identificação de novos riscos e avaliação da eficácia do processo de riscos durante todo o projeto.
 Durante o projeto, o riscos se encontrarão sob constante reavaliação e para a realização de um controle efetivo, a equipe estará sujeita a reuniões periódicas, execução do plano de comunicação, do plano de qualidade, monitoramento do EVM, entre outros. Desta forma, a equipe de Gerência estará sempre ciente dos custos, do andamento do projeto e da qualidade do produto, para que, caso haja necessidade, um plano de ação possa ser tomado em relação à algum risco.
 
-## 9 - Referências
+## 8 - Referências
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.

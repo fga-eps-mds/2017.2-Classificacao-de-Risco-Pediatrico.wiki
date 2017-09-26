@@ -7,8 +7,9 @@
 |31 de agosto de 2017|0.3|Identificação dos riscos positivos e interpretação dos riscos negativos|Marco Kuroiva|
 |01 de setembro de 2017|0.4|Definição do SWOT, planos de ação e EAR|Marco Kuroiva|
 |02 de setembro de 2017|0.5|Redefinição do EAR|Marco Kuroiva|
-|03 de setembro de 2017|0.6|Análise quantitativa e qualitativa dos riscos|Marco Kuroiva|
+|03 de setembro de 2017|0.6|Análise dos riscos|Marco Kuroiva|
 |13 de setembro de 2017|0.7|Atualização do template e correções|Marco Kuroiva|
+|25 de setembro de 2017|0.8|Correções e definição das Responsabilidades| Marco Kuroiva|
 
 
 ## Sumário
@@ -63,14 +64,16 @@ Este documento tem como objetivo identificar os riscos que possam ameaçar o and
 
 ## 2 - Papéis e Responsabilidades
 
+|Membro de GPP|Responsabilidade|
+|:-----------------:|:----------:|
+|   Anderson Silva  | Todos os riscos na categoria "Organizacional"  |
+|   Jhonatan Alves  | Riscos na categoria de "Gerenciamento do Projeto"|
+|   Marco Kuroiva   | Riscos na subcategoria de "Requisitos" e "Qualidade" |
+| Marcelo Cristiano | Riscos da subcategoria "Técnico" e "Interfaces" |
+|    Thiago Lima    | Riscos na categoria "Externo" |
 
 
 ## 3 - Identificar Riscos
-
-Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a coleta de informações, como Brainstorming, Técnica Delphi, Entrevistas e Análise da causa principal. Destas, foram utilizadas:
-* **Brainstorming:** A ideia do brainstorming é de reunir a equipe do projeto em uma sessão e aproveitar os vários pontos de vista do projeto para se obter uma lista de riscos.
-* **Análise da causa principal:** Ao realizar esta análise e identificar a causa principal de um risco, é possível identificar mais facilmente ações preventivas e de mitigação.
-* **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.
 
 ### 3.1 - SWOT
 
@@ -78,136 +81,70 @@ Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a col
 
 ### 3.2 - Riscos Negativos
 
-| Risco| Descrição | Impacto |
-|:----:|:---------:|:-------:|
-|RN1|A equipe de desenvolvimento não se adequar à tecnologia|Inviabilidade do projeto|
-|RN2|O sistema não ser intuitivo e fácil de usar|Não aceitação por parte do cliente|
-|RN3|Requisitos não levantados corretamente|Atraso no projeto, retrabalho e aumento do custo|
-|RN4|O cliente desejar alterar o escopo|Atraso no projeto, replanejamento, retrabalho e aumento do custo.
-|RN5|Greve na Universidade|Interrupção do projeto
-|RN6|Baixa produtividade da equipe|Atraso no projeto
-|RN7|Desistência de algum membro da equipe|Atraso no projeto, realocação de atividades e alteração no custo
-|RN8|Ausência temporária de algum membro da equipe|Realocação das atividades e comprometimento do desempenho da equipe|
-|RN9|Perda de equipamentos|Atraso no projeto, aumento dos custos|
-|RN10|O sistema não funciona corretamente|Não aprovação do sistema pelo cliente|
-|RN11|Problemas na comunicação|Problemas no planejamento e execução do projeto|
-|RN12|Não fornecimento de dados por parte do cliente|O sistema não funcionar|
-|RN13|Falta de disponibilidade do cliente|Dificuldade no levantamento de requisitos|
+| Risco| Descrição | Impacto | Categoria do EAR | Subcategoria do EAR |
+|:----:|:---------:|:-------:|:----------------:|:-------------------:|
+|RN1|A equipe de desenvolvimento não se adequar à tecnologia|Inviabilidade do projeto|Técnico|Tecnologia|
+|RN2|O sistema não ser intuitivo e fácil de usar|Não aceitação por parte do cliente|Técnico|Complexidade e interfaces|
+|RN3|Requisitos não levantados corretamente|Atraso no projeto, retrabalho e aumento do custo|Técnico|Requisitos|
+|RN4|O cliente desejar alterar o escopo|Atraso no projeto, replanejamento, retrabalho e aumento do custo.|Técnico|Requisitos|
+|RN5|Greve na Universidade|Interrupção do projeto|Técnico|Requisitos|
+|RN6|Baixa produtividade da equipe|Atraso no projeto|Técnico|Requisitos|
+|RN7|Desistência de algum membro da equipe|Atraso no projeto, realocação de atividades e alteração no custo|Organizacional|Recursos Humanos|
+|RN8|Ausência temporária de algum membro da equipe|Realocação das atividades e comprometimento do desempenho da equipe|Organizacional|Recursos Humanos|
+|RN9|Perda de equipamentos|Atraso no projeto, aumento dos custos|Organizacional|Recursos|
+|RN10|O sistema não funciona corretamente|Não aprovação do sistema pelo cliente|Técnico|Tecnologia|
+|RN11|Problemas na comunicação|Problemas no planejamento e execução do projeto|Gerenciamento do projeto|Comunicação|
+|RN12|Não fornecimento de dados por parte do cliente|O sistema não funcionar|Externo|Cliente|
+|RN13|Falta de disponibilidade do cliente|Dificuldade no levantamento de requisitos|Externo|Cliente|
 
 ### 3.3 - Riscos positivos
 
-| Risco| Descrição | Impacto |
-|:----:|:---------:|:-------:|
-|RP1|A equipe se adaptar rapidamente à tecnologia|Desenvolvimento mais rápido e maior qualidade no código|
-|RP2|A equipe apresentar alta produtividade|Maior qualidade nos artefatos e no produto final|Organizacional|
-|RP3|Entrega antecipada de funcionalidades|Tempo pode ser alocado para o cumprimento de outras tarefas|
-|RP4|Alta disponibilidade do cliente|Facilidade no levantamento dos requisitos e validações|
-|RP5|O software despertar interesse de terceiros|Chance de prosseguimento do projeto pós-disciplina|
+| Risco| Descrição | Impacto | Categoria do EAR | Subcategoria do EAR |
+|:----:|:---------:|:-------:|:----------------:|:-------------------:|
+|RP1|A equipe se adaptar rapidamente à tecnologia|Desenvolvimento mais rápido e maior qualidade no código|Técnico|Tecnologia|
+|RP2|A equipe apresentar alta produtividade|Maior qualidade nos artefatos e no produto final|Organizacional|Recursos Humanos|
+|RP3|Entrega antecipada de funcionalidades|Tempo pode ser alocado para o cumprimento de outras tarefas|Organizacional|Recursos Humanos|
+|RP4|Alta disponibilidade do cliente|Facilidade no levantamento dos requisitos e validações|Externo|Cliente|
+|RP5|O software despertar interesse de terceiros|Chance de prosseguimento do projeto pós-disciplina|Externo|Mercado|
 
 
-## 4 - Análise Qualitativa
-
-### 4.1 - Estrutura Analítica de Riscos (EAR)
-
-![Diagrama EAR](images/EAR.png)
-
-### 4.2 - Análise Qualitativa dos riscos negativos
-
-| Risco| Descrição | Categoria do EAR | Subcategoria do EAR |
-|:----:|:---------:|:----------------:|:-------------------:|
-|RN1|A equipe de desenvolvimento não se adequar à tecnologia|Técnico|Tecnologia|
-|RN2|O sistema não ser intuitivo e fácil de usar|Técnico|Complexidade e interfaces|
-|RN3|Requisitos não levantados corretamente|Técnico|Requisitos|
-|RN4|O cliente desejar alterar o escopo|Técnico|Requisitos|
-|RN5|Greve na Universidade|Técnico|Requisitos|
-|RN6|Baixa produtividade da equipe|Técnico|Requisitos|
-|RN7|Desistência de algum membro da equipe|Organizacional|Recursos Humanos|
-|RN8|Ausência temporária de algum membro da equipe|Organizacional|Recursos Humanos|
-|RN9|Perda de equipamentos|Organizacional|Recursos|
-|RN10|O sistema não funciona corretamente|Técnico|Tecnologia|
-|RN11|Problemas na comunicação|Gerenciamento do projeto|Comunicação|
-|RN12|Não fornecimento de dados por parte do cliente|Externo|Cliente|
-|RN13|Falta de disponibilidade do cliente|Externo|Cliente|
-
-### 4.3 - Análise Qualitativa dos riscos positivos
-
-| Risco| Descrição | Categoria do EAR | Subcategoria do EAR |
-|:----:|:---------:|:----------------:|:-------------------:|
-|RP1|A equipe se adaptar rapidamente à tecnologia|Técnico|Tecnologia|
-|RP2|A equipe apresentar alta produtividade|Organizacional|Recursos Humanos|
-|RP3|Entrega antecipada de funcionalidades|Organizacional|Recursos Humanos|
-|RP4|Alta disponibilidade do cliente|Externo|Cliente|
-|RP5|O software despertar interesse de terceiros|Externo|Mercado|
-
-## 5 - Análise Quantitativa
+## 4 - Análise dos Riscos
 
 Esta análise visa categorizar os riscos de acordo com a sua probabilidade e o seu impacto no projeto. Tendo em vista o resultado destes, é possível traçar uma matriz, onde esses fatores, juntos, definem o nível de prioridade na qual o risco deve ser tratado.
 
-### 5.1 - Probabilidade
-
-|Classificação da probabilidade|Intervalo|Representação na matriz|
-|:---:|:---:|:---:|
-|Muito baixa|Menor que 20%|1|
-|Baixa|Entre 21% e 40%|2|
-|Média|Entre 41% a 60%|3|
-|Alta|Entre 61% e 80%|4|
-|Muito Alta|Acima de 80%|5|
-
-### 5.2 - Impacto
-
-|Classificação do Impacto|Representação na matriz|
-|:---:|:---:|
-|Muito baixa|1|
-|Baixa|2|
-|Média|3|
-|Alta|4|
-|Muito Alta|5|
-
-### 5.3 - Prioridade
-
-A tabela abaixo, é uma matriz que define a prioridade de um determinado risco, baseando-se no cálculo de Probabilidade x Impacto.
-
-![Tabela prob x impact](images/tabela_prob_impact.png)
-
-A partir dos índices de Prioridade definidos acima, classificamos da seguinte forma:
-
-![Tabela de prioridade](images/tabela_prioridade.png)
-
-## 6 - Análise Qualitativa
-
-### 6.1 - Análise qualitativa dos riscos negativos
+### 4.1 - Análise dos riscos negativos
 
 |Risco|Descrição|Probabilidade|Impacto|Prioridade|
 |:---:|:-------:|:-----------:|:-----:|:--------:|
-|RN1|A equipe de desenvolvimento não se adequar à tecnologia|Moderada|Muito Alto||
-|RN2|O sistema não ser intuitivo e fácil de usar|Baixa|Alto||
-|RN3|Requisitos não levantados corretamente|Baixa|Alto||
-|RN4|O cliente desejar alterar o escopo|Moderada|Alto||
-|RN5|Greve na Universidade|Baixa|Muito Alto||
-|RN6|Baixa produtividade da equipe|Baixa|Alto||
-|RN7|Desistência de algum membro da equipe|Baixa|Moderado||
-|RN8|Ausência temporária de algum membro da equipe|Moderada|Moderado||
-|RN9|Perda de equipamentos|Muito Baixa|Moderado||
-|RN10|O sistema não funciona corretamente|Moderada|Muito Alto||
-|RN11|Problemas na comunicação|Moderada|Alto||
-|RN12|Não fornecimento de dados por parte do cliente|Moderada|Muito Alto||
-|RN13|Falta de disponibilidade do cliente|Baixa|Muito Alto||
+|RN1|A equipe de desenvolvimento não se adequar à tecnologia|Moderada|Muito Alto|Alto|
+|RN2|O sistema não ser intuitivo e fácil de usar|Baixa|Alto|Média|
+|RN3|Requisitos não levantados corretamente|Baixa|Alto|Média|
+|RN4|O cliente desejar alterar o escopo|Moderada|Alto|Média|
+|RN5|Greve na Universidade|Baixa|Muito Alto|Média|
+|RN6|Baixa produtividade da equipe|Baixa|Alto|Baixa|
+|RN7|Desistência de algum membro da equipe|Baixa|Moderado|Baixa|
+|RN8|Ausência temporária de algum membro da equipe|Moderada|Moderado|Média|
+|RN9|Perda de equipamentos|Muito Baixa|Moderado|Baixa|
+|RN10|O sistema não funciona corretamente|Moderada|Muito Alto|Alta|
+|RN11|Problemas na comunicação|Moderada|Alto|Média|
+|RN12|Não fornecimento de dados por parte do cliente|Moderada|Muito Alto|Alta|
+|RN13|Falta de disponibilidade do cliente|Baixa|Muito Alto|Média|
 
 
-### 6.2 - Análise qualitativa dos riscos positivos
+### 4.2 - Análise dos riscos positivos
 
 |Risco|Descrição|Probabilidade|Impacto|Prioridade|
 |:---:|:-------:|:-----------:|:-----:|:--------:|
-|RP1|A equipe se adaptar rapidamente à tecnologia|Média|Muito Alto||
-|RP2|A equipe apresentar alta produtividade|Média|Alto||
-|RP3|Entrega antecipada de funcionalidades|Baixa|Médio||
-|RP4|Alta disponibilidade do cliente|Alta|Alto||
-|RP5|O software despertar interesse de terceiros|Baixa|Baixo||
+|RP1|A equipe se adaptar rapidamente à tecnologia|Média|Muito Alto|Alta|
+|RP2|A equipe apresentar alta produtividade|Média|Alto|Média|
+|RP3|Entrega antecipada de funcionalidades|Baixa|Médio|Baixa|
+|RP4|Alta disponibilidade do cliente|Alta|Alto|Alta|
+|RP5|O software despertar interesse de terceiros|Baixa|Baixo|Baixa|
 
 
-## 7 - Planejar Respostas aos Riscos
+## 5 - Planejar Respostas aos Riscos
 
-### 7.1 - Respostas aos riscos negativos
+### 5.1 - Respostas aos riscos negativos
 
 |Risco|Descrição|Estraégia|Plano de Resposta|
 |:---:|:-------:|:-------:|:---------------:|
@@ -226,7 +163,7 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RN13|Falta de disponibilidade do cliente|Aceitar|-|
 
 
-### 7.2 - Respostas ao riscos positivos
+### 5.2 - Respostas ao riscos positivos
 
 |Risco|Descrição|Estratégia|Plano de Respostas|
 |:---:|:-------:|:--------:|:----------------:|
@@ -236,6 +173,6 @@ A partir dos índices de Prioridade definidos acima, classificamos da seguinte f
 |RP4|Alta disponibilidade do cliente|Explorar|Realizar reuniões e validações sempre que possível|
 |RP5|O software despertar interesse de terceiros|Explorar|Avaliar novas possibilidades para o projeto|
 
-## 8 - Referências
+## 6 - Referências
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
