@@ -27,13 +27,13 @@
 
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
-| ![slack](images/logo_slack.png | width=60) |<i>Slack</i>|Meio de comunicação interna principal. A comunicação entre os membros do time deve ser feita preferencialmente por essa ferramenta.|
-| ![whatsapp](images/logo_wpp.png | width=60) |<i>WhatsApp</i>|Meio de comunicação principal com o cliente.|
-| ![bitrix24](images/logo_bitrix.png | width=60) |<i>Bitrix24</i>|Organização de atividades e seus respectivos prazos e responsáveis.|
-| ![discord](images/logo_discord.png | width=60) |<i>Discord</i>|Realização de reuniões não presenciais entre os membros da equipe.|
-| ![hangouts](images/logo_hangouts.png | width=60) |<i>Google Hangouts</i>|Realização de reuniões não presenciais entre os membros da equipe onde seja necessário o compartilhamento de tela ou utilização de algum outro recurso não disponível no <i>Discord</i>.|
-| ![github](images/logo_github.png | width=60) |<i>GitHub</i>|Versionamento do código e apresentação dos documentos na Wiki.|
-| ![drive](images/logo_drive.png | width=60) |<i>Google Drive</i>|Armazenamento de arquivos e documentos compartilhados entre os membros da equipe.|
+| ![slack](images/logo_slack.png width=60) |<i>Slack</i>|Meio de comunicação interna principal. A comunicação entre os membros do time deve ser feita preferencialmente por essa ferramenta.|
+| ![whatsapp](images/logo_wpp.png width=60) |<i>WhatsApp</i>|Meio de comunicação principal com o cliente.|
+| ![bitrix24](images/logo_bitrix.png width=60) |<i>Bitrix24</i>|Organização de atividades e seus respectivos prazos e responsáveis.|
+| ![discord](images/logo_discord.png width=60) |<i>Discord</i>|Realização de reuniões não presenciais entre os membros da equipe.|
+| <img src="images/logo_hangouts.png" width="48"> |<i>Google Hangouts</i>|Realização de reuniões não presenciais entre os membros da equipe onde seja necessário o compartilhamento de tela ou utilização de algum outro recurso não disponível no <i>Discord</i>.|
+| ![github](images/logo_github.png width=60) |<i>GitHub</i>|Versionamento do código e apresentação dos documentos na Wiki.|
+| ![drive](images/logo_drive.png width=60) |<i>Google Drive</i>|Armazenamento de arquivos e documentos compartilhados entre os membros da equipe.|
 
 ## 3 - Estratégia de comunicação
 
