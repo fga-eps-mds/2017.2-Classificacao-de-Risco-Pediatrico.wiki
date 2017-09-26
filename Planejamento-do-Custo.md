@@ -25,7 +25,9 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 
 <p align="justify">A estimativa de custos é um processo que age com base nos entregáveis do projeto, com base nesses entregáveis é estimado o investimento monetário necessário para realizar a atividade/processo que consiste o projeto  Classificação de Risco Pediátrico.</p> 
 <p align="justify">O PMBOK referência várias técnicas para estimar custos, como o modelo Estimativa de 3 pontos. Porém optamos por utilizar um método que difere essa técnica.</p> 
-<p align="justify">Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-do-Tempo) já foi estimada, e temos o [valor hora](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Or%C3%A7amento) que foi calculado para alunos da UnB Gama, de 13,50 reais, podemos então realizar nossa estimativa de custos com base no tempo estimado multiplicado pelo valor definido para os membros.</p>
+
+Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-do-Tempo) já foi estimada, e temos o [valor hora](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Or%C3%A7amento) que foi calculado para alunos da UnB Gama, de 13,50 reais, podemos então realizar nossa estimativa de custos com base no tempo estimado multiplicado pelo valor definido para os membros.
+
 <p align="justify">Para ilustrar, considerando que uma atividade demore 10 horas para ser realizada, para estimar o custo basta multiplicar o número de horas pelo o valor acordado pela mão de obra. Então 10 * 13,50,
  logo essa atividade tem valor estimado em 135 reais.</p>
 
@@ -43,6 +45,7 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 <p align="justify">Controlar os custos é o processo de monitoramento do andamento do projeto para atualização no seu orçamento e gerenciamento das mudanças feitas na linha de base de custos. O principal benefício deste processo é fornecer os meios de se reconhecer a variação do planejado a fim de tomar medidas corretivas e preventivas, minimizando assim o risco.</p>
 
 <p align="justify"> Existem três variáveis importantes para realizar o controle de custos:</p>
+
 |    Indicador    |  Descrição |        
 |:----------:|:-------:|
 | Valor planejado | Valor planejado (**VP**) é o orçamento autorizado designado ao trabalho agendado. | 
