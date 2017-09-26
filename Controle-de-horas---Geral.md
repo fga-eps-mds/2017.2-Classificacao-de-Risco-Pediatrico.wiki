@@ -12,7 +12,7 @@ Durante o mesmo período, cada membro trabalhou essa quantidade de horas:
 
 ![](https://i.imgur.com/o78Qyep.png)
 
-O que resultou em um total de **986.04** horas trabalhas.
+O que resultou em um total de **986.04** horas trabalhadas.
 
 ![](https://i.imgur.com/JiUl8pB.png?2)
 
