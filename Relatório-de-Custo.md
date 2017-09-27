@@ -33,7 +33,7 @@
 
 ## Considerações
 
-* Em todas iterações existia uma atividade chamada Outras atividades, é um conjunto de atividades não previstas e ou tempo gasto refatorando documentos ou ainda tempo gasto realizando monitoramento e controle.  
+* Em todas Iterações existe uma atividade chamada **Outras atividades**, é um conjunto de atividades não previstas ou tempo gasto refatorando documentos ou ainda tempo gasto realizando monitoramento e controle. Rastrear essas atividades para um entregável específico é uma tarefa difícil. Para especificação mais detalhada, consulte a planilha de estimativa de custos, na aba Tempo atividades.   
 
 ## Planilha Completa de Custos
 
