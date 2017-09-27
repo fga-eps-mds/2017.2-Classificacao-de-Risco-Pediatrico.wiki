@@ -94,10 +94,10 @@ Todo o GQM se encontra no seguinte documento: [GQM](https://github.com/fga-gpp-m
 
 ### 4.1 - Ferramentas para a coleta das métricas
 As principais ferramentas para a realização da coleta das métricas são:
-* Flake8: Monitora se a folha de estilo está sendo seguida
-* Pytest-cov: Analisa a cobertura dos testes
-* Radon: Analisa métricas simples como quantidade de linhas e quantidade comentários, e complexidade ciclomática
-* Codeclimate : Ajuda a identificar Duplicação de Código.
+* **Flake8**: Monitora se a folha de estilo está sendo seguida
+* **Pytest-cov**: Analisa a cobertura dos testes
+* **Radon**: Analisa métricas simples como quantidade de linhas e quantidade comentários, e complexidade ciclomática
+* **Codeclimate** : Ajuda a identificar Duplicação de Código.
 
 ## 5 - Referências
 
