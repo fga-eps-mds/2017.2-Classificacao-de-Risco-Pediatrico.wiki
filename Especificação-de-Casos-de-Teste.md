@@ -5,7 +5,7 @@
 | 07/09/2017 | 0.1 | Criação do documento | Bruno Dantas, Paulo Vitor, Victor Alves |
 | 07/09/2017 | 0.2 | Adição dos TC-UC01 e TC-UC02 | Bruno Dantas, Paulo Vitor, Victor Alves |
 | 08/09/2017 | 0.3 | Adição dos TC-UC03, TC-UC04 e TC-UC05 | Bruno Dantas, Paulo Vitor, Victor Alves |
-| 09/09/2017 | 0.4 | Revisão do documento | Victor Alves |
+| 09/09/2017 | 1.0 | Revisão do documento | Victor Alves |
 
 
 # Sumário
