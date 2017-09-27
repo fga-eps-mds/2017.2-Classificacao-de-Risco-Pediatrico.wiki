@@ -8,7 +8,8 @@
 
 ## Valor Agregado
 
-[Planilha Custos](pdf/planilhaCustos.pdf "Custos")
+![](images/planilhaCustos -1.jpg)
+![](images/planilhaCustos-2.jpg)
 
 ## Planejado x Real x Agregado
 
