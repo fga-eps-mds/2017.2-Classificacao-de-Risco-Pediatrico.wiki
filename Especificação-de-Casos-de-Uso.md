@@ -10,28 +10,40 @@
 |  31/08/2017  | 0.6 | Adição do caso de uso UC04 e modificações dos tópicos: UC02 e UC03 | Diego Resende, Marco Kuroiva, Paulo Victor, Victor Alves |
 |  04/09/2017  | 0.7 | Inclusão do novo caso de uso (UC02) e revisão dos tópicos. | Diego Resende, Lucas Gomes, Paulo Victor |
 |  05/09/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Vitor, Bruno Dantas, Victor Alves |
-|  26/09/2017  | 1.0 | Atualização do documento | João Vitor |
+|  26/09/2017  | 0.9 | Atualização do documento | João Vitor |
+|  27/09/2017  | 1.0 | Revisão do documento | Vitor Alves e Martha Dantas |
+
+## Índice
+<ol>
+  <li>UC01 - Manter Usuário.</li>
+  <li>UC02 - Manter Paciente.</li>
+  <li>UC03 - Classificar o Paciente com Nível de Gravidade.</li>
+  <li>UC04 - Visualizar Estatísticas de Prognósticos.</li>
+  <li>UC05 - Visualizar Histórico de Prognósticos.</li>
+</ol>
 
 ## 1. UC01 - Manter Usuário
 ### 1.1 Descrição
-Com este caso de uso ocorre o gerenciamento, isto é, criação, atualização e exclusão das contas de usuário por parte do administrador. Além da criação e atualização de contas por parte do atendente e recepcionista.
+Este caso de uso refere-se à criação e atualização de uma conta pessoal por cada usuário. Também refere-se à atualização e exclusão de qualquer conta por parte do administrador.
 
 ### 1.2 Ator Principal
-Administrador, atendente e recepcionista.
+Usuário (administrador, atendente ou recepcionista).
 
 ### 1.3 Condições prévias
-O Ator estar logado no sistema.
+- Não se aplica.
 
-### 2. Fluxo de Eventos 
+### 2. Fluxo de Eventos
 #### 2.1 Fluxo Básico
 <ol>
-  <li>O ator seleciona a opção de cadastro de usuários.</li>
-  <li>O sistema exibe a página de cadastro [FA01].</li>
-  <li>O ator preenche os campos com os dados: matrícula, nome do usuário, e-mail corporativo.</li>
-  <li>O ator seleciona a opção “Confirmar” [FA02].</li>
-  <li>O sistema valida os campos preenchidos [FE01].</li>
-  <li>O sistema exibe a mensagem “Cadastro efetuado com sucesso”.</li>
-  <li>O sistema exibe a lista de usuários cadastrados [FA03].</li>
+  <li>O ator seleciona a opção de cadastro [FA01 (login ao invés de cadastro), FA02 (funções do admin)].</li>
+  <li>O sistema exibe opções de cadastro para cada tipo de usuário.</li>
+  <li>O ator seleciona um dos tipos de cadastro.</li>
+  <li>O sistema exibe a página de cadastro referente ao tipo de usuário escolhido.</li>
+  <li>O ator preenche os campos com os dados: nome, e-mail, id, senha, confirmação de senha, uf, cidade, bairro, rua, conjunto e número [FA03 (cancelamento do cadastro)]. </li>
+  <li>O ator seleciona a opção “Cadastrar”.</li>
+  <li>O sistema valida os campos preenchidos [FE01 (dados não preenchidos), FE02 (dados inválidos)].</li>
+  <li>O sistema exibe uma mensagem de sucesso no cadastro.</li>
+  <li>O sistema exibe a página inicial (login).</li>
 </ol>
 
 #### 2.2 Fluxos Alternativos
@@ -102,7 +114,7 @@ Atendente e recepcionista.
 ### 1.3 Condições prévias
 O Ator estar logado no sistema.
 
-### 2. Fluxo de Eventos 
+### 2. Fluxo de Eventos
 #### 2.1 Fluxo Básico
 <ol>
   <li>O ator seleciona a opção de cadastro de pacientes[FA02].</li>
@@ -118,9 +130,9 @@ O Ator estar logado no sistema.
 #### 2.2 Fluxos Alternativos
 ##### [FA01] O ator cancela o cadastro.
 <ol>
-  <li>O ator seleciona a opção “Cancelar Cadastro”</li>
-  <li>O sistema exibe a página de login</li>
-  <li>O cadastro é cancelado com sucesso</li>  
+  <li>O ator seleciona a opção “Cancelar Cadastro”.</li>
+  <li>O sistema exibe a página de gerenciamento de filas.</li>
+  <li>O cadastro é cancelado com sucesso.</li>  
 </ol>
 
 ##### [FA02] O ator altera os dados cadastrais do paciente.
@@ -134,7 +146,14 @@ O Ator estar logado no sistema.
   <li>O sistema exibe a página do ator.</li>
 </ol>
 
-##### [FA03] O paciente já está cadastrado.
+##### [FA03] O funcionário cancela alteração de dados cadastrais do paciente.
+<ol>
+  <li>O funcionário seleciona a opção “Cancelar”.</li>
+  <li>O sistema exibe a página do paciente.</li>
+  <li>Os dados não sao alterados e a operação é  cancelada com sucesso.</li>
+</ol>
+
+##### [FA04] O paciente já está cadastrado.
 <ol>
   <li>O sistema verifica a existência do paciente.</li>
   <li>O sistema retorna uma mensagem informando a existência do paciente </li>
@@ -154,7 +173,7 @@ O Ator estar logado no sistema.
 |:-----:|:-------:|:---------------:|:-------:|
 | Nome do paciente | String | Sim | - |
 | Nome do responsável | String | Sim | - |
-| Idade | Inteiro | Sim | - |
+| Data de Nascimento | Date | Sim | - |
 | Sexo | Char | Sim | - |
 
 ### 4. Condições Posteriores
@@ -170,11 +189,12 @@ Atendente.
 
 ### 1.3 Condições prévias
 O atendente deve estar logado no sistema.
+O Paciente deve está cadastrado no sistema.
 
-### 2. Fluxo de Eventos 
+### 2. Fluxo de Eventos
 #### 2.1 Fluxo Básico
 <ol>
-  <li>O usuário insere dados do paciente, como nome e idade.</li>
+  <li>O atendente seleciono o paciente que será classificado.</li>
   <li>O sistema sugere os sintomas a ser selecionados.</li>
   <li>O atendente marca “sim” ou “não” para o sintoma sugerido.</li>
   <li>De acordo com os sintomas selecionados, o sistema mostra a porcentagem de gravidade do paciente.</li>
@@ -214,7 +234,7 @@ Administrador.
 ### 1.3 Condições prévias
 O administrador deve estar logado no sistema.
 
-### 2. Fluxo de Eventos 
+### 2. Fluxo de Eventos
 #### 2.1 Fluxo Básico
 <ol>
   <li>O usuário acessa a aba “Estatísticas”.</li>
@@ -255,12 +275,12 @@ Não se aplica.
 O seguinte caso de uso consiste na organização, na forma de lista, do histórico de atendimentos realizados por um atendente.
 
 ### 1.2 Ator Principal
-Administrador.
+Administrador e Atendente.
 
 ### 1.3 Condições prévias
-O administrador deve estar logado no sistema.
+Os atores  devem estar logado no sistema.
 
-### 2. Fluxo de Eventos 
+### 2. Fluxo de Eventos
 #### 2.1 Fluxo Básico
 <ol>
   <li>O usuário seleciona a aba “Histórico”.</li>
