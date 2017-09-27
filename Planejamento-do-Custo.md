@@ -26,10 +26,10 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 <p align="justify">A estimativa de custos é um processo que age com base nos entregáveis do projeto, com base nesses entregáveis é estimado o investimento monetário necessário para realizar a atividade/processo que consiste o projeto  Classificação de Risco Pediátrico.</p> 
 <p align="justify">O PMBOK referência várias técnicas para estimar custos, como o modelo Estimativa de 3 pontos. Porém optamos por utilizar um método que difere essa técnica.</p> 
 
-Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-do-Tempo) já foi estimada, e temos o [valor hora](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Or%C3%A7amento) que foi calculado para alunos da UnB Gama, de 13,50 reais, podemos então realizar nossa estimativa de custos com base no tempo estimado multiplicado pelo valor definido para os membros.
+Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Relat%C3%B3rio-do-Tempo) já foi estimada, e temos o [valor hora](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Or%C3%A7amento) que foi calculado para alunos da UnB Gama, de 13,50 reais, podemos então realizar nossa estimativa de custos com base no tempo estimado multiplicado pelo valor hora estipulado.
 
 <p align="justify">Para ilustrar, considerando que uma atividade demore 10 horas para ser realizada, para estimar o custo basta multiplicar o número de horas pelo o valor acordado pela mão de obra. Então 10 * 13,50,
- logo essa atividade tem valor estimado em 135 reais. Para ter um orçamento ainda mais preciso é necessário acrescentar um percentual para possíveis eventualidades, e imprevistos que possam ocorrer no projeto, então acrescentado 20% sobre o valor calculado, logo o preço estimado da atividade exemplo é de 135 + 20%, resultando em 162 reais.</p>
+ logo essa atividade tem valor estimado em 135 reais. Para garantir o orçamento é necessário acrescentar um percentual para possíveis eventualidades e imprevistos que possam ocorrer no projeto, então acrescentado 20% sobre o valor calculado, logo o preço estimado da atividade exemplo é de 135 + 20%, resultando em 162 reais.</p>
 
 ## 4- Controlar Custos
 
@@ -61,14 +61,14 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 
 |    Indicador    |  Significado | Formula         
 |:----------:|:-------:|:-------:|
-|Variação de Custos - VC|A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real|**VC = VA – CR**. VC > 0 Custo mais baixo que o planejado. VC < 0 Custo mais alto que o planejado. VC = 0 Custo conforme planejado|
+|Variação de Custos - VC|A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real e o valor agregado|**VC = VA – CR**. VC > 0 Custo mais baixo que o planejado. VC < 0 Custo mais alto que o planejado. VC = 0 Custo conforme planejado|
 |Variação de Prazos - VP| A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado|**VP = VA – VP**. VP > 0 Adiantado. VP < 0 Atrasado. VP = 0 No prazo|
 |Índice de Desempenho de Custos|Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real| **DC = VA/CR**. IDC > 1 Custo mais baixo que o planejado. IDC < 1 Custo mais alto que o planejado . IDC = 1 Custo conforme planejado|
 |Índice de Desempenho dos Prazos| Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado| **IDP= VA/VP**. IDP > 1 Adiantado. IDP < 1 Atrasado. IDP = 1 No prazo|
 
 ## 5- Análise Tempo x Orçamento
 
-<p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o Desempenho dos custos - DC, nos indica o cumprimento do orçamento e também podemos fazer uso do Desempenho de prazos - IDP para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar a viabilidade do projeto.</p> 
+<p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o <b>Desempenho dos custos - DC</b>, nos indica o cumprimento do orçamento e também podemos fazer uso do <b>Índice do Desempenho de prazos - IDP</b> para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar a viabilidade do projeto conforme a figura abaixo.</p> 
 
 ![](images/orcamentoTempo.png)
 [Clique aqui para ampliar](images/orcamentoTempo.png)
