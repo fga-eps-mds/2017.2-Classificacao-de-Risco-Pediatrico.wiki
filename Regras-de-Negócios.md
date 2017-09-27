@@ -4,8 +4,9 @@
 | :---: | :---: | :---: | :---: |
 | 30/08/2017 | 0.1 |Criação do Documento | Victor Alves |
 |30/08/2017|0.2|Tópicos descritos: Finalidade, escopo, visão geral, Visão de implementação | Victor Alves, Martha Dantas|
-| 23/09/2017 | 1.0 | Estruturação do Documento| Victor Alves, Diego Resende|
-                                                                                            
+| 23/09/2017 | 0.3 | Estruturação do Documento| Victor Alves, Diego Resende|
+| 27/09/2017 | 0.4 | Revisão do Documento| Martha Dantas |
+
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Regras-de-Neg%C3%B3cios#1-introdu%C3%A7%C3%A3o)<br /><br />
@@ -21,11 +22,11 @@
 
 ### 1.1 Finalidade
 
-<p align="justify">Este documento busca definir as Regras de Negócio do software em questão, isto é, as premissas, restrições, e a maneira como o sistema atenderá as necessidades e exigências.</p>
+<p align="justify">Este documento busca definir as Regras de Negócio do software em questão, isto é, premissas, restrições, e a maneira como o sistema atenderá as necessidades e exigências.</p>
 
 ### 1.2 Escopo
 
-<p align="justify">As Regras de Negócio tratadas neste documento estão relacionadas ao projeto de classificação de risco na área pediátrica. Elas afetam as equipes de gestão, desenvolvimento e análise, que irão criar o software de fato, e os médicos, enfermeiros e outros usuários do hospital, que irão utilizá-lo.</p>
+<p align="justify">As Regras de Negócio tratadas neste documento estão relacionadas ao projeto de classificação de risco na área pediátrica. Elas afetam médicos, enfermeiros, outros usuários do hospital e as equipes de gestão, desenvolvimento e análise, que irão criar o software de fato.</p>
 
 ## 2. Representação da Arquitetura
 
@@ -37,7 +38,7 @@
 |E-mail|Texto com no máximo 50 caracteres|Sim |
 | Senha | Texto com no máximo 20 caracteres | Sim|
 | Confirmar Senha | Texto com no máximo 20 caracteres | Sim|
-| Data de Nascimento | Texto com no máximo 20 caracteres | Sim|
+| Data de Nascimento | Formato com dia, mês e ano separado por barra | Sim|
 | ID | Texto com no máximo 20 caracteres | Sim|
 | CEP | Texto com no máximo 20 caracteres | Sim|
 | Cidade | Texto com no máximo 20 caracteres | Sim|
