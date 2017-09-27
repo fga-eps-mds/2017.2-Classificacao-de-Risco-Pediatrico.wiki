@@ -59,12 +59,12 @@ A ferramenta utilizada, de acordo com o PMBOK, é a decomposição:
 Essa atividade tem como objetivo identificar a a relação de dependência entre as atividades. De acordo com o PMBOK: “Sequenciar as atividades é o processo de identificação e documentação dos relacionamentos entre as atividades do projeto. O principal benefício deste processo é definir a sequência lógica do trabalho a fim de obter o mais alto nível de eficiência em face de todas as restrições do projeto.”
 O método para realizar a sequência de atividades é através do diagrama de precedência. Ele conta com quatro tipos de dependências:
 </p>
-<p align="justify">
+
 * **Término para início:** a atividade sucessora depende do término da predecessora para começar.
 * **Término para término:** a atividade sucessora só pode ser finalizada quando a predecessora terminar;
 * **Início para início:** a atividade sucessora não pode ser iniciada até que uma atividade predecessora seja comece;
 * **Início para término:** a atividade sucessora sucessora não pode ser não pode terminar até que a atividade predecessora comece.
-</p>
+
 
 ### 2.4 - Estimativa de recursos
 <p align="justify">
