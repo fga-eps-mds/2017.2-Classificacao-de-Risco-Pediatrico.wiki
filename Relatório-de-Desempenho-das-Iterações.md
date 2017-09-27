@@ -18,6 +18,11 @@
 
 <p align = "justify">Para melhor entender as iterações sua analise foi dividade em três partes no presente tópico, um sub-tópico da iteração é sua <b>Descrição</b>, que é um resumo dos principais objetivos da iteração os <b>Indicadores</b> são mostrados os indicadores que foram abordados no documento <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo</a> e ainda um outro sub-tópico com a <b>Analise da iteração</b>, que também foi especificada no <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo.</a> 
 
+|             || Variação do custo |  Variação do prazo  |  Índice de desempenho de custos  |  Índice de desempenho de prazos |
+|:---:|:---:|:---:|:---:|:---:|
+| Alarmante | |  ||
+|Moderada |||
+|Ideal|||
 </p>
 
 ## Iteração 0
@@ -34,14 +39,14 @@ A Iteração 0 começou dia 7 de Agosto e foi até o dia 20 de Agosto. Seu princ
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 3029,4 | R$ 3105 | R$ 2759,4 | 
+| R$ 3029,4 | R$ 3105 | R$ 2894,4 | 
 
 |    Indicador    |  Valor  | Significado         
 |:----------:|:-------:|:-------:|
-|Variação de Custos - **VC**|-345,6| O custo foi maior do que o estimado|
-|Variação de Prazos - **VP**|-270| Os prazos não foram cumpridos|
-|Índice de Desempenho de Custos - **IDC**|0,88| Proporção cumprida dos custos |
-|Índice de Desempenho dos Prazos - **IDP**|0,91| Proporção cumprida dos prazos |
+|Variação de Custos - **VC**|-210,6| Moderado |
+|Variação de Prazos - **VP**|-135| Os prazos não foram cumpridos|
+|Índice de Desempenho de Custos - **IDC**|0,93| Proporção cumprida dos custos |
+|Índice de Desempenho dos Prazos - **IDP**|0,95| Proporção cumprida dos prazos |
 
 ### Análise de Indicadores
 
@@ -61,18 +66,18 @@ O Documento de visão não foi finalizado na Iteração 0, acarretando em atraso
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 379 horas | 548 horas |
+| 389 horas | 548 horas |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 6274,8 | R$ 7398| R$ 5907,6 | 
+| R$ 6436,8 | R$ 7398| R$ 6045,3 | 
 
 |    Indicador    |  Valor  | Significado         
 |:----------:|:-------:|:-------:|
-|Variação de Custos - **VC**|-1490,4| O custo foi maior do que o estimado|
-|Variação de Prazos - **VP**|-367,2| Os prazos não foram cumpridos|
-|Índice de Desempenho de Custos - **IDC**|0,79| Proporção cumprida dos custos |
-|Índice de Desempenho dos Prazos - **IDP**|0,94| Proporção cumprida dos prazos |
+|Variação de Custos - **VC**|-1352,7| O custo foi maior do que o estimado|
+|Variação de Prazos - **VP**|-391,5| Os prazos não foram cumpridos|
+|Índice de Desempenho de Custos - **IDC**|0,81| Proporção cumprida dos custos |
+|Índice de Desempenho dos Prazos - **IDP**|0,93| Proporção cumprida dos prazos |
 
 ### Análise de Indicadores
 
@@ -90,11 +95,11 @@ O Documento de visão não foi finalizado na Iteração 0, acarretando em atraso
 
 | Tempo Planejado |  Tempo Cumprido  |    
 |:---:|:---:|
-| 192 horas | 235 horas |
+| 223 horas | 235 horas |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 3.488,4 | R$ 3172,5 | R$ 1868,4 | 
+| R$ 3990,6 | R$ 3172,5 | R$ 2370 | 
 
 |    Indicador    |  Valor  | Significado         
 |:----------:|:-------:|:-------:|
@@ -119,18 +124,18 @@ O Documento de visão não foi finalizado na Iteração 0, acarretando em atraso
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 65 horas | 226 horas |
+| 185 horas | 226 horas |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 2.673 | R$ 3051 | R$ 3051 | 
+| R$ 2997 | R$ 3051 | R$ 2997 | 
 
 |    Indicador    |  Valor  | Significado         
 |:----------:|:-------:|:-------:|
-|Variação de Custos - **VC**| 0 | |
-|Variação de Prazos - **VP**| 378 | |
-|Índice de Desempenho de Custos - **IDC**|1|  |
-|Índice de Desempenho dos Prazos - **IDP**|1,14|  |
+|Variação de Custos - **VC**| -54 | |
+|Variação de Prazos - **VP**| 0 | |
+|Índice de Desempenho de Custos - **IDC**| 0.98 |  |
+|Índice de Desempenho dos Prazos - **IDP**| 1 |  |
 
 ### Análise de Indicadores
 
