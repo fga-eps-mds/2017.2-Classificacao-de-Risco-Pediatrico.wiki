@@ -13,7 +13,7 @@
 3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
 4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
 5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
-6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
+6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
 ## 1- Objetivo
 
