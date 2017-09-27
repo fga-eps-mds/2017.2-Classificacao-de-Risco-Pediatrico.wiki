@@ -9,14 +9,15 @@
 |  30/08/2017  | 0.5 | Revisão e modificações dos tópicos: UC02 e UC03 | Bruno Dantas, João Vitor |
 |  31/08/2017  | 0.6 | Adição do caso de uso UC04 e modificações dos tópicos: UC02 e UC03 | Diego Resende, Marco Kuroiva, Paulo Victor, Victor Alves |
 |  04/09/2017  | 0.7 | Inclusão do novo caso de uso (UC02) e revisão dos tópicos. | Diego Resende, Lucas Gomes, Paulo Victor |
-|  05/09/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Victor, Bruno Dantas, Victor Alves |
+|  05/09/2017  | 0.8 | Atualização do documento | Diego Resende, Martha Dantas, João Vitor, Bruno Dantas, Victor Alves |
+|  11/09/2017  | 1.0 | Atualização do documento | João Vitor |
 
 ## 1. UC01 - Manter Usuário
 ### 1.1 Descrição
-Com este caso de uso ocorre o gerenciamento, isto é, criação, atualização e exclusão das contas de usuário por parte do administrador. Além da criação e atualização de contas por parte do atendente e funcionário.
+Com este caso de uso ocorre o gerenciamento, isto é, criação, atualização e exclusão das contas de usuário por parte do administrador. Além da criação e atualização de contas por parte do atendente e recepcionista.
 
 ### 1.2 Ator Principal
-Administrador, atendente e funcionário.
+Administrador, atendente e recepcionista.
 
 ### 1.3 Condições prévias
 O Ator estar logado no sistema.
@@ -93,10 +94,10 @@ A nova conta de usuário estar cadastrada no sistema.
 
 ## 1. UC02 - Manter Paciente
 ### 1.1 Descrição
-Com este caso de uso ocorre o gerenciamento, isto é, criação e atualização das contas dos pacientes por parte do funcionário e do atendente.
+Com este caso de uso ocorre o gerenciamento, isto é, criação e atualização das contas dos pacientes por parte do recepcionista e do atendente.
 
 ### 1.2 Ator Principal
-Atendente e funcionário.
+Atendente e recepcionista.
 
 ### 1.3 Condições prévias
 O Ator estar logado no sistema.
