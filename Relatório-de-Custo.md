@@ -29,7 +29,7 @@
 
 ## IDC x IDP
 
-![](images/variacao.png)
+![](images/desempenho.png)
 
 ## Considerações
 
