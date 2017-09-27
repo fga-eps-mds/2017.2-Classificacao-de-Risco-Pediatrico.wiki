@@ -8,14 +8,14 @@
 
 ## Sumário
 
-1. [Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#1- objetivo)
+1. [Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#1-objetivo)
 2. [Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#2-refer%C3%AAncias)
 3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
 4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
 5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
 6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
-## 1- Objetivo
+## 1-Objetivo
 
 <p align="justify">O gerenciamento dos custos do projeto inclui os processos envolvidos em planejamento, estimativas, orçamentos, financiamentos, gerenciamento e controle dos custos, de modo que o projeto possa ser terminado dentro do orçamento aprovado.(PMBOK)</p>
 O objetivo do documento é especificar como essas atividades foram realizadas pela a equipe do projeto Análise de Risco.
