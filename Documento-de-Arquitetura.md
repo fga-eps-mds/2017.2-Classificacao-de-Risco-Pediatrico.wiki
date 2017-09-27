@@ -9,6 +9,7 @@
 | 04/09/2017 | 1.4 | Revisão dos tópicos: 4 | Lucas Gomes, Paulo Victor |
 | 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
 | 11/09/2017 | 1.6 | Adição do diagrama de pacotes | Victor Alves |
+| 11/09/2017 | 1.6 | Atualização do diagrama de caso de uso |João Vitor |
 
                      
 # Sumário
@@ -109,7 +110,8 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 ### 4.2 Diagrama de Casos de Uso
 
-![diagrama de casos de uso crp](https://user-images.githubusercontent.com/22121504/30142617-3486cdc0-9358-11e7-87f4-9b03df7c951b.png)
+![diagrama de caso de uso](https://user-images.githubusercontent.com/18130942/30891812-aff6e036-a30b-11e7-8317-1657429d3ed5.png)
+
 
 <p align="justify"><strong>Imagem 2 -</strong> Diagrama dos Casos de Uso.
 
