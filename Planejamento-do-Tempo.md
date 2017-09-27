@@ -30,19 +30,28 @@
 [3. Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Tempo#3--referências)
 
 ## 1- Objetivo
+
+<p text-align=justify>
 O plano de gerenciamento do tempo tem como objetivo estabelecer um guia de quando as atividades do projeto serão executadas e como estimar a duração e recursos das mesmas. De acordo com o PMBOK, o gerenciamento do tempo é determinado por uma série de processos. Estes geram artefatos que auxiliam o gerenciamento do projeto e possibilitam o controle e monitoramento das atividades.
+</p>
 
 ## 2- Processo de Gerenciamento de Tempo
 
 ### 2.1 - Planejar o Gerenciamento do cronograma
 
+<p text-align=justify>
 Esta atividade consiste no desenvolvimento do plano para gerenciar o cronograma. Define quais são as atividades, seus atributos, sequência e desenvolvimento de artefatos que auxiliem na gerencia do tempo. O plano informa com cada uma dessas atividades será feita.
+</p>
 
 ### 2.2 - Definição atividades
 
+<p text-align=justify>
 Está parte do processo do gerenciamento de cronograma refere-se ao detalhamento das atividades do projeto como um todo. Para executar essa atividade, cada pacote de trabalho da EAP é dividido em pacotes menores e/ou atividades de forma que possam ser gerenciados de uma forma melhor. Estas atividades compõem o cronograma.
 A ferramenta utilizada, de acordo com o PMBOK, é a decomposição:
+</p>
+<p text-align=justify>
 “Decomposição é uma técnica usada para dividir e subdividir o escopo do projeto e suas entregas em partes menores e mais fáceis de gerenciar. Estas atividades representam o esforço necessário para completar um pacote de trabalho. O processo Definir as atividades define as saídas finais como atividades ao invés de entregas, como é feito no processo Criar a EAP”
+</p>
 
 ### 2.3 - Sequenciamento das atividades
 
