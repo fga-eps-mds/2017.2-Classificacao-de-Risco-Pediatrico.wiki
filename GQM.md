@@ -26,24 +26,24 @@
 
 ## 1 - Introdução
 
-Este documento visa apresentar como cada métrica foi selecionada por meio da abordagem Goal-Question-Metric (GQM) e seguindo o Plano de Gerenciamento de Qualidade, além de detalhar a sua forma de coleta.
+<p align="justify">Este documento visa apresentar como cada métrica foi selecionada por meio da abordagem Goal-Question-Metric (GQM) e seguindo o Plano de Gerenciamento de Qualidade, além de detalhar a sua forma de coleta.</p>
 
 ## 2 - Definição do GQM
 
-De acordo com Basili (1994), para que uma medição seja efetiva, ela deve:
+<p align="justify">De acordo com Basili (1994), para que uma medição seja efetiva, ela deve:</þ>
 
 * Ser orientada por objetivos específicos
 * Ser aplicada em todo o ciclo de vida do produto
 * Ser interpretada baseada no contexto da organização.
 
-Baseando-se nessa hipótese, o GQM, apresenta um modelo com três camadas (ou níveis), que parte de um ponto mais abstrato que é o objetivo da organização ou equipe até o menos abstrato, as métricas. No atual contexto, aplicamos esta abordagem como uma forma de garantir que as métricas agreguem valor ao projeto.
+<p align="justify">Baseando-se nessa hipótese, o GQM, apresenta um modelo com três camadas (ou níveis), que parte de um ponto mais abstrato que é o objetivo da organização ou equipe até o menos abstrato, as métricas. No atual contexto, aplicamos esta abordagem como uma forma de garantir que as métricas agreguem valor ao projeto.</p>
 
 
 ### 2.1 - Objetivos
 
 **O1 - Garantir a qualidade do software**
 
-Garantir a qualidade do software representa uma série de vantagens no contexto organizacional. Além de assegurar que o software funcione corretamente, um software de qualidade reduz substancialmente o custo com manutenção e apresenta boas práticas da programação, respeitando a folha de estilo e o seu paradigma (orientado a objetos).
+<p align="justify"> Garantir a qualidade do software representa uma série de vantagens no contexto organizacional. Além de assegurar que o software funcione corretamente, um software de qualidade reduz substancialmente o custo com manutenção e apresenta boas práticas da programação, respeitando a folha de estilo e o seu paradigma (orientado a objetos).</p>
 
 |Objetivo|O1 - Garantir qualidade do software|
 |:--:|:--:|
@@ -57,15 +57,15 @@ Garantir a qualidade do software representa uma série de vantagens no contexto 
 
 **Q1 - Quão manutenível está o código?**
 
-Tornar o código manutenível é de grande importância para qualquer organização. No futuro, isso pode significar a diferença entre evoluir o produto ou ter que refazê-lo. No geral, começar um projeto do zero é muito mais caro, portanto é importante prezar pela manutenibilidade do mesmo.
+<p align="justify">Tornar o código manutenível é de grande importância para qualquer organização. No futuro, isso pode significar a diferença entre evoluir o produto ou ter que refazê-lo. No geral, começar um projeto do zero é muito mais caro, portanto é importante prezar pela manutenibilidade do mesmo.</p>
 
 **Q2 - O código foi testado?**
 
-Testar o código estabelece a confiança de que o sistema realiza aquilo que deveria realizar e que não realiza aquilo que não deveria. Trata-se de uma das formas mais diretas de se medir qualidade de um software e o seu principal objetivo é encontrar defeitos.
+<p align="justify">Testar o código estabelece a confiança de que o sistema realiza aquilo que deveria realizar e que não realiza aquilo que não deveria. Trata-se de uma das formas mais diretas de se medir qualidade de um software e o seu principal objetivo é encontrar defeitos.</p>
 
 **Q3 - O código está inteligível?**
 
-Existem vários fatores que podem interferir na dificuldade de se entender um código, seguir uma folha de estilo, e documentar a nível de código são práticas que podem deixá-lo muito mais claro.
+<p align="justify">Existem vários fatores que podem interferir na dificuldade de se entender um código, seguir uma folha de estilo, e documentar a nível de código são práticas que podem deixá-lo muito mais claro.</p>
 
 ### 2.3 - Métricas
 
@@ -144,4 +144,4 @@ Existem vários fatores que podem interferir na dificuldade de se entender um c�
 ## 3 - Referências Bibliográficas
 
 * BASILI, Victor R (1992). Software modeling and measurement: the Goal/Question/Metric paradigm.
-*  PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
