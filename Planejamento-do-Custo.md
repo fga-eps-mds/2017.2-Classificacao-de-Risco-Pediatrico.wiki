@@ -56,7 +56,7 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 
 [Clique aqui para ampliar](images/valorAgregadoExemplo.png)
 
-<p align="justify">Ainda é necessário colher indicadores que proporcionam entender a atual situação do projeto. Os indicadores são:</p>
+<p align="justify">Com base nessas variáveis <b>VC</b>, <b>VP</b> e <b>CR</b> podemos colher indicadores que proporcionam entender a atual situação do projeto. Os indicadores são:</p>
 
 
 |    Indicador    |  Significado | Formula         
