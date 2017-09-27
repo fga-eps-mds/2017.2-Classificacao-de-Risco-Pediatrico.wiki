@@ -2,14 +2,14 @@
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | :---: | :---: | :---: | :---: |
-| 22/08/2017 | 1.0 | Abertura do documento | Bruno Dantas |
-| 23/08/2017 | 1.1 | Tópicos descritos: finalidade, escopo, visão geral e visão de implementação | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
-| 24/08/2017 | 1.2 | Tópicos descritos: representação de arquitetura, metas e restrições de arquitetura e visão de casos de uso | Bruno Dantas, João Vitor |
-| 29/08/2017 | 1.3 | Revisão dos tópicos: 3, 4.1, 4.2, 4.3 e  6.2 | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
-| 04/09/2017 | 1.4 | Revisão dos tópicos: 4 | Lucas Gomes, Paulo Victor |
-| 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
-| 11/09/2017 | 1.6 | Adição do diagrama de pacotes | Victor Alves |
-| 26/09/2017 | 1.6 | Atualização do diagrama de caso de uso |João Vitor |
+| 22/08/2017 | 0.0 | Abertura do documento | Bruno Dantas |
+| 23/08/2017 | 0.1 | Tópicos descritos: finalidade, escopo, visão geral e visão de implementação | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 24/08/2017 | 0.2 | Tópicos descritos: representação de arquitetura, metas e restrições de arquitetura e visão de casos de uso | Bruno Dantas, João Vitor |
+| 29/08/2017 | 0.3 | Revisão dos tópicos: 3, 4.1, 4.2, 4.3 e  6.2 | Bruno Dantas, João Vitor, Lucas Gomes, Martha Dantas |
+| 04/09/2017 | 0.4 | Revisão dos tópicos: 4 | Lucas Gomes, Paulo Victor |
+| 05/09/2017 | 1.0 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
+| 11/09/2017 | 1.1 | Adição do diagrama de pacotes | Victor Alves |
+| 26/09/2017 | 2.0 | Atualização do diagrama de caso de uso |João Vitor |
 
                      
 # Sumário
