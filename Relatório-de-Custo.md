@@ -37,6 +37,4 @@
 
 ## Planilha Completa de Custos
 
-A planilha completa pode ser encontrada em:
-
-[Google drive](https://docs.google.com/spreadsheets/d/1By_jmQxPl1zaSimB0tG2eKwVlg0Xj25Hmpnf5dBccRM/edit?usp=sharing)
+A planilha completa pode ser encontrada em: [Google drive](https://docs.google.com/spreadsheets/d/1By_jmQxPl1zaSimB0tG2eKwVlg0Xj25Hmpnf5dBccRM/edit?usp=sharing)
