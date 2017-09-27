@@ -13,56 +13,26 @@
 
 
 ## Sumário
-[1 - Objetivo](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Risco/_edit#1---objetivo)
+[1 - Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#1---objetivos)
 
-[2 - Papéis e Responsabilidades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Risco/_edit#2---pap%C3%A9is-e-responsabilidades)
+[2 - Responsabilidades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#2---responsabilidades)
 
-[3 - Identificar Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#3---identificar-riscos)
+[3 - Identificar Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#3---identificar-riscos)
 
-  * [3.1 - SWOT](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#31---swot)
+[4 - Análise dos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#4---an%C3%A1lise-dos-riscos)
 
-  * [3.2 - Riscos Negativos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#32---riscos-negativos)
+[5 - Planejar Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#5---planejar-respostas-aos-riscos)
 
-  * [3.3 - Riscos Positivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#33---riscos-positivos)
-
-[4 - Análise Qualitativa](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#4---an%C3%A1lise-qualitativa)
-
-  * [4.1 - Estrutura Analítica de Riscos (EAR)](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#41---estrutura-anal%C3%ADtica-de-riscos-ear)
-
-  * [4.2 - Análise Qualitativa dos riscos negativos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#42---an%C3%A1lise-qualitativa-dos-riscos-negativos)
-
-  * [4.3 - Análise Qualitativa dos riscos positivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#43---an%C3%A1lise-qualitativa-dos-riscos-positivos)
-
-[5 - Análise Quantitativa](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#5---an%C3%A1lise-quantitativa)
-
-  * [5.1 - Probabilidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#51---probabilidade)
-
-  * [5.2 - Impacto](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#52---impacto)
-
-  * [5.3 - Prioridade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#53---prioridade)
-
-[6 - Análise Qualitativa](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#6---an%C3%A1lise-qualitativa)
-
-  * [6.1 - Análise qualitativa dos riscos negativos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#61---an%C3%A1lise-qualitativa-dos-riscos-negativos)
-
-  * [6.2 - Análise qualitativa dos riscos positivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#62---an%C3%A1lise-qualitativa-dos-riscos-positivos)
-
-[7 - Planejar Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#7---planejar-respostas-aos-riscos)
-
-  * [7.1 - Respostas aos riscos negativos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#71---respostas-aos-riscos-negativos)
-
-  * [7.2 - Respostas ao riscos positivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#72---respostas-ao-riscos-positivos)
-
-[8 - Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#8---refer%C3%AAncias)
+[6 - Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#6---refer%C3%AAncias)
 
 
 
-## 1 - Objetivo
+## 1 - Objetivos
 
-Este documento tem como objetivo identificar os riscos que possam ameaçar o andamento do projeto. Para se obter uma visão mais ampla desses riscos, eles são classificados tanto qualitativamente quanto quantitativamente. Após uma análise mais profunda dos riscos, é possível definir estratégias e ações para cada risco. Desta forma, este documento visa a preparação da equipe para tais eventualidades, sendo elas positivas ou negativas.
+<p align="justify">Este documento tem como objetivo identificar os riscos que possam ameaçar o andamento do projeto. Para se obter uma visão mais ampla desses riscos, eles são classificados tanto qualitativamente quanto quantitativamente. Após uma análise mais profunda dos riscos, é possível definir estratégias e ações para cada risco. Desta forma, este documento visa a preparação da equipe para tais eventualidades, sendo elas positivas ou negativas.</p>
 
 
-## 2 - Papéis e Responsabilidades
+## 2 - Responsabilidades
 
 |Membro de GPP|Responsabilidade|
 |:-----------------:|:----------:|
