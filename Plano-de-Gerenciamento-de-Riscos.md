@@ -76,7 +76,7 @@ Para o atual projeto, foi definida a seguinte EAR:</p>
 
 ## 4 - Registro dos Riscos
 
-<p align="justify">Os riscos são organizados em 2 grandes grupos: **positivos** e **negativos**, desta forma, a equipe se torna capaz de visualizar e se preparar tanto para as ameaças quanto para as oportunidades do projeto.</p>
+<p align="justify">Os riscos são organizados em 2 grandes grupos: <b>positivos</b> e <b>negativos</b>, desta forma, a equipe se torna capaz de visualizar e se preparar tanto para as ameaças quanto para as oportunidades do projeto.</p>
 
 ### 4.1 - Documentação dos Riscos
 
