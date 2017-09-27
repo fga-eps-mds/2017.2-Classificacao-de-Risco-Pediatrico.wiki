@@ -5,7 +5,7 @@
 
 
 # 1 - Introdução
-Este documento é resultado do Plano de Gerenciamento de Qualidade(link) e visa a interpretação dos indicadores das métricas definidas no documento do GQM(link).
+Este documento é resultado do [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Plano-de-Gerenciamento-de-Qualidade) e visa a interpretação dos indicadores das métricas definidas no documento do [GQM](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/GQM).
 
 # 2 - Indicadores
 ## 2.1 - Cobertura de Testes
@@ -41,10 +41,9 @@ O arquivo apps/users/views.py possui um número aceitável de comentários, repr
 
 ## 2.5 - Duplicidade de Código
 
-![dup_1](images/dup_1.png)
-
 De acordo com o CodeCLimate, que pussui "Mass" como unidade indicadora de duplicidade de código e define 32 como tolerância, existem algumas Issues no projeto provocadas por esta métrica. Observe abaixo:
 
+![dup_1](images/dup_1.png)
 
 # 3 - Conclusões
 
