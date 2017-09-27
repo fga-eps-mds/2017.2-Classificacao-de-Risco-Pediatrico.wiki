@@ -6,14 +6,6 @@
 |5 de setembro de 2017| 0.2 | Criando itens 1, 2, 3 e 4 | Anderson Silva|
 |14 de setembro de 2017| 0.3 | Criando itens 5 e 6 | Anderson Silva|
 
-## Sumário
-
-1. [Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#1-objetivo)
-2. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
-3. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
-4. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
-5. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
-6. [Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#2-refer%C3%AAncias)
 
 ## 1-Objetivo
 
