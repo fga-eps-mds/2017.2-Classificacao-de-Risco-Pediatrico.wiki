@@ -5,7 +5,15 @@
 |31 de agosto de 2017| 0.1| Criação do Template inicial| Thiago Lima|
 |5 de setembro de 2017| 0.2 | Criando itens 1, 2, 3 e 4 | Anderson Silva|
 |14 de setembro de 2017| 0.3 | Criando itens 5 e 6 | Anderson Silva|
+
 ## Sumário
+
+1. [Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#1-objetivo)
+2. [Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#2-refer%C3%AAncias)
+3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
+4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
+5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
+6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
 ## 1- Objetivo
 
@@ -63,12 +71,12 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 |:----------:|:-------:|:-------:|
 |Variação de Custos - VC|A quantidade de déficit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real e o valor agregado|**VC = VA – CR**. VC > 0 Custo mais baixo que o planejado. VC < 0 Custo mais alto que o planejado. VC = 0 Custo conforme planejado|
 |Variação de Prazos - VP| A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado|**VP = VA – VP**. VP > 0 Adiantado. VP < 0 Atrasado. VP = 0 No prazo|
-|Índice de Desempenho de Custos|Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real| **DC = VA/CR**. IDC > 1 Custo mais baixo que o planejado. IDC < 1 Custo mais alto que o planejado . IDC = 1 Custo conforme planejado|
+|Índice de Desempenho de Custos|Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real| **IDC = VA/CR**. IDC > 1 Custo mais baixo que o planejado. IDC < 1 Custo mais alto que o planejado . IDC = 1 Custo conforme planejado|
 |Índice de Desempenho dos Prazos| Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado| **IDP= VA/VP**. IDP > 1 Adiantado. IDP < 1 Atrasado. IDP = 1 No prazo|
 
 ## 5- Análise Tempo x Orçamento
 
-<p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o <b>Desempenho dos custos - DC</b>, nos indica o cumprimento do orçamento e também podemos fazer uso do <b>Índice do Desempenho de prazos - IDP</b> para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar a viabilidade do projeto conforme a figura abaixo.</p> 
+<p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o <b>Índice do Desempenho dos custos - DC</b>, nos indica o cumprimento do orçamento e também podemos fazer uso do <b>Índice do Desempenho de prazos - IDP</b> para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar a viabilidade do projeto conforme a figura abaixo.</p> 
 
 ![](images/orcamentoTempo.png)
 [Clique aqui para ampliar](images/orcamentoTempo.png)
