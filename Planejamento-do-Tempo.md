@@ -60,10 +60,10 @@ Essa atividade tem como objetivo identificar a a relação de dependência entre
 O método para realizar a sequência de atividades é através do diagrama de precedência. Ele conta com quatro tipos de dependências:
 </p>
 
-* **Término para início:** a atividade sucessora depende do término da predecessora para começar.
-* **Término para término:** a atividade sucessora só pode ser finalizada quando a predecessora terminar;
-* **Início para início:** a atividade sucessora não pode ser iniciada até que uma atividade predecessora seja comece;
-* **Início para término:** a atividade sucessora sucessora não pode ser não pode terminar até que a atividade predecessora comece.
+* <p align="justify"><strong>Término para início:</strong> a atividade sucessora depende do término da predecessora para começar.</p>
+* <p align="justify"><strong>Término para término:</strong> a atividade sucessora só pode ser finalizada quando a predecessora terminar;</p>
+* <p align="justify"><strong>Início para início:</strong> a atividade sucessora não pode ser iniciada até que uma atividade predecessora seja comece;</p>
+* <p align="justify"><strong>Início para término:</strong> a atividade sucessora sucessora não pode ser não pode terminar até que a atividade predecessora comece.</p>
 
 
 ### 2.4 - Estimativa de recursos
