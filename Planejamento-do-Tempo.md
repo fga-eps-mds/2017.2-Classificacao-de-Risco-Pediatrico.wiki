@@ -55,30 +55,44 @@ A ferramenta utilizada, de acordo com o PMBOK, é a decomposição:
 
 ### 2.3 - Sequenciamento das atividades
 
+<p align="justify">
 Essa atividade tem como objetivo identificar a a relação de dependência entre as atividades. De acordo com o PMBOK: “Sequenciar as atividades é o processo de identificação e documentação dos relacionamentos entre as atividades do projeto. O principal benefício deste processo é definir a sequência lógica do trabalho a fim de obter o mais alto nível de eficiência em face de todas as restrições do projeto.”
 O método para realizar a sequência de atividades é através do diagrama de precedência. Ele conta com quatro tipos de dependências:
+</p>
+<p align="justify">
 * **Término para início:** a atividade sucessora depende do término da predecessora para começar.
 * **Término para término:** a atividade sucessora só pode ser finalizada quando a predecessora terminar;
 * **Início para início:** a atividade sucessora não pode ser iniciada até que uma atividade predecessora seja comece;
 * **Início para término:** a atividade sucessora sucessora não pode ser não pode terminar até que a atividade predecessora comece.
+</p>
 
 ### 2.4 - Estimativa de recursos
+<p align="justify">
 Esta atividade tem como objetivo quantificar todos os recursos necessários para as atividades do projeto. De acordo com o PMBOK: “Estimar os recursos das atividades é o processo de estimativa dos tipos e quantidades de material, pessoas, equipamentos ou suprimentos que serão necessários para realizar cada atividade. O principal benefício deste processo é identificar o tipo, quantidade e características dos recursos exigidos para concluir a atividade, permitindo estimativas de custos e de duração mais exatas.”
+</p>
 
 ### 2.5 - Estimativa de duração
+<p align="justify">
 De acordo com o PMBOK: “Estimar as durações das atividades é o processo de estimativa do número de períodos de trabalho que serão necessários para terminar atividades específicas com os recursos estimados. O principal benefício deste processo é fornecer a quantidade de tempo necessária para concluir cada atividade, o que é uma entrada muito importante no processo Desenvolver o cronograma.”
-
+</p>
+<p align="justify">
 A técnica escolhida para estimar a duração das atividades é a estimativa em três pontos, onde se avalia o o tempo provável da duração da atividade (tM), o tempo pessimista (tP) e o tempo otimista (tO) para se calcular o tempo estimado (tE). Está se originou da técnica PERT. O cálculo é feito de acordo com a seguinte fórmula da distribuição beta:
+</p>
 
 **tE = (tO+ tM x 4 + tP) / 6**
 
 ### 2.6 - Desenvolvimento do cronograma
+<p align="justify">
 De acordo com o PMBOK: “Desenvolver o cronograma é o processo de análise de sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando criar o modelo do cronograma do projeto. O principal benefício deste processo é que a inserção das atividades do cronograma, suas durações, recursos, disponibilidades de recursos e relacionamentos lógicos na ferramenta de elaboração do cronograma gera um modelo de cronograma com datas planejadas para a conclusão das atividades do projeto.”
-
+</p>
+<p align="justify">
 Esta atividade tem como saída o cronograma com as datas de início e fim de cada atividade levantada anteriormente e também seu status de conclusão. Outro artefato gerado por essa atividade é o gráfico de barras, ou Diagrama de Gantt. Este gráfico mostra as atividade e sua duração de uma forma visual.
+</p>
 
 ### 2.7 - Controlar o cronograma
+<p align="justify">
 “Controlar o cronograma é o processo de monitoramento do andamento das atividades do projeto para atualização no seu progresso e gerenciamento das mudanças feitas na linha de base do cronograma para realizar o planejado. O principal benefício deste processo é fornecer os meios de se reconhecer o desvio do planejado e tomar medidas corretivas e preventivas, minimizando assim o risco.”(PMBOK). 
+</p>
 
 ## 3- Referências
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed - EUA: Project Management Institute, 2013.
