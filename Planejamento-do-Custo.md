@@ -9,18 +9,18 @@
 ## Sumário
 
 1. [Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#1-objetivo)
-2. [Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#2-refer%C3%AAncias)
-3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
-4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
-5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
-6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
+2. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#3-planejar-o-gerenciamento-dos-custos)
+3. [Estimar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#4-estimar-custos)
+4. [Controlar Custos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#5-controlar-custos)
+5. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
+6. [Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo#2-refer%C3%AAncias)
 
 ## 1-Objetivo
 
 <p align="justify">O gerenciamento dos custos do projeto inclui os processos envolvidos em planejamento, estimativas, orçamentos, financiamentos, gerenciamento e controle dos custos, de modo que o projeto possa ser terminado dentro do orçamento aprovado.(PMBOK)</p>
 O objetivo do documento é especificar como essas atividades foram realizadas pela a equipe do projeto Análise de Risco.
 
-## 2- Planejar o Gerenciamento de Custos
+## 2-Planejar o Gerenciamento de Custos
 
 <p align="justify">O gerenciamento dos custos do projeto deve considerar os requisitos das partes interessadas para gerenciamento de custos. As diferentes partes interessadas medirão os custos do projeto de maneiras diferentes em tempos diferentes.(PMBOK)</p>
 
@@ -29,7 +29,7 @@ O objetivo do documento é especificar como essas atividades foram realizadas pe
 
 <p align="justify">Como pode ser observado pela imagem acima Planejar o Gerenciamento dos Custos é uma atividade que está agregada a diversas outras atividades, principalmente podemos citar a EAP, que é essencial para entendimento do projeto e seus entregáveis e também o cronograma que especifica com maior detalhamento os pacotes de entregáveis.</p>   
 
-## 3- Estimar Custos
+## 3-Estimar Custos
 
 <p align="justify">A estimativa de custos é um processo que age com base nos entregáveis do projeto, com base nesses entregáveis é estimado o investimento monetário necessário para realizar a atividade/processo que consiste o projeto  Classificação de Risco Pediátrico.</p> 
 <p align="justify">O PMBOK referência várias técnicas para estimar custos, como o modelo Estimativa de 3 pontos. Porém optamos por utilizar um método que difere essa técnica.</p> 
@@ -39,14 +39,14 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 <p align="justify">Para ilustrar, considerando que uma atividade demore 10 horas para ser realizada, para estimar o custo basta multiplicar o número de horas pelo o valor acordado pela mão de obra. Então 10 * 13,50,
  logo essa atividade tem valor estimado em 135 reais. Para garantir o orçamento é necessário acrescentar um percentual para possíveis eventualidades e imprevistos que possam ocorrer no projeto, então acrescentado 20% sobre o valor calculado, logo o preço estimado da atividade exemplo é de 135 + 20%, resultando em 162 reais.</p>
 
-## 4- Controlar Custos
+## 4-Controlar Custos
 
-### 4.1- Gerenciamento do Valor Agregado 
+### 4.1-Gerenciamento do Valor Agregado 
 
 <p align="justify">Gerenciamento do valor agregado (GVA) é uma metodologia que combina escopo, cronograma, e medições de recursos para avaliar o desempenho e progresso do projeto. É um método comumente usado para medição do desempenho dos projetos. Ele integra a linha de base do escopo à linha de base dos custos e à linha de base do cronograma para formar a linha de base de medição do desempenho, que ajuda a equipe de gerenciamento do projeto a avaliar e medir o desempenho e progresso do projeto. É uma técnica de gerenciamento de projeto que requer a formação de uma linha de base integrada em relação à qual o desempenho pode ser medido na duração do projeto. Os princípios do GVA podem ser aplicados a todos os projetos de qualquer setor. O GVA desenvolve e monitora três dimensões chave para cada pacote de trabalho e conta de controle:
 (PMBOK).</p>
 
-### 4.2- Variação dos Custos
+### 4.2-Variação dos Custos
 
 <p align="justify">Controlar os custos é o processo de monitoramento do andamento do projeto para atualização no seu orçamento e gerenciamento das mudanças feitas na linha de base de custos. O principal benefício deste processo é fornecer os meios de se reconhecer a variação do planejado a fim de tomar medidas corretivas e preventivas, minimizando assim o risco.</p>
 
@@ -74,7 +74,7 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 |Índice de Desempenho de Custos|Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real| **IDC = VA/CR**. IDC > 1 Custo mais baixo que o planejado. IDC < 1 Custo mais alto que o planejado . IDC = 1 Custo conforme planejado|
 |Índice de Desempenho dos Prazos| Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado| **IDP= VA/VP**. IDP > 1 Adiantado. IDP < 1 Atrasado. IDP = 1 No prazo|
 
-## 5- Análise Tempo x Orçamento
+## 5-Análise Tempo x Orçamento
 
 <p align="justify">Para avaliar o projeto podemos fazer uso de dois indicadores interessantes, o <b>Índice do Desempenho dos custos - DC</b>, nos indica o cumprimento do orçamento e também podemos fazer uso do <b>Índice do Desempenho de prazos - IDP</b> para avaliar se as entregas planejadas puderam ser de fato entregues. Com base nesses recursos custo e prazos podemos avaliar a viabilidade do projeto conforme a figura abaixo.</p> 
 
@@ -82,6 +82,6 @@ Como a [duração das atividades](https://github.com/fga-gpp-mds/2017.2-Classifi
 [Clique aqui para ampliar](images/orcamentoTempo.png)
 
 
-## 6- Referências
+## 6-Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed - EUA: Project Management Institute, 2013.
