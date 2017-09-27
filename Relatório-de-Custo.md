@@ -15,7 +15,6 @@
 ## Valor Agregado
 
 ![](images/planilhaCustos-1.jpg)
-
 ![](images/planilhaCustos-2.jpg)
 
 [Google drive](https://docs.google.com/spreadsheets/d/1By_jmQxPl1zaSimB0tG2eKwVlg0Xj25Hmpnf5dBccRM/edit?usp=sharing)
