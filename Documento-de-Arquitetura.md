@@ -9,7 +9,7 @@
 | 04/09/2017 | 1.4 | Revisão dos tópicos: 4 | Lucas Gomes, Paulo Victor |
 | 05/09/2017 | 1.5 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
 | 11/09/2017 | 1.6 | Adição do diagrama de pacotes | Victor Alves |
-| 11/09/2017 | 1.6 | Atualização do diagrama de caso de uso |João Vitor |
+| 26/09/2017 | 1.6 | Atualização do diagrama de caso de uso |João Vitor |
 
                      
 # Sumário
