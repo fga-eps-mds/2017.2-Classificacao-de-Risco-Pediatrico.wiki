@@ -26,10 +26,11 @@ Os responsáveis devem ser da equipe de gerenciamento (GPP) e seguir o plano de 
 
 ## 3 - Identificação dos Riscos
 
-<p align="justify">Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a coleta de informações, como Brainstorming, Técnica Delphi, SWOT, Entrevistas e Análise da causa principal. Destas, foram utilizadas:
+<p align="justify">Na identificação de riscos, o PMBOK apresenta uma algumas técnicas para a coleta de informações, como Brainstorming, Técnica Delphi, SWOT, Entrevistas e Análise da causa principal. Destas, foram utilizadas:</p>
+
 * **Brainstorming:** A ideia do brainstorming é de reunir a equipe do projeto em uma sessão e aproveitar os vários pontos de vista do projeto para se obter uma lista de riscos.
 * **Análise da causa principal:** Ao realizar esta análise e identificar a causa principal de um risco, é possível identificar mais facilmente ações preventivas e de mitigação.
-* **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.</p>
+* **SWOT:** Trata-se de uma análise da organização e do seu contexto para a identificação de forças, fraquezas, oportunidades e ameaças.
 
 
 ### 3.1 - Estrutura Analítica dos Riscos
