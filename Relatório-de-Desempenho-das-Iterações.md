@@ -38,14 +38,14 @@
 
 # 3. Desempenho
 
-<p align = "justify">Para melhor entender as iterações sua analise foi dividade em três partes no presente tópico, um sub-tópico da iteração é sua <b>Descrição</b>, que é um resumo dos principais objetivos da iteração os <b>Indicadores</b> são mostrados os indicadores que foram abordados no documento <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo</a> e ainda um outro sub-tópico com a <b>Analise da iteração</b>, que também foi especificada no <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo.</a> 
+<p align = "justify">Para melhor entender as iterações sua analise foi dividade em três partes no presente tópico, um sub-tópico da iteração é sua <b>Descrição</b>, que é um resumo dos principais objetivos da iteração os <b>Indicadores</b> são mostrados os indicadores que foram abordados no documento <a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-do-Custo">Planejamento do Custo</a> e ainda um outro sub-tópico com a <b>Analise da iteração</b>, que também foi especificada no Planejamento do Custo.</a> 
 <p align = "justify">Os indicadores podem ser classificados nas seguintes categorias.</p>
 
 |             | Variação do custo |  Variação do prazo  |  Índice de desempenho de custos  |  Índice de desempenho de prazos |
 |:---:|:---:|:---:|:---:|:---:|
-| Alarmante | -1000 =< | -1000 =< | 0,6 =< | 0,6 =< |
-| Moderada | -500 =< | -500 =< | 0,8 =< | 0,8 =< |
-| Aceitável | 0 =< | 0 =< | 1 =< | 1 =< |
+| Alarmante | =< -1000 | =< -1000 | =< 0,6 | =< 0,6|
+| Moderada | =< -500 | =< -500 |  =< 0,8 | =< 0,8|
+| Aceitável | =< 0 |  =< 0 | =< 1 | =< 1 |
 
 
 ## Iteração 0
@@ -85,7 +85,7 @@ O Documento de visão não foi finalizado na Iteração 0, acarretando em atraso
 
 ### Descrição
 
-A Iteração 1 começou dia 21 de Agosto e foi até 3 de Setembro. O objetivo dessa Iteração foi elaborar o documento de Arquitetura, Protótipo de Baixa fidelidade e Backend do primeiro caso de uso.
+A Iteração 1 começou dia 21 de Agosto e foi até 3 de Setembro. Os principais objetivo dessa Iteração foi elaborar o documento de Arquitetura, Protótipo de Baixa fidelidade e Backend do primeiro caso de uso.
 
 ### Indicadores e Custos
 
@@ -113,13 +113,13 @@ A Iteração 1 começou dia 21 de Agosto e foi até 3 de Setembro. O objetivo de
 | Acima do orçamento  | **Ruim** | Ruim | São necessários mais dados |
 
 Assim como a Iteração anterior houve débito, não foi possível concluir o Backend e alguns artefatos propostos. O desempenho dos prazos ainda estava em um nível aceitável, mas os custos foram bem maior do que previsto.
-Foi a primeira experiência da equipe a tecnologia e o desempenho não foi o esperado, mesmo com os treinamentos os membros ainda estavam com dificuldades, então a equipe de GPP, decidiu designar um membro para auxiliar mais a parte de desenvolvimento e menos tempo com documentação.  
+Foi a primeira experiência da equipe desnvolvendo e o desempenho não foi o esperado, mesmo com os treinamentos os membros ainda estavam com dificuldades, então a equipe de GPP, decidiu designar um membro para auxiliar mais a parte de desenvolvimento e menos tempo com documentação.  
 
 ## Iteração 2
 
-A Iteração 2 teve inicio dia 4 Setembro e foi até o dia 17. Os principais artefatos dessa Iteração foram: Protótipo de Alta de Fidelidade, Casos de uso completos 1 e 2. 
-
 ### Descrição
+
+A Iteração 2 teve inicio dia 4 Setembro e foi até o dia 17. Os principais artefatos dessa Iteração foram: Protótipo de Alta de Fidelidade, Casos de uso completos 1 e 2. 
 
 ### Indicadores e Custos
 
@@ -152,7 +152,7 @@ O desempenho dessa Iteração foi preocupante, os principais artefatos não fora
 
 ### Descrição
 
-Iteração 3 foi de 18 à 24 de Setembro. O principal objetivo da Iteração foi finalizar casos de uso da Iteração anterior e implementar outro. 
+Iteração 3 foi de 18 à 24 de Setembro. O principal objetivo da Iteração foi finalizar casos de uso da Iteração anterior e implementar ainda outro. 
 
 ### Indicadores e Custos
 
@@ -179,4 +179,4 @@ Iteração 3 foi de 18 à 24 de Setembro. O principal objetivo da Iteração foi
 | Dentro do orçamento | Ruim | Bom | Bom |
 | Acima do orçamento  | Ruim | Ruim | **São necessários mais dados** |
 
-Nessa iteração foi possível terminar todas as atividades propostas, a equipe está mais experiente e com maior domínio da tecnologia. Foi necessário, porém trabalhar mais do que o normal para finalizar a divida da Iteração anterior. Os prazos e custos foram para níveis aceitáveis. Porém, essas dificuldades enfrentadas fizeram que o projeto custe mais do que o valor planejado, mesmo considerando nossa margem de erro de %20. Porém essa diferença não foi alarmante, para garantir o orçamento poderíamos ter diminuído algum entregável.
+Nessa iteração foi possível terminar todas as atividades propostas, a equipe está mais experiente e com maior domínio da tecnologia. Foi necessário, porém trabalhar mais do que o normal para finalizar a divida da Iteração anterior. Os prazos e custos foram para níveis aceitáveis. Porém, essas dificuldades enfrentadas fizeram que o projeto custe mais do que o valor planejado, mesmo considerando nossa margem de erro de %20. Porém essa diferença não foi exorbitante.
