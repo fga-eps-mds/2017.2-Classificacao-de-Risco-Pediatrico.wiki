@@ -13,17 +13,17 @@
 
 
 ## Sumário
-[1 - Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#1---objetivos)
+[1 - Objetivos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#1---objetivos)
 
-[2 - Responsabilidades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#2---responsabilidades)
+[2 - Responsabilidades](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#2---responsabilidades)
 
-[3 - Identificar Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#3---identificar-riscos)
+[3 - Identificar Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#3---identificar-riscos)
 
-[4 - Análise dos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#4---an%C3%A1lise-dos-riscos)
+[4 - Análise dos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#4---an%C3%A1lise-dos-riscos)
 
-[5 - Planejar Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#5---planejar-respostas-aos-riscos)
+[5 - Planejar Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#5---planejar-respostas-aos-riscos)
 
-[6 - Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos/_edit#6---refer%C3%AAncias)
+[6 - Referências](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Registro-dos-Riscos#6---refer%C3%AAncias)
 
 
 
