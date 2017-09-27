@@ -10,8 +10,10 @@
 | 05/09/2017 | 1.0 | Revisão dos tópicos: 4.1, 4.3 | Bruno Dantas, João Vitor |
 | 11/09/2017 | 1.1 | Adição do diagrama de pacotes | Victor Alves |
 | 26/09/2017 | 2.0 | Atualização do diagrama de caso de uso |João Vitor |
+| 27/09/2017 | 2.1 | Atualização do tópico 4.3 | Martha Dantas |
 
-                     
+
+
 # Sumário
 
 [1. Introdução](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)<br /><br />
@@ -119,9 +121,9 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 
 |Caso de Uso|Descrição do caso de Uso|
 |---|---|
-| UC01: Manter Usuário | Criação, atualização e exclusão de contas do usuário por parte do administrador |
-| UC02: Classificar o paciente com nível de gravidade| Registro de sintomas do paciente por parte do responsável pela classificação de risco |
-| UC03: Permitir ao Usuário a análise Estatística dos Prognósticos| Organização dos dados registrados pelos usuários, assim como dos dados obtidos a partir destes, na forma de gráficos e tabelas |
+| UC01: Manter Usuário | Criação, atualização e exclusão de contas do usuário por parte do administrador. Criação e atualização de contas do usuário por parte do recepcionista e funcionário |
+| UC02: Manter Paciente | Cadastro  e alteração de cadastro de paciente por parte do recepcionista e funcionário |
+| UC03: Classificar o paciente com nível de gravidade | Registro de sintomas do paciente por parte do responsável pela classificação de risco |
 | UC04: Visualizar Estatísticas de Prognósticos | Permitir ao Usuário a análise estatística dos prognósticos |
 | UC05: Visualizar o Histórico de Prognósticos | Permitir ao Usuário a visualização dos históricos dos prognósticos |
 
@@ -161,8 +163,3 @@ Para o armazenamento dos dados dos pacientes, o software deverá possuir um banc
 ## 7. Qualidade
 
 <p align="justify">O framework Django por si é uma ferramenta rica e completa, que através da sua arquitetura (MTV), torna muito simples o desenvolvimento de uma aplicação por conta da independência entre suas camadas e torna fácil a sua manutenção, contando com uma comunidade ativa e operosa.</p>
-
-
-
-
-
