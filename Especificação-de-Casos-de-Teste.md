@@ -28,7 +28,7 @@
 ### TC01 - Botão “Registrar-se”
 
 <ul>
-<li><strong> Descrição: </strong>Esse caso de teste verifica se o botão “Registrar-se” está direcionando corretamente para a página de cadastro de usuário (atendente e funcionário).
+<li><strong> Descrição: </strong>Esse caso de teste verifica se o botão “Registrar-se” está direcionando corretamente para a página de cadastro de usuário (atendente e recepcionista).
 </li>
 <li><strong> Pré-condições: </strong>O usuário se encontra na página inicial.</li>
 <li><strong> Pós-condições: </strong>O usuário se encontra na página de cadastro.
