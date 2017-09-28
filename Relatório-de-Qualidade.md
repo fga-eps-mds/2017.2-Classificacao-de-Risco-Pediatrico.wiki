@@ -36,7 +36,7 @@
 
 ![comments_views1](images/comment_views1.png)
 
-<p align="justify">O arquivo apps/users/views.py possui um número aceitável de comentários, representando, um valor que representa 11% do total de linhas.</p>
+<p align="justify">O arquivo apps/users/views.py possui um número aceitável de comentários com  um valor que representa 11% do total de linhas.</p>
 
 
 ## 2.5 - Duplicidade de Código
