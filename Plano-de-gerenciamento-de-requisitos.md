@@ -51,6 +51,8 @@ Os requisitos serão colhidos por meio da ferramenta Entrevista. O tipo de entre
 
 A rastreabilidade dos requisitos será feita por meio de uma matriz de rastreabilidade. A matriz de rastreabilidade é um artefato que consegue rastrear a origem de um requisito até a sua entrega.
 
+|ID|Título do Requisito|Detalhamento do Requisito|Prioridade|Situação de Desenvolvimento|Código da EAP|
+|||||||
 ## 7 - Referências
 
 [Plano de gerenciamento de requisitos](https://escritoriodeprojetos.com.br/plano-de-gerenciamento-dos-requisitos)
