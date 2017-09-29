@@ -152,7 +152,7 @@ O desempenho dessa Iteração foi preocupante, os principais artefatos não fora
 
 ### Descrição
 
-Iteração 3 foi de 18 à 24 de Setembro. O principal objetivo da Iteração foi finalizar casos de uso da Iteração anterior e implementar ainda outro. 
+Iteração 3 foi de 18 à 24 de Setembro. O principal objetivo da Iteração foi finalizar casos de uso da Iteração anterior e implementar o caso de uso envolvendo machine learning. 
 
 ### Indicadores e Custos
 
