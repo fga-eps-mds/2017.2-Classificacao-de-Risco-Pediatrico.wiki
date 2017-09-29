@@ -52,7 +52,12 @@ Os requisitos serão colhidos por meio da ferramenta Entrevista. O tipo de entre
 A rastreabilidade dos requisitos será feita por meio de uma matriz de rastreabilidade. A matriz de rastreabilidade é um artefato que consegue rastrear a origem de um requisito até a sua entrega.
 
 |ID|Título do Requisito|Detalhamento do Requisito|Prioridade|Situação de Desenvolvimento|Código da EAP|
-|||||||
+|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+|R01|Manter cadastro de usuários para acesso ao sistema|O sistema deve permitir o cadastro de usuários que poderão acessar o sistema. Esses usuários podem ser administradores, que poderão incluir outros usuários, e atendentes, que farão o cadastro e avaliação dos pacientes.|Necessário|Ativo|1.3.1.6|
+|R02|Permitir o cadastramento de sintomas de um paciente|O sistema deve permitir ao atendente marcar os sintomas de um paciente para que posteriormente ele seja classificado.|Necessário|Ativo|1.3|
+|R03|Classificar o grau de gravidade de um paciente|O sistema deve, baseado nos sintomas informados pelo atendente, classificar o nível de gravidade do paciente.|Normal|Ativo|1.3|
+|R04|Permitir feedback em relação à classificação dada pelo sistema|O sistema deve permitir, de forma opicional, o atendente escrever um comentário sobre a classificação que o sistema deu ao paciente.|Atrativo|Ativo|1.3|
+
 ## 7 - Referências
 
 [Plano de gerenciamento de requisitos](https://escritoriodeprojetos.com.br/plano-de-gerenciamento-dos-requisitos)
