@@ -1,1 +1,3 @@
-Slides: [Apresentação da release 1](pdf/Apresentação_R1.pdf "Apresentação da release 1")
+
+
+[Apresentação](https://drive.google.com/drive/u/0/folders/0BxOz7kYPzsHXb1N2ME1BaWN1WXc)
