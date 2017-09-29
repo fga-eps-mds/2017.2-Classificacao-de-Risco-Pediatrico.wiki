@@ -24,6 +24,6 @@ Membros da equipe de GPP:
 |:-----------------:|:----------:|:-----------:|:---------------------------:|
 |   Anderson Silva  | 14/0130004 | andersonms1 |   andersoonn.ams@gmail.com  |
 |   Jhonatan Alves  | 13/0116408 |  jhonalves  |     jhon_fla@hotmail.com    |
-|   Marco Kuroiva   | 16/0160464 |   MarcoRLK  | marco.antoniorl10@gmail.com |
 | Marcelo Cristiano | 13/0143901 |  marceloabk |    marceloabk@hotmail.com   |
+|   Marco Kuroiva   | 16/0160464 |   MarcoRLK  | marco.antoniorl10@gmail.com |
 |    Thiago Lima    | 12/1036759 | thiagoslima |   thiagolima.unb@gmail.com  |
