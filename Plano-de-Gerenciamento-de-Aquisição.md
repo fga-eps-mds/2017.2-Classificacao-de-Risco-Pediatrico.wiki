@@ -59,7 +59,7 @@
 * O custo desta aquisição, vale a pena com base nos benefícios que este produto ou serviço fornece ao projeto?
 * Há uma alternativa, com melhor custo-benefício que apresente os mesmos impactos positivos no projeto?
 
-Com base, nesses critérios responsável julgará se esta aquisição será aceita, devolvida ou rejeitada. Caso aceita, irá para a próxima atividade. Caso seja devolvida o responsável pela solicitação irá fazer alterações de acordo com o feedback do avaliador e a submeterá novamente. Caso rejeitada, nada será feito.
+<p align = "justify"> Com base, nesses critérios responsável julgará se esta aquisição será aceita, devolvida ou rejeitada. Caso aceita, irá para a próxima atividade. Caso seja devolvida o responsável pela solicitação irá fazer alterações de acordo com o feedback do avaliador e a submeterá novamente. Caso rejeitada, nada será feito.
 
 #### 2.1.3 - Seleção dos fornecedores
 
@@ -80,7 +80,7 @@ Membros da equipe de gestão avaliarão a opção com melhor custo benefício, o
 |Preço unitário|Valor|
 |Preço total|Valor|
 
-No caso de serviço deverá ser elaborado um Contrato de Preço Fixo Garantido (PFG) com a empresa selecionada. Após esses, finalmente, deverá ser feita a contratação do serviço.
+<p align = "justify"> No caso de serviço deverá ser elaborado um Contrato de Preço Fixo Garantido (PFG) com a empresa selecionada. Após esses, finalmente, deverá ser feita a contratação do serviço.
 
 ### 2.2 - Controlar as Aquisições
 
