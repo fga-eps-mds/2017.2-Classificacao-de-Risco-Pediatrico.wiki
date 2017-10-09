@@ -1,5 +1,3 @@
-# Planejamento da Sprint
-
 ## Período
 
 **Data de Início**: 2 de Outubro de 2017
@@ -68,7 +66,7 @@ Eu, como recepcionista ou atendente ou administrador, desejo cadastrar as inform
 
 ![US03](images/sprint_0/US03.jpg)
 
-### US04- Editar Paciente
+### US04 - Editar Paciente
 
 Eu, como recepcionista ou atendente ou administrador, desejo editar cadastros de pacientes, para poder atualizar as suas informações.
 
