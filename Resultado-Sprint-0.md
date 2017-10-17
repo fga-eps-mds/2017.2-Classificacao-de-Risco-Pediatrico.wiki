@@ -1,1 +1,104 @@
-descrição
+## Período
+
+**Data de Início**: 2 de Outubro de 2017
+
+**Data de Término**: 07 de Outubro de 2017
+
+**Duração**: 5 dias
+
+**Pontos Planejados**: 59 pontos de história
+
+**Pontos Engregues**: 9 pontos
+
+## 1. Revisão
+
+### 1.1. Histórias
+
+|ID |Nome|Pontuação|Entrega|
+|:-:|:--:|:-------:|:-----:|
+|TS01|Testar Models|8 pontos|**Finalizada**|
+|TS02|Testar Views|8 pontos|Parcialmente entregue|
+|TS03|Separar Login|21 pontos|Parcialmente entregue|
+|US01|Cancelar Cadastro|1 ponto|**Finalizada**|
+|US02|Excluir Usuário|8 pontos|Parcialmente entregue|
+|US03|Cadastrar Paciente|5 pontos|Parcialmente entregue|
+|US04|Editar Paciente|8 pontos|Parcialmente entregue|
+
+### 1.2. Burndown
+
+![Burndown](images/sprint_0/Burndown 0.png)
+
+### 1.3. Velocity
+
+
+### 1.4. Quadros
+
+#### 1.4.1. Conhecimento
+
+![Conhecimento0](images/sprint_0/Conhecimento0.jpg)
+
+#### 1.4.2. Pareamento
+
+![Pareamento0](images/sprint_0/Pareamento0.jpg)
+
+### 1.5. Métricas
+
+#### 1.5.1. Cobertura de testes
+
+![Coveralls0](images/sprint_0/Coveralls0.jpg)
+
+![Coveralls0_files](images/sprint_0/Coveralls0_files.jpg)
+
+* A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Considerando o fato de que a equipe ainda não está adaptada à realização de testes, este resultado é compreensível. Observando esta métrica, somado à quantidade de histórias não aceitas por falta de testes, fica claro que esta será uma das preocupações da equipe. Como medida de controle, será discutida a necessidade de manter histórias específicas para a realização de testes.
+
+#### 1.5.2. Duplicidade de Código
+
+![Duplicity0](images/sprint_0/Duplicity0.jpg)
+![Duplicity0_1](images/sprint_0/Duplicity0_1.jpg)
+
+* O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados), ao analisarmos individualmente, percebe-se que as duplicidades estão nas linhas de fomulários do Django, portanto,  tratar tal similaridade não será prioridade da equipe no momento.
+
+#### 1.5.3. Complexidade Ciclomátrica
+
+![Complexidade](images/sprint_0/Radon-CC0.jpg)
+![Complexidade](images/sprint_0/Radon-CC0_1.jpg)
+
+* Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
+
+#### 1.5.4. Densidade de Comentários
+
+![Radon-Raw0_1](images/sprint_0/Radon-Raw0_1.jpg)
+![Radon-Raw0](images/sprint_0/Radon-Raw0.jpg)
+
+* Densidade de comentários para a models.py, 9%, pode ser considerada ainda não está no valor ideal, que seria de 10%, porém, existem um progresso claro, já que, no início da Sprint, este valor era de 0%. Já a views.py, que já tinha 11% de comentários, subiu ainda mais, obtendo  23%.
+
+
+#### 1.5.5. Violações à Folha de Estilo
+
+![flake8_0](images/sprint_0/flake8_0.jpg)
+
+* A figura acima mostra o comando do flake8 sendo executado no Travis. Seu retorno foi '0', o que significa que a build não encontrou violações à folha de estilo. Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+
+## 2. Retrospectiva
+
+### 2.1. Pontos Positivos
+
+* Pareamentos funcionaram
+* Compartilhamento do conhecimento entre os pares
+* Alinhamento de conhecimento a respeito do projeto
+* Alto engajamento de membros da equipe
+* Melhora na qualidade do código
+
+### 2.2. Pontos Negativos
+
+* Dificuldade do grupo de lidar com Multiforms
+* Distribuição das histórias
+* Sprint mais curta
+* Muitas histórias incompletas
+* Falta de conhecimento de Django
+* Dificuldades de comunicação com o cliente
+
+### 2.3. A melhorar
+* Nivelar o conhecimento de Django
+* Organizar melhor a distribuição das histórias
+* Aprender Testes Unitários
