@@ -135,6 +135,6 @@ A programação pareada é uma técnica do desenvolvimento ágil que consiste em
 
 Por se tratar de uma forma bastante efetiva de compartilhamento de conhecimento, para a Sprint 1, a equipe de GPP definiu como critério na escolha dos pares o quadro de conhecimento. Sendo assim, os membros com maior nível de conhecimento geral das tecnologias do projeto pareavam com os que têm menor conhecimento, buscando o nivelamento e a integração de todos os membros. E também não repetindo o pareamento.
 
-![Conhecimento0](images/sprint_0/Conhecimento0.jpg)
+![Conhecimento0](images/sprint_1/conhecimento_s1)
 
-![Pareamento0](images/sprint_0/Pareamento0.jpg)
+![Pareamento0](images/sprint_1/pareamento_s1.png)
