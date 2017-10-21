@@ -4,6 +4,8 @@
 ### Projeto
 ***
 
+[Apresentação R1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Apresentação-R1)
+
 <details>
   <h3>GPP</h3>
   <summary>Release 1</summary>
@@ -112,7 +114,46 @@
 <details>
   <summary>Release 2</summary>
     <ul>
-      <li><a href="https://www.w3schools.com/html/">Exemplo</a></li>
+      <li> 
+         <details><summary>Sprint 0</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-0">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-0">Resultado</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Sprint 1</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-1">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-1">Resultado</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Sprint 2</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-2">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-2">Resultado</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Sprint 3</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-3">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-3">Resultado</li>
+            </ul>
+         </details>
+      </li>
+      <li> 
+         <details><summary>Sprint 4</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-4">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-4">Resultado</li>
+            </ul>
+         </details>
+      </li>
     </ul>
 </details>
 
