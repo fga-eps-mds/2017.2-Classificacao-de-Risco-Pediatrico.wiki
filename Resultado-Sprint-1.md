@@ -79,17 +79,15 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.5.4. Densidade de Comentários
 
-![Radon-Raw0_1](images/sprint_0/Radon-Raw0_1.jpg)
-![Radon-Raw0](images/sprint_0/Radon-Raw0.jpg)
+![Comentários](images/sprint_1/radon_raw_models_s1.png)
+![Comentários](images/sprint_1/radon_raw_views_s1.png)
 
 * Densidade de comentários para a models.py, 9%, pode ser considerada ainda não está no valor ideal, que seria de 10%, porém, existem um progresso claro, já que, no início da Sprint, este valor era de 0%. Já a views.py, que já tinha 11% de comentários, subiu ainda mais, obtendo  23%.
 
 
 #### 1.5.5. Violações à Folha de Estilo
 
-![flake8_0](images/sprint_0/flake8_0.jpg)
-
-* A figura acima mostra o comando do flake8 sendo executado no Travis. Seu retorno foi '0', o que significa que a build não encontrou violações à folha de estilo. Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 ## 2. Retrospectiva
 
