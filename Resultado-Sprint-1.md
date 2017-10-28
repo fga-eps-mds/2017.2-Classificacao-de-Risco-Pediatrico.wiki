@@ -43,11 +43,11 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.4.1. Conhecimento
 
-![Conhecimento0](images/sprint_0/conhecimento_s1.png)
+![Conhecimento0](images/sprint_1/conhecimento_s1.png)
 
 #### 1.4.2. Pareamento
 
-![Pareamento0](images/sprint_0/pareamento_s1.png)
+![Pareamento0](images/sprint_1/pareamento_s1.png)
 
 ### 1.5. Métricas
 
