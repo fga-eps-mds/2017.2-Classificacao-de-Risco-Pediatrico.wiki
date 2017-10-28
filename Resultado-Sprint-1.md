@@ -82,7 +82,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 ![Comentários](images/sprint_1/radon_raw_models_s1.png)
 ![Comentários](images/sprint_1/radon_raw_views_s1.png)
 
-* Densidade de comentários para a models.py, 9%, pode ser considerada ainda não está no valor ideal, que seria de 10%, porém, existem um progresso claro, já que, no início da Sprint, este valor era de 0%. Já a views.py, que já tinha 11% de comentários, subiu ainda mais, obtendo  23%.
+* A densidade de comentários tanto da models.py quanto da views.py caiu. A models.py se encontra abaixo do valor ideal de 9%. Já a views.py ainda se encontra em um valor ideal apesar da queda.
 
 
 #### 1.5.5. Violações à Folha de Estilo
