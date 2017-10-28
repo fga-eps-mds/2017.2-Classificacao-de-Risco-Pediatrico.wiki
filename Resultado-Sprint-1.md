@@ -91,22 +91,18 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 ### 2.1. Pontos Positivos
 
-* Pareamentos funcionaram
-* Compartilhamento do conhecimento entre os pares
-* Alinhamento de conhecimento a respeito do projeto
-* Alto engajamento de membros da equipe
-* Melhora na qualidade do código
+* Domínio maior de testes
+* Maior aprendizado em Django
 
 ### 2.2. Pontos Negativos
 
-* Dificuldade do grupo de lidar com Multiforms
-* Distribuição das histórias
-* Sprint mais curta
-* Muitas histórias incompletas
-* Falta de conhecimento de Django
-* Dificuldades de comunicação com o cliente
+* Produtividade não está ideal
+* Tempo perdido com erros bobos
+* Começar tarde
+* Falta de comunicação
+* Planejamento da sprint
 
 ### 2.3. A melhorar
-* Nivelar o conhecimento de Django
-* Organizar melhor a distribuição das histórias
-* Aprender Testes Unitários
+* Branch provisória para colocar todo o trabalho feito da sprint q não for pra devel
+* Evidenciar na wiki
+* Atualização da EVM
