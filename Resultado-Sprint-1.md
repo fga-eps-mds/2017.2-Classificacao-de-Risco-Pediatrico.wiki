@@ -33,6 +33,11 @@
 
 ### 1.3. Velocity
 
+Sprint 0 = 9. 
+
+Sprint 1 = 47. 
+
+Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 ) / 2 = **28**.
 
 ### 1.4. Quadros
 
