@@ -98,13 +98,13 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 ### 2.2. Pontos Negativos
 
-* Produtividade não está ideal
-* Tempo perdido com erros bobos
-* Começar tarde
-* Falta de comunicação
-* Planejamento da sprint
+* Produtividade não está ideal.
+* Tempo perdido com erros bobos.
+* Começar tarde.
+* Falta de comunicação.
+* Planejamento da sprint.
 
 ### 2.3. A melhorar
-* Branch provisória para colocar todo o trabalho feito da sprint q não for pra devel
-* Evidenciar na wiki
-* Atualização da EVM
+* Branch provisória para colocar todo o trabalho feito da sprint que não for pra devel.
+* Evidenciar na wiki e no GitHub os resultados da equipe.
+* Atualização da EVM.
