@@ -43,26 +43,29 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.4.1. Conhecimento
 
-![Conhecimento0](images/sprint_0/Conhecimento0.jpg)
+![Conhecimento0](images/sprint_0/conhecimento_s1.png)
 
 #### 1.4.2. Pareamento
 
-![Pareamento0](images/sprint_0/Pareamento0.jpg)
+![Pareamento0](images/sprint_0/pareamento_s1.png)
 
 ### 1.5. Métricas
 
 #### 1.5.1. Cobertura de testes
 
-![Coveralls0](images/sprint_0/Coveralls0.jpg)
+![coveralls](images/sprint_1/coveralls.png)
 
-![Coveralls0_files](images/sprint_0/Coveralls0_files.jpg)
+![coveralls_files](images/sprint_1/coveralls_files.png)
 
 * A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Considerando o fato de que a equipe ainda não está adaptada à realização de testes, este resultado é compreensível. Observando esta métrica, somado à quantidade de histórias não aceitas por falta de testes, fica claro que esta será uma das preocupações da equipe. Como medida de controle, será discutida a necessidade de manter histórias específicas para a realização de testes.
 
 #### 1.5.2. Duplicidade de Código
 
-![Duplicity0](images/sprint_0/Duplicity0.jpg)
-![Duplicity0_1](images/sprint_0/Duplicity0_1.jpg)
+![duplicity_s1_1](images/sprint_1/duplicity_s1_1.png)
+![duplicity_s1_2](images/sprint_1/duplicity_s1_2.png)
+![duplicity_s1_3](images/sprint_1/duplicity_s1_3.png)
+![duplicity_s1_4](images/sprint_1/duplicity_s1_4.png)
+![duplicity_s1_5](images/sprint_1/duplicity_s1_5.png)
 
 * O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados), ao analisarmos individualmente, percebe-se que as duplicidades estão nas linhas de fomulários do Django, portanto,  tratar tal similaridade não será prioridade da equipe no momento.
 
