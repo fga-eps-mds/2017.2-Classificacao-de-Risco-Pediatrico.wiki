@@ -71,8 +71,9 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.5.3. Complexidade Ciclomátrica
 
-![Complexidade](images/sprint_0/Radon-CC0.jpg)
-![Complexidade](images/sprint_0/Radon-CC0_1.jpg)
+![Complexidade](images/sprint_1/radon_cc_models_s1.png)
+![Complexidade](images/sprint_1/radon_cc_views_s1.png)
+![Complexidade](images/sprint_1/radon_cc_tests_s1.png)
 
 * Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
 
