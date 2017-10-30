@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 34 pontos de história
+**Pontos Planejados**: 47 pontos de história
 
 ## 1 - Papéis
 
@@ -23,11 +23,13 @@
 |US05|Adicionar a fila|3 ponto|
 |US06|Selecionar o paciente a ser classificado|3 pontos|
 |US08|Selecionar sintomas dos pacientes com idade entre 0 dias e 28 dias|8 pontos|
+|US15|Excluir Cadastro de Paciente|2 pontos|
 |US25|Implementar machine learning (0 dias e 28 dias)|13 pontos|
+|US32|Implementar Sidebar|8 pontos|
 |TS09|Filtrar acesso as páginas pelo login|5 pontos|
 |TS10|Configurar testes funcionais|5 pontos|
 
-**Total : 34 pontos**
+**Total : 47 pontos**
 
 ## 3 - Detalhamento das Histórias
 
