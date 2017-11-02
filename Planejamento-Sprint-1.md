@@ -6,7 +6,9 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 72 pontos de história
+**Pontos Planejados**: 30 pontos de história
+
+**Débito**: 50 pontos de história
 
 ## 1 - Papéis
 
@@ -18,20 +20,30 @@
 
 ## 2 - Backlog da Sprint
 
+### 2.1
+|ID |Nome|Pontuação|
+|:-:|:--:|:-------:|
+|US05|Adicionar a fila|3 ponto|
+|US06|Selecionar o paciente a ser classificado|3 pontos|
+|US07|Visualizar cadastro de paciente|3 pontos|
+|TS04|Adicionar dependências de machine learning|13 pontos|
+|TS05|Implementar machine learning|5 pontos|
+|TS06|Retirar MultiModelFormView|3 pontos|
+
+**Total : 30 pontos**
+
+### 2.2
+**Débito**
+
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |US02|Excluir usuário|8 pontos|
 |US03|Cadastro de paciente|5 pontos|
 |US04|Editar cadastro de paciente|8 pontos|
-|US05|Adicionar a fila|3 ponto|
-|US06|Selecionar o paciente a ser classificado|3 pontos|
-|US07|Visualizar cadastro de paciente|3 pontos|
+|TS02|Testar Views|8 pontos|
 |TS03|Separar login|21 pontos|
-|TS04|Adicionar dependências de machine learning|13 pontos|
-|TS05|Implementar machine learning|5 pontos|
-|TS06|Retirar MultiModelFormView|3 pontos|
 
-**Total : 72 pontos**
+**Total : 50 pontos**
 
 ## 3 - Detalhamento das Histórias
 
