@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 34 pontos de história
 
-**Débito**: 13 pontos de história
+**Débito**: 21 pontos de história
 
 ## 1 - Papéis
 
@@ -31,16 +31,17 @@
 
 **Total : 34 pontos**
 
-### 2.2 - Débito
+### 2.2 Débito Acumulado
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
-|US15|Excluir Cadastro de Paciente|2 pontos|
 |US05|Adicionar a fila|3 ponto|
 |US06|Selecionar o paciente a ser classificado|3 pontos|
+|US15|Excluir Cadastro de Paciente|2 pontos|
+|TS02|Testar Views|8 pontos|
 |TS09|Filtrar acesso as páginas pelo login|5 pontos|
 
-**Total : 13 pontos**
+**Total : 21 pontos**
 
 ## 3 - Detalhamento das Histórias
 
@@ -117,4 +118,3 @@ Critérios de Aceitação:
 ## 4 - Pareamento
 
 Para definir o pareamento em pares da Sprint 3 foi utilizado o nosso quadro de conhecimento. A partir dessa Sprint demos pesos diferentes para cada área visando uma adequação melhor às necessidades do projeto e assim combinar melhor as duplas para o pareamento.
-
