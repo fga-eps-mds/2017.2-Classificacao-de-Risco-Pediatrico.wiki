@@ -20,7 +20,6 @@
 
 ## 2 - Backlog da Sprint
 
-### 2.1
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |US05|Adicionar a fila|3 ponto|
@@ -32,8 +31,7 @@
 
 **Total : 30 pontos**
 
-### 2.2
-**Débito**
+## 3 - Débito
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
@@ -45,7 +43,7 @@
 
 **Total : 50 pontos**
 
-## 3 - Detalhamento das Histórias
+## 4 - Detalhamento das Histórias
 
 ### US02 - Excluir usuário
 
@@ -141,7 +139,7 @@ Eu, como desenvolvedor, desejo retirar MultiModelFormView de todas models para m
 - [ ] Template show_patient mostrar os dados do paciente.
 - [ ] Teste unitário.
 
-## 4 - Pareamento
+## 5 - Pareamento
 
 A programação pareada é uma técnica do desenvolvimento ágil que consiste em dois programadores trabalhando em um mesmo código e ao mesmo tempo, de modo que um escreve o código e o outro revisa, e estes papés são alternados constantemente.
 
