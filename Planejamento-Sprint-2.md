@@ -6,7 +6,9 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 45 pontos de história
+**Pontos Planejados**: 26 pontos de história
+
+**Débito**: 33 pontos de história
 
 ## 1 - Papéis
 
@@ -17,19 +19,27 @@
 |Developers| **GPP:** Anderson Silva, Johnatan Alves e Thiago Lima. <br>**MDS:** Bruno Dantas, João Vitor, Lucas Oliveira, Martha Dantas, Paulo Vitor, Victor Gomide, Diego Resende|
 
 ## 2 - Backlog da Sprint
-
+### 2.1 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |TS07|Refatorar navegação entre páginas|8 pontos|
 |TS08|Refatorar front end|13 pontos|
 |TS09|Filtrar acesso as páginas pelo login|5 pontos|
-|US02|Excluir Usuário|8 pontos|
-|US04|Editar Cadastro de Paciente|2 pontos|
-|US05|Adicionar Fila|3 pontos|
-|US06|Selecionar o paciente a ser classificado|3 pontos|
-|US07|Visualizar Cadastro de Paciente|3 pontos|
 
-**Total : 45 pontos**
+**Total : 26 pontos**
+
+### 2.2 Débito Acumulado
+
+|ID |Nome|Pontuação|
+|:-:|:--:|:-------:|
+|US02|Excluir usuário|8 pontos|
+|US04|Editar cadastro de paciente|8 pontos|
+|US05|Adicionar a fila|3 ponto|
+|US06|Selecionar o paciente a ser classificado|3 pontos|
+|US07|Visualizar cadastro de paciente|3 pontos|
+|TS02|Testar Views|8 pontos|
+
+**Total : 33 pontos**
 
 ## 3 - Detalhamento das Histórias
 
