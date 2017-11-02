@@ -26,7 +26,6 @@
 |:-:|:--:|:-------:|
 |US08|Selecionar sintomas dos pacientes com idade entre 0 dias e 28 dias|8 pontos|
 |US25|Implementar machine learning (0 dias e 28 dias)|13 pontos|
-|US32|Implementar Sidebar|8 pontos|
 |TS10|Configurar testes funcionais|5 pontos|
 
 **Total : 34 pontos**
@@ -42,6 +41,14 @@
 |TS09|Filtrar acesso as páginas pelo login|5 pontos|
 
 **Total : 21 pontos**
+
+### 2.3 - Adicionado durante a Sprint
+
+|ID |Nome|Pontuação|
+|:-:|:--:|:-------:|
+|US32|Implementar Sidebar|8 pontos|
+
+**Total : 8 pontos**
 
 ## 3 - Detalhamento das Histórias
 
