@@ -45,40 +45,6 @@
 
 ## 4 - Detalhamento das Histórias
 
-### US02 - Excluir usuário
-
-Eu, como administrador, quero remover qualquer usuário do sistema para que possa manter o cadastro atualizado.
-
-**Critérios de Aceitação:**
-
-- [ ] Implementar exibição de uma lista de funcionários.
-- [ ] Implementar um sistema de busca pelo ID de usuário do funcionário.
-- [ ] O funcionário excluído não deve mais existir no banco de dados.
-- [ ] Realizar testes unitários.
-
-### US03 - Cadastro de Paciente
-
-Eu, como recepcionista ou atendente ou administrador, desejo cadastrar as informações dos pacientes para tê-los registrados no sistema.
-
-**Critérios de Aceitação:**
-
-- [ ] Implementar templates para o cadastro de um paciente.
-- [ ] O paciente cadastrado deve ser registrado no banco de dados.
-- [ ] Garantir que Recepcionista, Atendente e Administrador podem cadastrar um paciente.
-- [ ] Realizar testes unitários.
-
-### US04 - Editar Cadastro de Paciente
-
-Eu, como recepcionista ou atendente ou administrador, desejo editar cadastros de pacientes, para  poder atualizar as suas informações. 
-
-**Critérios de Aceitação:**
-
-- [ ] Implementar a exibição de uma lista de pacientes.
-- [ ] Implementar um sistema de busca pelo CPF do paciente.
-- [ ] Implementar templates para a edição.
-- [ ] Os dados alterados devem ser atualizados no banco de dados.
-- [ ] Realizar testes unitários.
-
 ### US05 - Adicionar Fila
 
 Eu, como recepcionista ou atendente ou administrador, desejo adicionar um paciente à fila para que ele possa ser classificado.
@@ -105,16 +71,6 @@ Eu, como recepcionista ou atendente ou administrador, desejo acessar o cadastro 
 **Critérios de aceitação:**
 - [ ] Template com todos os dados do paciente selecionado (show_patient).
 - [ ] Implementar testes unitários.
-
-### TS03 - Separar Login
-
-Eu, como desenvolvedor, desejo separar o login dos usuários para que eles possam realizar apenas as suas funções.
-
-**Critérios de Aceitação:**
-- [ ] O sistema deve identificar o tipo de usuário após o seu login.
-- [ ] Alterar o template de login removendo as abas.
-- [ ] O usuário deve ser redirecionado para a página correspondente ao seu tipo.
-- [ ] Realizar testes.
 
 ### TS04 - Adicionar dependências de machine learning
 
