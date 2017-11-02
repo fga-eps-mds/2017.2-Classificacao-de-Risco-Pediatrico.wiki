@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 72 pontos de história
+**Pontos Planejados**: 30 pontos de história
 
 **Pontos Engregues**: 47 pontos
 
@@ -16,9 +16,7 @@
 
 |ID |Nome|Pontuação|Entrega|
 |:-:|:--:|:-------:|:-----:|
-|US02|Excluir usuário|8 pontos|Parcialmente entregue|
 |US03|Cadastro de paciente|5 pontos|**Finalizada**|
-|US04|Editar cadastro de paciente|8 pontos|Parcialmente entregue|
 |US05|Adicionar a fila|3 ponto|Parcialmente entregue|
 |US06|Selecionar o paciente a ser classificado|3 pontos|Parcialmente entregue|
 |US07|Visualizar cadastro de paciente|3 pontos|Parcialmente entregue|
