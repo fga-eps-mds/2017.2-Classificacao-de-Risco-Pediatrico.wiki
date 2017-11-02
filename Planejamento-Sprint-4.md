@@ -20,8 +20,6 @@
 
 ## 2 - Backlog da Sprint
 
-### 2.1 - Planejado
-
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |US21|Selecionar sintomas (29 dias a 2 meses)|8 pontos|
@@ -34,7 +32,7 @@
 
 **Total : 68 pontos**
 
-### 2.2 Débito Acumulado
+## 3 - Débito Acumulado
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
@@ -43,4 +41,4 @@
 
 **Total : 13 pontos**
 
-## 3 - Detalhamento das Histórias
+## 4 - Detalhamento das Histórias
