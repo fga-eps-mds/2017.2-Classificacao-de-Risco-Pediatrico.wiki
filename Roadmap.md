@@ -1,2 +1,2 @@
-![](images/Roadmap.png)
-[Clique aqui para ampliar](images/Roadmap.png)
+![](images/Roadmap.jpg)
+[Clique aqui para ampliar](images/Roadmap.jpg)
