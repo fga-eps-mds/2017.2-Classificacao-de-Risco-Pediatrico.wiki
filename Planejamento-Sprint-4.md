@@ -48,6 +48,12 @@
 
 Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 29 dias a 2 meses.
 
+Critérios de Aceitação:
+1. A classificação tem quer ser feita em uma tela modal.
+1. O layout deve ser responsivo.
+1. Os sintomas exibidos devem ser compatíveis com a faixa etária do paciente selecionado.
+1. Os sintomas devem ser selecionados com botões que mudam de cor de acordo quando selecionados.
+
 
 ### US26 - Implementar machine learning (29 dias a 2 meses)
 
@@ -114,3 +120,10 @@ Critérios de Aceitação:
 1. Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
 1. O atendente deve indicar se concorda ou não com o resultado.
 1. Atualizar tag de classificação caso concorde.
+
+## 4 - Pareamento
+
+![quadro](https://i.imgur.com/PtgTFHi.png)
+
+![quadro 2](https://i.imgur.com/xLVZh7o.png)
+
