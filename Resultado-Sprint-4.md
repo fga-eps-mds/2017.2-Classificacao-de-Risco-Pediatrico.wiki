@@ -38,8 +38,43 @@ Sprint 3 = 34.
 
 Sprint 4 = 55.
 
-
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55) / 5 = 35,8.
+
+### 1.5. Métricas
+
+#### 1.5.1. Cobertura de testes
+
+![Coveralls0](https://i.imgur.com/AU3m1x1.png)
+
+
+* A cobertura de testes além de não estar com os valores esperados ainda caiu. Mas esse declínio foi esperado, pois existiu um combinado entre a equipe de não entregar os testes de machine learning nessa sprint, principalmente por não saber como faze-los.
+
+#### 1.5.2. Duplicidade de Código
+
+[Relatório de duplicidade](https://i.imgur.com/441R8Do.jpg)
+
+* A duplicidade continua nos níveis das sprints anteriores.
+
+#### 1.5.3. Complexidade Ciclomátrica
+
+![Complexidade](https://i.imgur.com/fYrKzjg.png)
+![Complexidade](https://i.imgur.com/oLjwxJg.png)
+![Complexidade](https://i.imgur.com/EjbgOKH.png)
+
+* Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
+
+#### 1.5.4. Densidade de Comentários
+
+![Radon-Raw0_1](https://i.imgur.com/XVjxYYB.png)
+![Radon-Raw0](https://i.imgur.com/B2a50y6.png)
+
+* A densidade de comentários diminuiu a níveis preocupantes, o que vai demandar uma força-tarefa do time para conseguir recuperar os valores outrora atingidos.
+
+
+#### 1.5.5. Violações à Folha de Estilo
+
+* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+
 
 ## 2. Retrospectiva
 
