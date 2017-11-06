@@ -19,7 +19,7 @@
 |Developers| **GPP:** Anderson Silva, Johnatan Alves e Thiago Lima. <br>**MDS:** Bruno Dantas, João Vitor, Lucas Oliveira, Martha Dantas, Paulo Vitor, Victor Gomide, Diego Resende|
 
 ## 2 - Backlog da Sprint
-### 2.1 
+
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |TS07|Refatorar navegação entre páginas|8 pontos|
@@ -28,7 +28,7 @@
 
 **Total : 26 pontos**
 
-### 2.2 Débito Acumulado
+## 3 -  Débito
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
@@ -41,7 +41,7 @@
 
 **Total : 33 pontos**
 
-## 3 - Detalhamento das Histórias
+## 4 - Detalhamento das Histórias
 
 ### TS07 - Refatorar navegação entre páginas
 
@@ -68,58 +68,7 @@ Eu, como desenvolvedor, desejo realizar autenticação das páginas para control
 Critérios de aceitação:
 1.  Qualquer página que deveria ser acessada por um usuário logado deve redirecionar para a home caso não tenha um usuário logado.
 
-### US02 - Excluir Usuário
-
-Eu, como administrador, desejo remover qualquer usuário do sistema para que possa manter o cadastro atualizado.
-
-Critérios de aceitação:
-1. Implementar exibição de uma lista de funcionários.
-1. Implementar um sistema de busca pelo ID de usuário do funcionário.
-1. O funcionário excluído não deve mais existir no banco de dados.
-1. Realizar testes unitários.
-
-### US04 - Editar Cadastro de Paciente
-
-Eu, como recepcionista ou atendente ou administrador, desejo editar cadastros de pacientes, para poder atualizar as suas informações.
-
-Critérios de Aceitação:
-1. Implementar a exibição de uma lista de pacientes.
-1. Implementar um sistema de busca pelo CPF do paciente.
-1. Implementar templates para a edição.
-1. Os dados alterados devem ser atualizados no banco de dados.
-1. Realizar testes unitários.
-
-### US05 - Adicionar Fila
-
-Eu, como recepcionista ou atendente ou administrador, desejo adicionar um paciente à fila para que ele possa ser classificado.
-
-Critérios de Aceitação:
-1. Template com lista de pacientes cadastrados.
-1. Adicionar paciente a fila para ser classificado.
-1. Implementar template da pacientes na fila.
-1. Adicionar paciente a fila automaticamente depois de cadastrá-lo.
-1. Refatorar para o novo layout.
-1. Implementar testes unitários.
-
-### US06 - Selecionar o paciente a ser classificado
-
-Eu, como atendente ou administrador, desejo selecionar um paciente da fila de classificação para ser classificado.
-
-Critérios de Aceitação:
-1. Selecionar um paciente da lista para ser classificado.
-1. Refatorar para o novo layout.
-1. Implementar testes unitários.
-
-
-### US07 - Visualizar Cadastro de Paciente
-
-Eu, como recepcionista ou atendente ou administrador, desejo acessar o cadastro do paciente para visualizar seus dados.
-
-Critérios de Aceitação:
-1. Template com todos os dados do paciente selecionado (show_patient).
-1. Implementar testes unitários.
-
-## 4 - Pareamento
+## 5 - Pareamento
 
 Na sprint 3, manteve-se a técnica pair programming. Ela foi feita pelo nosso quadro de conhecimento. E dessa vez, além do quadro de pareamento, tentamos ver a compatibilidade de horário de cada dupla para poder melhorar a nossa produtividade.
 
