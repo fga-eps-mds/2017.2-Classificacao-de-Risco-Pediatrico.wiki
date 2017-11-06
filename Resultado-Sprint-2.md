@@ -37,7 +37,7 @@ Sprint 1 = 47.
 
 Sprint 2 = 34.
 
-Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34) / 2 = 30.
+Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34) / 3 = 30.
 
 ### 1.4. Quadros
 
