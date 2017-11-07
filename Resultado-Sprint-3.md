@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 26 pontos de história
 
-**Pontos Entregues**: 34 pontos
+**Pontos Entregues**: 34 pontos de história
 
 ## 1. Revisão
 
