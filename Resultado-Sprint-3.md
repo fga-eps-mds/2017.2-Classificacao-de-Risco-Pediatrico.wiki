@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 47 pontos de história
+**Pontos Planejados**: 26 pontos de história
 
 **Pontos Entregues**: 34 pontos
 
