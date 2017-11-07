@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 68 pontos de história
 
-**Pontos Entregues**: 55 pontos
+**Pontos Entregues**: 47 pontos
 
 ## 1. Revisão
 
@@ -20,7 +20,7 @@
 |US21|Selecionar sintomas (29 dias a 2 meses)|8 pontos|**Finalizada**|
 |US30|Refatorar Login|5 pontos|**Finalizada**|
 |US31|Criar Landing Page|13 pontos|**Finalizada**|
-|US36|Refatorar Cadastro|8 pontos|**Finalizada**|
+|US36|Refatorar Cadastro|8 pontos|Parcialmente entregue|
 |US32|Implementar Sidebar|8 pontos|**Finalizada**|
 |TS13|Integrar fontend e backend do machine learning|13 pontos|Parcialmente entregue|
 
