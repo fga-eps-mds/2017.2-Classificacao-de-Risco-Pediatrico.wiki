@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 34 pontos de história
+**Pontos Planejados**: 26 pontos de história
 
 **Débito**: 21 pontos de história
 
