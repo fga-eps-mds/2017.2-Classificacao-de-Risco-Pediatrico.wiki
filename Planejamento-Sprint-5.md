@@ -21,16 +21,12 @@
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
-
 |US22|Selecionar sintomas dos pacientes com idades entre 2 meses e 3 anos|3 pontos|
 |US27|Implementar machine learning (2 meses a 3 anos)|8 pontos|
-
 |US24|Selecionar sintomas dos pacientes com idade acima de 10 anos|3 pontos|
 |US29|Implementar machine learning (acima de 10 anos)|5 pontos|
-
 |US23|Selecionar sintomas dos pacientes com idade entre 3 e 10 anos|3 pontos|
 |US28|Implementar machine learning(3 anos a 10 anos) |5 pontos|
-
 |US34|Refatorar Layout da Lista de Pacientes Não Classificados|5 pontos|
 |US35|Refatorar Landing Page|8 pontos|
 |US37|Refatorar Cadastro de Usuário|8 pontos|
