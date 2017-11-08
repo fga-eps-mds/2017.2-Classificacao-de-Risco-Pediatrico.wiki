@@ -30,8 +30,9 @@
 |US34|Refatorar Layout da Lista de Pacientes Não Classificados|5 pontos|
 |US35|Refatorar Landing Page|8 pontos|
 |US37|Refatorar Cadastro de Usuário|8 pontos|
+|US38|Refatorar Sidebar|5 pontos|
 
-**Total : 48 pontos**
+**Total : 53 pontos**
 
 ## 3 - Débito Acumulado
 
@@ -137,6 +138,17 @@ Critérios de Aceitação:
  1. Layout de acordo com o "protótipo" definido.
  2. Validação de campos (mascaras).
  3. Testes unitários.
+
+### US38 - Refatorar Sidebar
+
+Eu, como atendente ou recepcionista ou administrador, desejo um novo layout da sidebar para melhorar a usabilidade.
+
+Critérios de Aceitação:
+ 1. Frontend precisa está de acordo com o protótipo.
+ 2. Permitir que o usuário navegue por todas as funcionalidades (links dentro da dropdown).
+ 3. Deve conter a logo e ela de ser responsiva (não cortar na visualização).
+ 4. Colocar a mensagem de boas vindas, com nome do usuário.
+ 5. Deve conter Logout de usuário
 
 ## 4 - Pareamento
 
