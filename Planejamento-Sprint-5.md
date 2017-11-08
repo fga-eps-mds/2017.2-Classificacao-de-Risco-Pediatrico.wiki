@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 
+**Pontos Planejados**: 48 pontos
 **Débito**: 
 
 ## 1 - Papéis
@@ -22,20 +22,20 @@
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 
-|US22|
-|US27|
+|US22|Selecionar sintomas dos pacientes com idades entre 2 meses e 3 anos|3 pontos|
+|US27|Implementar machine learning (2 meses a 3 anos)|8 pontos|
 
-|US24|
-|US29|
+|US24|Selecionar sintomas dos pacientes com idade acima de 10 anos|3 pontos|
+|US29|Implementar machine learning (acima de 10 anos)|5 pontos|
 
-|US23|
-|US28|
+|US23|Selecionar sintomas dos pacientes com idade entre 3 e 10 anos|3 pontos|
+|US28|Implementar machine learning(3 anos a 10 anos) |5 pontos|
 
 |US34|Refatorar Layout da Lista de Pacientes Não Classificados|5 pontos|
-|US35|Refatorar Landing Page||
+|US35|Refatorar Landing Page|8 pontos|
 |US37|Refatorar Cadastro de Usuário|8 pontos|
 
-**Total : 68 pontos**
+**Total : 48 pontos**
 
 ## 3 - Débito Acumulado
 
@@ -43,8 +43,11 @@
 |:-:|:--:|:-------:|
 |TS02|Testar Views|8 pontos|
 |TS10|Configurar testes funcionais|5 pontos|
+|US36|Refatorar Cadastro|8 pontos|
+|TS13|Integrar fontend e backend do machine learning|13 pontos|
 
-**Total : 13 pontos**
+
+**Total : 34 pontos**
 
 ## 4 - Detalhamento das Histórias
 
@@ -68,63 +71,6 @@ Critérios de Aceitação:
 1. Transformar os dados em CSV e incorporar no projeto.
 1. O algoritmo tem que selecionar os dados na tabela de acordo com a faixa etária.
 
-### US30 - Refatorar Login
-
-Eu, como atendente ou recepcionista ou administrador, desejo ter uma nova tela de login para acessar o sistema.
-
-
-Critérios de Aceitação:
-1. Layout de acordo com o "protótipo" definido.
-
-
-### US31 - Criar Landing Page
-
-Eu, como atendente ou recepcionista ou administrador, desejo acessar a landing page para ter acesso as informações do site.
-
-
-Critérios de Aceitação:
-1. Layout deve estar de acordo com o "protótipo" definido.
-1. A navbar deve ser translucida quando maximizado.
-1. A navbar deve ser opaca quando não estiver maximizado.
-1. As opções da navbar devem ser apresentadas como menu sanduíche quando não estiver maximizada.
-1. Informações sobre o site. É preciso validar as informações necessárias com o cliente.
-
-
-### US32 - Implementar Sidebar
-
-Eu, como atendente ou recepcionista ou administrador, desejo ter acesso a uma sidebar para acessar o conteúdo do site.
-
-
-Critérios de Aceitação:
-1. Frontend precisa está de acordo com o protótipo.
-1. Permitir que o usuário navegue por todas as funcionalidades (links dentro da dropdown).
-1. Deve conter a logo e ela de ser responsiva (não cortar na visualização).
-1. Colocar a mensagem de boas vindas, com nome do usuário.
-1. Deve conter Logout de usuário
-
-
-### US36 - Refatorar Cadastro
-
-Eu, como atendente ou recepcionista ou administrador, desejo que o cadastro de pacientes seja feito de acordo com o estipulado para melhorar o layout do site.
-
-
-Critérios de Aceitação:
-1. Cadastro sem campos obrigatórios a não ser nascimento.
-1. Layout de acordo com o "protótipo" definido. Validação de campos (mascaras).
-1. Cadastro rápido. Implementar o cadastro de paciente só com a faixa etária.
-1. Quando for cadastro completo, não tem campo de faixa etária. Isso virá automaticamente pelo campo de data de nascimento.
-1. Testes unitários.
-
-
-### TS13 - Integrar fontend e backend do machine learning
-
-Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
-
-
-Critérios de Aceitação:
-1. Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
-1. O atendente deve indicar se concorda ou não com o resultado.
-1. Atualizar tag de classificação caso concorde.
 
 ## 4 - Pareamento
 
