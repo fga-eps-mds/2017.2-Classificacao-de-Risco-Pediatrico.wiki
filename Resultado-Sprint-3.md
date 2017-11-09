@@ -24,3 +24,7 @@
 |US32|Implementar Sidebar|8 pontos|Parcialmente entregue|
 |TS09|Filtrar acesso as páginas pelo login|5 pontos|**Finalizada**|
 |TS10|Configurar testes funcionais|5 pontos|Parcialmente entregue|
+
+### 1.2. Burndown
+
+![Burndown](https://i.imgur.com/CAB1JwJ.png)
