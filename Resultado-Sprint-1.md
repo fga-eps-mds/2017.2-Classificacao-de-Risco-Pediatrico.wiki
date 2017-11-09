@@ -42,19 +42,19 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 ![EVM1](https://i.imgur.com/ndheyob.png)
 ![EVM2](https://i.imgur.com/vZFtuY3.png)
 
-### 1.4. Quadros
+### 1.5. Quadros
 
-#### 1.4.1. Conhecimento
+#### 1.5.1. Conhecimento
 
 ![Conhecimento0](images/sprint_1/conhecimento_s1.png)
 
-#### 1.4.2. Pareamento
+#### 1.5.2. Pareamento
 
 ![Pareamento0](images/sprint_1/pareamento_s1.png)
 
-### 1.5. Métricas
+### 1.6. Métricas
 
-#### 1.5.1. Cobertura de testes
+#### 1.6.1. Cobertura de testes
 
 ![coveralls](images/sprint_1/coveralls.png)
 
@@ -62,7 +62,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 * A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Entretanto a equipe se empenhou bastante em melhorar o conhecimento nessa área. Isso se reflete no aumento considerável na cobertura de testes.
 
-#### 1.5.2. Duplicidade de Código
+#### 1.6.2. Duplicidade de Código
 
 ![duplicity_s1_1](images/sprint_1/duplicity_s1_1.png)
 ![duplicity_s1_2](images/sprint_1/duplicity_s1_2.png)
@@ -72,7 +72,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 * O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados). O aumento de duplicidade indica que é necessária uma refatoração em alguns trechos de código do projeto.
 
-#### 1.5.3. Complexidade Ciclomátrica
+#### 1.6.3. Complexidade Ciclomátrica
 
 ![Complexidade](images/sprint_1/radon_cc_models_s1.png)
 ![Complexidade](images/sprint_1/radon_cc_views_s1.png)
@@ -80,7 +80,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 * Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
 
-#### 1.5.4. Densidade de Comentários
+#### 1.6.4. Densidade de Comentários
 
 ![Comentários](images/sprint_1/radon_raw_models_s1.png)
 ![Comentários](images/sprint_1/radon_raw_views_s1.png)
@@ -88,7 +88,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 * A densidade de comentários tanto da models.py quanto da views.py caiu. A models.py se encontra abaixo do valor ideal de 9%. Já a views.py ainda se encontra em um valor ideal apesar da queda.
 
 
-#### 1.5.5. Violações à Folha de Estilo
+#### 1.6.5. Violações à Folha de Estilo
 
 * Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
