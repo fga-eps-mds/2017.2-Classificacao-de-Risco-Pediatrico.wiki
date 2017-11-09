@@ -37,6 +37,11 @@ Sprint 1 = 47.
 
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 ) / 2 = **28**.
 
+### 1.4. EVM
+
+![EVM1](https://i.imgur.com/ndheyob.png)
+![EVM2](https://i.imgur.com/vZFtuY3.png)
+
 ### 1.4. Quadros
 
 #### 1.4.1. Conhecimento
