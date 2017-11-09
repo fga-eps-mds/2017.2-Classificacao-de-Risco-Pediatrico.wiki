@@ -152,7 +152,7 @@ Critérios de Aceitação:
 
 ## 4 - Pareamento
 
-![quadro](https://i.imgur.com/PtgTFHi.png)
+![quadro](https://imgur.com/a/cs9T4.png)
 
-![quadro 2](https://i.imgur.com/xLVZh7o.png)
+![quadro 2](https://imgur.com/a/GPzM2.png)
 
