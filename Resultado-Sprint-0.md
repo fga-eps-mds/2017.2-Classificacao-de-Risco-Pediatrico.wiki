@@ -30,20 +30,25 @@
 
 ### 1.3. Velocity
 
+### 1.4. EVM
 
-### 1.4. Quadros
+![EVM1](https://i.imgur.com/X22sxzd.png)
+![EVM2](https://i.imgur.com/C5PkNFa.png)
 
-#### 1.4.1. Conhecimento
+
+### 1.5. Quadros
+
+#### 1.5.1. Conhecimento
 
 ![Conhecimento0](images/sprint_0/Conhecimento0.jpg)
 
-#### 1.4.2. Pareamento
+#### 1.5.2. Pareamento
 
 ![Pareamento0](images/sprint_0/Pareamento0.jpg)
 
-### 1.5. Métricas
+### 1.6. Métricas
 
-#### 1.5.1. Cobertura de testes
+#### 1.6.1. Cobertura de testes
 
 ![Coveralls0](images/sprint_0/Coveralls0.jpg)
 
@@ -51,21 +56,21 @@
 
 * A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Considerando o fato de que a equipe ainda não está adaptada à realização de testes, este resultado é compreensível. Observando esta métrica, somado à quantidade de histórias não aceitas por falta de testes, fica claro que esta será uma das preocupações da equipe. Como medida de controle, será discutida a necessidade de manter histórias específicas para a realização de testes.
 
-#### 1.5.2. Duplicidade de Código
+#### 1.6.2. Duplicidade de Código
 
 ![Duplicity0](images/sprint_0/Duplicity0.jpg)
 ![Duplicity0_1](images/sprint_0/Duplicity0_1.jpg)
 
 * O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados), ao analisarmos individualmente, percebe-se que as duplicidades estão nas linhas de fomulários do Django, portanto,  tratar tal similaridade não será prioridade da equipe no momento.
 
-#### 1.5.3. Complexidade Ciclomátrica
+#### 1.6.3. Complexidade Ciclomátrica
 
 ![Complexidade](images/sprint_0/Radon-CC0.jpg)
 ![Complexidade](images/sprint_0/Radon-CC0_1.jpg)
 
 * Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
 
-#### 1.5.4. Densidade de Comentários
+#### 1.6.4. Densidade de Comentários
 
 ![Radon-Raw0_1](images/sprint_0/Radon-Raw0_1.jpg)
 ![Radon-Raw0](images/sprint_0/Radon-Raw0.jpg)
@@ -73,7 +78,7 @@
 * Densidade de comentários para a models.py, 9%, pode ser considerada ainda não está no valor ideal, que seria de 10%, porém, existem um progresso claro, já que, no início da Sprint, este valor era de 0%. Já a views.py, que já tinha 11% de comentários, subiu ainda mais, obtendo  23%.
 
 
-#### 1.5.5. Violações à Folha de Estilo
+#### 1.6.5. Violações à Folha de Estilo
 
 ![flake8_0](images/sprint_0/flake8_0.jpg)
 
