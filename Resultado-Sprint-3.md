@@ -28,3 +28,8 @@
 ### 1.2. Burndown
 
 ![Burndown](https://i.imgur.com/CAB1JwJ.png)
+
+### 1.4. EVM
+
+![EVM1](https://i.imgur.com/vlQKN7E.png)
+![EVM2](https://i.imgur.com/6EDFayj.png)
