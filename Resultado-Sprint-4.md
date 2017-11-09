@@ -26,6 +26,8 @@
 
 ### 1.2. Burndown
 
+![Burndown](https://i.imgur.com/qw4pJR2.png)
+
 ### 1.3. Velocity
 
 Sprint 0 = 9.
