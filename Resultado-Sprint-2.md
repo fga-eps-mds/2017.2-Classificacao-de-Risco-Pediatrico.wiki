@@ -39,39 +39,44 @@ Sprint 2 = 34.
 
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34) / 3 = 30.
 
-### 1.4. Quadros
+### 1.4. EVM
 
-#### 1.4.1. Conhecimento
+![EVM1](https://i.imgur.com/KWi5ObN.png)
+![EVM2](https://i.imgur.com/y6o8DhM.png)
+
+### 1.5. Quadros
+
+#### 1.5.1. Conhecimento
 
 ![Conhecimento0](https://i.imgur.com/v5BU372.png)
 
-#### 1.4.2. Pareamento
+#### 1.5.2. Pareamento
 
 ![Pareamento0](https://camo.githubusercontent.com/3ca1eb64170f108a328440548dd73b4fc88065c7/68747470733a2f2f692e696d6775722e636f6d2f76576456424b532e706e67)
 
-### 1.5. Métricas
+### 1.6. Métricas
 
-#### 1.5.1. Cobertura de testes
+#### 1.6.1. Cobertura de testes
 
 ![Coveralls0](https://i.imgur.com/Fquqone.png)
 
 
 * A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Mas foi notável a melhora de conhecimento sobre testes dentro do time, e como esse conhecimento está começando a se espalhar pela equipe.
 
-#### 1.5.2. Duplicidade de Código
+#### 1.6.2. Duplicidade de Código
 
 [Relatório de duplicidade](https://i.imgur.com/1hILUxt.jpg)
 
 * O duplicidade de código aumentou diante a observada na última sprint. Ainda não é preocupante, mas vai demandar uma sprint de refatoração em breve.
 
-#### 1.5.3. Complexidade Ciclomátrica
+#### 1.6.3. Complexidade Ciclomátrica
 
 ![Complexidade](https://i.imgur.com/LdOjmrc.png)
 ![Complexidade](https://i.imgur.com/NwNvkco.png)
 
 * Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
 
-#### 1.5.4. Densidade de Comentários
+#### 1.6.4. Densidade de Comentários
 
 ![Radon-Raw0_1](https://i.imgur.com/DglNtzs.png)
 ![Radon-Raw0](https://i.imgur.com/hY2mDAx.png)
@@ -79,7 +84,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 * A densidade de comentários diminuiu tanto nas views quanto nas models. Tentaremos adotar medidas para melhorar e volta-las para valores aceitáveis.
 
 
-#### 1.5.5. Violações à Folha de Estilo
+#### 1.6.5. Violações à Folha de Estilo
 
 * Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
