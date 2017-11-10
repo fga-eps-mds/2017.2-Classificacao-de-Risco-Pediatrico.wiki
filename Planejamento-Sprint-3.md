@@ -30,7 +30,15 @@
 
 **Total : 34 pontos**
 
-### 2.2 Débito Acumulado
+### 2.3 - Adicionado durante a Sprint
+
+|ID |Nome|Pontuação|
+|:-:|:--:|:-------:|
+|US32|Implementar Sidebar|8 pontos|
+
+**Total : 8 pontos**
+
+## 3 Débito Acumulado
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
@@ -42,36 +50,7 @@
 
 **Total : 21 pontos**
 
-### 2.3 - Adicionado durante a Sprint
-
-|ID |Nome|Pontuação|
-|:-:|:--:|:-------:|
-|US32|Implementar Sidebar|8 pontos|
-
-**Total : 8 pontos**
-
-## 3 - Detalhamento das Histórias
-
-### US05 - Adicionar Fila
-Eu, como recepcionista ou atendente ou administrador, desejo adicionar um paciente à fila para que ele possa ser classificado.
-
-Critérios de aceitação:
-
-1. Template com lista de pacientes cadastrados.
-2. Adicionar paciente a fila para ser classificado.
-3. Implementar template da pacientes na fila.
-4. Adicionar paciente a fila automaticamente depois de cadastrá-lo.
-5. Refatorar para o novo layout.
-6. Implementar testes unitários.
-
-### US06 - Selecionar o paciente a ser classificado
-Eu, como atendente ou administrador, desejo selecionar um paciente da fila de classificação para ser classificado.
-
-Critérios de aceitação:
-
-1. Selecionar um paciente da lista para ser classificado.
-2. Refatorar para o novo layout.
-3. Implementar testes unitários.
+## 4 - Detalhamento das Histórias
 
 ### US08 - Selecionar sintomas dos pacientes com idade entre 0 dias e 28 dias
 Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 0 dias e 28 dias .
@@ -83,14 +62,6 @@ Critérios de aceitação:
 3. O layout tem que estar de acordo com o estipulado.
 4. O layout deve ser responsivo.
 5. Os sintomas tem que ser selecionados com botões que mudam de cor de acordo quando selecionados.
-
-### US15 - Excluir Cadastro de Paciente
-Eu, como administrador, desejo excluir cadastro de paciente para manutenção do banco de dados.
-
-Critérios de aceitação:
-
-1. O cadastro deve ser excluído.
-2. Implementar testes unitários.
 
 ### US25 - Implementar machine learning (0 dias e 28 dias)
 Eu, como atendente ou administrador, desejo ter uma classificação (0 dias e 28 dias) baseada no machine learning para me auxiliar na decisão da classificação.
@@ -107,13 +78,6 @@ Critérios de Aceitação:
 
 1.
 
-### TS09 - Filtrar acesso as páginas pelo login
-Eu, como desenvolvedor, desejo realizar autenticação das páginas para controlar os seus acessos.
-
-Critérios de Aceitação:
-
-1. Qualquer página que deveria ser acessada por um usuário logado deve redirecionar para a home caso não tenha um usuário logado.
-
 ### TS10 - Configurar testes funcionais
 Eu, como desenvolvedor, desejo configurar o ambiente para a realização dos testes funcionais.
 
@@ -125,3 +89,11 @@ Critérios de Aceitação:
 ## 4 - Pareamento
 
 Para definir o pareamento em pares da Sprint 3 foi utilizado o nosso quadro de conhecimento. A partir dessa Sprint demos pesos diferentes para cada área visando uma adequação melhor às necessidades do projeto e assim combinar melhor as duplas para o pareamento.
+
+### Quadro de Conhecimento
+
+![quadro conhecimento](https://i.imgur.com/NJOxtKm.png)
+
+### Quadro de Pareamento
+
+![quadro pareamento](https://i.imgur.com/G2pjWPR.png)
