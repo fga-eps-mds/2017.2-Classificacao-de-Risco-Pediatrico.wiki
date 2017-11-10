@@ -8,6 +8,8 @@
 
 **Pontos Planejados**: 26 pontos de história
 
+**Adicionado durante a Sprint**: 8 pontos de história
+
 **Débito**: 21 pontos de história
 
 ## 1 - Papéis
@@ -28,7 +30,7 @@
 |US25|Implementar machine learning (0 dias e 28 dias)|13 pontos|
 |TS10|Configurar testes funcionais|5 pontos|
 
-**Total : 34 pontos**
+**Total : 26 pontos**
 
 ### 2.3 - Adicionado durante a Sprint
 
