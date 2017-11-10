@@ -29,7 +29,97 @@
 
 ![Burndown](https://i.imgur.com/CAB1JwJ.png)
 
+### 1.3. Velocity
+
+Sprint 0 = 9.
+
+Sprint 1 = 47.
+
+Sprint 2 = 34.
+
+Sprint 3 = 34.
+
+Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34) / 4 = 31.
+
 ### 1.4. EVM
 
 ![EVM1](https://i.imgur.com/vlQKN7E.png)
 ![EVM2](https://i.imgur.com/6EDFayj.png)
+
+### 1.5. Métricas
+
+#### 1.5.1. Cobertura de testes
+
+![Coveralls](https://i.imgur.com/IIPShd4.png)
+
+
+* A cobertura de testes ao final da sprint ainda não está de acordo com o esperado que é de 90%, mas com a melhora do conhecimento de testes da equipe foi possível aumentar a cobertura mesmo com o aumento da quantidade de código no projeto.
+
+#### 1.5.2. Duplicidade de Código
+
+![Duplicidade](https://i.imgur.com/sBEjkRG.png)
+![Duplicidade](https://i.imgur.com/CYRl4Ni.png)
+![Duplicidade](https://i.imgur.com/5zC9HUd.png)
+![Duplicidade](https://i.imgur.com/yT8gIvS.png)
+![Duplicidade](https://i.imgur.com/XyinxfM.png)
+
+* A duplicidade de código está em um nível aceitável, mas a equipe irá refatorar o que for possível para diminuir a quantidade de código duplicado.
+
+#### 1.5.3. Complexidade Ciclomátrica
+
+#### 1.5.3.1. Model
+
+![Complexidade model](https://i.imgur.com/h2QmJCA.png)
+
+#### 1.5.3.2. View
+
+![Complexidade view](https://i.imgur.com/F8K9H6N.png)
+
+#### 1.5.3.3. Tests
+
+![Complexidade test](https://i.imgur.com/2xMwEpN.png)
+
+* O único método com rank B ao final da última sprint passou a ter rank A ao final dessa sprint, com isso temos todos os métodos com rank A.
+
+#### 1.5.4. Densidade de Comentários
+
+#### 1.5.4.1. Model
+
+![Complexidade model](https://i.imgur.com/Lwzx4kg.png)
+
+#### 1.5.4.2. View
+
+![Complexidade view](https://i.imgur.com/S4mAYf3.png)
+
+#### 1.5.4.3. Tests
+
+![Complexidade test](https://i.imgur.com/uGXvVy7.png)
+
+* A densidade de comentários está abaixo do esperado, a equipe trabalhará para que os indicadores atinjam bons níveis ao desenvolver do projeto.
+
+#### 1.5.5. Violações à Folha de Estilo
+
+* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+
+## 2. Retrospectiva
+
+### 2.1. Pontos Positivos
+
+* Bastante tempo
+* Maior produtividade
+* Marcelo
+* Comunicação com o cliente melhorou
+* Equipe está mais madura
+* Comunicação melhor
+* Menos conflitos no código
+
+### 2.2. Pontos Negativos
+
+* Escopo da história mal definido
+* Duas pessoas trabalhando na mesma coisa
+* Histórias modificadas durante a Sprint
+
+### 2.3. A melhorar
+
+* Mais atenção aos critérios de aceitação
+* Validar melhor as histórias
