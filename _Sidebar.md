@@ -162,6 +162,14 @@
             </ul>
          </details>
       </li>
+      <li> 
+         <details><summary>Sprint 6</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-6">Planejamento</a></li>
+               <li><a>Resultado</li>
+            </ul>
+         </details>
+      </li>
     </ul>
 </details>
 
