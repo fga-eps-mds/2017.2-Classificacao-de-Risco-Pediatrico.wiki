@@ -6,9 +6,9 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 61 pontos de história
+**Pontos Planejados**: 53 pontos de história
 
-**Débito**: 21 pontos de história
+**Débito**: 29 pontos de história
 
 ## 1 - Papéis
 
@@ -22,8 +22,6 @@
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
-|US23|Selecionar sintomas dos pacientes com idade entre 3 anos a 10 anos|3 pontos|
-|US28|Implementar machine learning (3 anos a 10 anos)|5 pontos|
 |TS11|Configurar ambiente para deploy automático|8 pontos|
 |TS12|Deploy contínuo|8 pontos|
 |TS13|Integrar fontend e backend do machine learning|13 pontos|
@@ -31,41 +29,21 @@
 |TS15|Refatorar código para seguir a folha de estilo|3 pontos|
 |TS16|Refatorar machine learning|8 pontos|
 
-**Total : 61 pontos**
+**Total : 53 pontos**
 
 ## 3 - Débito Acumulado
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
+|US23|Selecionar sintomas dos pacientes com idade entre 3 anos a 10 anos|3 pontos|
+|US28|Implementar machine learning (3 anos a 10 anos)|5 pontos|
 |US36|Refatorar Cadastro de Paciente|8 pontos|
 |TS02|Testar Views|8 pontos|
 |TS10|Configurar testes funcionais|5 pontos|
 
-**Total : 21 pontos**
+**Total : 29 pontos**
 
 ## 4 - Detalhamento das Histórias
-
-
-### US23 - Selecionar sintomas dos pacientes com idade entre 3 anos a 10 anos
-
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 3 anos a 10 anos.
-
-Critérios de Aceitação:
-1. Clicar no nome do paciente para abrir a modal de classificação.
-1. A classificação tem quer ser feita em uma tela modal.
-1. O layout tem que estar de acordo com o estipulado.
-1. O layout deve ser responsivo.
-1. Os sintomas tem que ser selecionados com botões que mudam de cor de acordo quando selecionados.
-1. A modal deve está em uma template separada.
-
-### US28 - Implementar machine learning (3 anos a 10 anos)
-
-Eu, como atendente ou administrador, desejo ter uma classificação (3 anos a 10 anos) baseada no machine learning para me auxiliar na decisão da classificação.
-
-Critérios de Aceitação:
-1. Transformar os dados em CSV e incorporar no projeto.
-1. O algoritmo tem que selecionar os dados na tabela de acordo com a faixa etária.
-1. Deve retornar a classificação do paciente de acordo com a faixa etária selecionada.
 
 
 ### TS11 - Configurar ambiente para deploy automático
@@ -73,7 +51,7 @@ Critérios de Aceitação:
 Eu, como desenvolvedor, desejo configurar o ambiente para poder realizar o deploy contínuo.
 
 Critérios de Aceitação:
-1. Selecionar o banco correto de acordo com o ambiente.
+- [ ]  Selecionar o banco correto de acordo com o ambiente.
 
 
 ### TS12 - Deploy contínuo
@@ -82,8 +60,8 @@ Eu, como desenvolvedor, desejo implementar o deploy contínuo do projeto para ma
 
 
 Critérios de Aceitação:
-1. Criar ambiente de homologação e de produção.
-1. Fazer deploy no heroku quando o Pull Request for aceito.
+- [ ]  Criar ambiente de homologação e de produção.
+- [ ]  Fazer deploy no heroku quando o Pull Request for aceito.
 
 
 ### TS13 - Integrar fontend e backend do machine learning
@@ -92,9 +70,9 @@ Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a c
 
 
 Critérios de Aceitação:
-1. Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
-1. O atendente deve indicar se concorda ou não com o resultado.
-1. Atualizar tag de classificação caso concorde.
+- [ ]  Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
+- [ ]  O atendente deve indicar se concorda ou não com o resultado.
+- [ ]  Atualizar tag de classificação caso concorde.
 
 
 ### TS14 - Refatorar método de Cadastro
@@ -103,11 +81,11 @@ Eu, como desenvolvedor, desejo refatorar os métodos de cadastro para melhorar a
 
 
 Critérios de Aceitação:
-1. Retirar duplicidade dos métodos sign_up_profile e register_patient.
-1. Retirar duplicidade dos métodos staff_remove e patient_remove.
-1. Retirar duplicidade dos métodos test_has_perm e test_has_module_perms.
-1. Refatorar profile_data e patient_data dos tests.py.
-1. Testes unitários.
+- [ ]  Retirar duplicidade dos métodos sign_up_profile e register_patient.
+- [ ]  Retirar duplicidade dos métodos staff_remove e patient_remove.
+- [ ]  Retirar duplicidade dos métodos test_has_perm e test_has_module_perms.
+- [ ]  Refatorar profile_data e patient_data dos tests.py.
+- [ ]  Testes unitários.
 
 
 ### TS15 - Refatorar código para seguir a folha de estilo
@@ -116,7 +94,7 @@ Eu, como desenvolvedor, desejo refatorar o código para seguir a folha de estilo
 
 
 Critérios de Aceitação:
-1. Refatorar todas as issues de lint do code climate.
+- [ ]  Refatorar todas as issues de lint do code climate.
 
 
 ### TS16 - Refatorar machine learning
@@ -125,10 +103,10 @@ Eu, como desenvolvedor, desejo refatorar os métodos de machine learning para me
 
 
 Critérios de Aceitação:
-1. Refatorar métodos home, trigger_ml.
-1. Refatorar arquivo ml_classifier.py.
-1. Refatorar Risk_rating.html.
-1. Realizar testes unitários.
+- [ ]  Refatorar métodos home, trigger_ml.
+- [ ]  Refatorar arquivo ml_classifier.py.
+- [ ]  Refatorar Risk_rating.html.
+- [ ]  Realizar testes unitários.
 
 
 ## 4 - Pareamento
