@@ -2,7 +2,7 @@
 
 **Data de Início**: 12 de Novembro de 2017
 
-**Data de Término**: 19 de Novembro de 2017
+**Data de Término**: 18 de Novembro de 2017
 
 **Duração**: 7 dias
 
