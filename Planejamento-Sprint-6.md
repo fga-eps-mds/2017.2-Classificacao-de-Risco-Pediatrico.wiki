@@ -133,7 +133,7 @@ Critérios de Aceitação:
 
 ## 4 - Pareamento
 
-![quadro](https://i.imgur.com/PtgTFHi.png)
+![conhecimento](https://user-images.githubusercontent.com/22121504/32703827-979db752-c7e2-11e7-9422-59d1245273e9.PNG)
 
-![quadro 2](https://i.imgur.com/xLVZh7o.png)
+![pareamento](https://user-images.githubusercontent.com/22121504/32703826-94a74db0-c7e2-11e7-82e2-9866b4fda712.PNG)
 
