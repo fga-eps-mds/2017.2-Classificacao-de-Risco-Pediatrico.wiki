@@ -110,6 +110,27 @@ Critérios de Aceitação:
 1. Testes unitários.
 
 
+### TS15 - Refatorar código para seguir a folha de estilo
+
+Eu, como desenvolvedor, desejo refatorar o código para seguir a folha de estilo.
+
+
+Critérios de Aceitação:
+1. Refatorar todas as issues de lint do code climate.
+
+
+### TS16 - Refatorar machine learning
+
+Eu, como desenvolvedor, desejo refatorar os métodos de machine learning para melhorar a manutenção do código e arquitetura do projeto.
+
+
+Critérios de Aceitação:
+1. Refatorar métodos home, trigger_ml.
+1. Refatorar arquivo ml_classifier.py.
+1. Refatorar Risk_rating.html.
+1. Realizar testes unitários.
+
+
 ## 4 - Pareamento
 
 ![quadro](https://i.imgur.com/PtgTFHi.png)
