@@ -1,13 +1,14 @@
 ## Período
 
-**Data de Início**: 06 de Novembro de 2017
+**Data de Início**: 05 de Novembro de 2017
 
-**Data de Término**: 12 de Novembro de 2017
+**Data de Término**: 11 de Novembro de 2017
 
 **Duração**: 7 dias
 
 **Pontos Planejados**: 48 pontos
-**Débito**: 
+
+**Débito**: 34 pontos
 
 ## 1 - Papéis
 
@@ -155,4 +156,3 @@ Critérios de Aceitação:
 ![quadro](https://imgur.com/RJGNEVz.png)
 
 ![quadro 2](https://imgur.com/9TwK5wr.png)
-
