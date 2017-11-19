@@ -244,8 +244,6 @@
             <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/18-de-setembro-de-2017">Reunião 9 - 18/09/17</a></li>
          </ul>
       </details>
-      </li>
-    </ul>
 </details>
 <details>
   <summary>Release 2</summary>
