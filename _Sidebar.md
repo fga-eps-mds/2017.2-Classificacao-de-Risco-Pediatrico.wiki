@@ -170,13 +170,6 @@
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-6">Resultado</a></li>
             </ul>
          </details>
-         <details><summary>Sprint 7</summary> 
-            <ul>
-               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-7">Planejamento</a></li>
-               <li><a href="#">Resultado</a></li>
-            </ul>
-         </details>
-
       </li>
     </ul>
 </details>
