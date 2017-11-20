@@ -107,6 +107,7 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais das classificaçõe
 
 ## 4 - Pareamento
 
-![conhecimento](images/sprint_7/quadro_de_conhecimento_sprint_07.jpg)
+![pareamento_sprint_07](https://user-images.githubusercontent.com/18130942/33046394-e2e90fda-ce37-11e7-89ba-9e081d73f4bf.png)
 
-![pareamento](images/sprint_7/pareamento_sprint_07.jpg)
+![quadro_de_conhecimento_sprint_07](https://user-images.githubusercontent.com/18130942/33046411-f746666c-ce37-11e7-8e2b-3443e4930bd1.png)
+
