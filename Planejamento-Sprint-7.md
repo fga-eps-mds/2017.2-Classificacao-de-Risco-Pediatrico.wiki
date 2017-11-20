@@ -105,4 +105,6 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais das classificaçõe
 - [ ] Deve implementar todos os steps, dos fluxos alternativos da classificação.
 - [ ] Deve implementar as features de todos os steps da classificação.
 
+## 4 - Pareamento
+
 
