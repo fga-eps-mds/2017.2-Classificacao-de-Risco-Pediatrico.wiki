@@ -109,5 +109,6 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais das classificaçõe
 
 ![pareamento_sprint_07](https://user-images.githubusercontent.com/18130942/33046394-e2e90fda-ce37-11e7-89ba-9e081d73f4bf.png)
 
+
 ![quadro_de_conhecimento_sprint_07](https://user-images.githubusercontent.com/18130942/33046411-f746666c-ce37-11e7-8e2b-3443e4930bd1.png)
 
