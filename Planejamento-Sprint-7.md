@@ -107,4 +107,7 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais das classificaçõe
 
 ## 4 - Pareamento
 
+![Conhecimento](images/sprint_7/quadro_de_conhecimento_sprint_07.jpg)
+
+![Pareamento](images/sprint_7/pareamento_sprint_07.jpg)
 
