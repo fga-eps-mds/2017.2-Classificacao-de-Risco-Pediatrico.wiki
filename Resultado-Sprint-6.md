@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 53 pontos
 
-**Pontos Entregues**: 53 pontos
+**Pontos Entregues**: 48 pontos
 
 ## 1. Revisão
 
@@ -16,21 +16,16 @@
 
 |ID |Nome|Pontuação|Entrega|
 |:-:|:--:|:-------:|:-----:|
-|US22|Selecionar sintomas dos pacientes com idades entre 2 meses e 3 anos|3 pontos|**Finzaliza**|
-|US23|Selecionar sintomas dos pacientes com idade entre 3 e 10 anos|3 pontos|Parcialmente entregue|
-|US24|Selecionar sintomas dos pacientes com idade acima de 10 anos|3 pontos|**Finzaliza**|
-|US27|Implementar machine learning (2 meses a 3 anos)|8 pontos|**Finzaliza**|
-|US28|Implementar machine learning(3 anos a 10 anos) |5 pontos|Parcialmente entregue|
-|US29|Implementar machine learning (acima de 10 anos)|5 pontos|**Finzaliza**|
-|US34|Refatorar Layout da Lista de Pacientes Não Classificados|5 pontos|**Finzaliza**|
-|US35|Refatorar Landing Page|8 pontos|**Finzaliza**|
-|US36|Refatorar Cadastro de pacientes|8 pontos|**Finzaliza**|
-|US37|Refatorar Cadastro de Usuário|8 pontos|**Finzaliza**|
-|US38|Refatorar Sidebar|5 pontos|**Finzaliza**|
-
+|US23|Selecionar sintomas dos pacientes com idade entre 3 anos a 10 anos|3 pontos|**Finzaliza**|
+|US28|Implementar machine learning (3 anos a 10 anos)|5 pontos|**Finzaliza**|
+|US39|Refatorar Fila de Pacientes - Atendente ou Administrador|3 pontos|Parcialmente entregue|
+|TS11|Configurar ambiente para deploy automático|8 pontos|**Finzaliza**|
+|TS12|Deploy contínuo|8 pontos|**Finzaliza**|
+|TS13|Integrar fontend e backend do machine learning|13 pontos|Parcialmente entregue|
+|TS14|Refatorar método de Cadastro|13 pontos|**Finzaliza**|
+|TS15|Refatorar código para seguir a folha de estilo|3 pontos|**Finzaliza**|
+|TS16|Refatorar machine learning|8 pontos|**Finzaliza**|
 ### 1.2. Burndown
-
-![Burndown](https://i.imgur.com/qw4pJR2.png)
 
 ### 1.3. Velocity
 
@@ -46,12 +41,11 @@ Sprint 4 = 55.
 
 Sprint 5 = 53.
 
-Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53) / 6 = 38,7.
+Sprint 6 = 48.
+
+Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48) / 7 = 40.
 
 ### 1.4. EVM
-
-![EVM2](images/evm_s5_tabela.png)
-![EVM1](images/evm_s5_grafico.png)
 
 ### 1.5. Métricas
 
@@ -257,17 +251,19 @@ apps/risk_rating/models.py
 
 ### 2.1. Pontos Positivos
 
-* A maioria das histórias planejadas puderam ser fizalizadas
-* História dividas de sprints anteriores foram pagas
-* Maior entendimento com cliente
-* Métricas atualizadas na wiki
+* Aumento no conhecimento da tecnologia e na metodologia. 
+* As histórias foram entregues mais cedo.
+* Melhoria na qualidade do código.
 
 ### 2.2. Pontos Negativos
 
+* Pouco pareamento.
 * Dependência entre histórias
-* Grande discrepância de commits
+* Histórias muito curtas
+* Falta de tempo decorrente de outras matérias.
 
 ### 2.3. A melhorar
 
-* Aumentar a idepêndencia entre as histórias
-* Granularizar commits
+* Aumentar a comunicação entre as duplas de pareamento.
+* Granularizar commits.
+* Melhorar os planejamentos das histórias.
