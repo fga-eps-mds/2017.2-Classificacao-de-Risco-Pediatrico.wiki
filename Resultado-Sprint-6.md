@@ -51,7 +51,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.5.1. Cobertura de testes
 
-![Coveralls0](images/coveralls_s5.png)
+![coveralls](images/sprint_6/coveralls_s6.png)
 
 
 * A cobertura de testes, teve uma queda mais uma vez devido a mais métodos de Machine Learning criados, e como explicado anteriormente estes necessitam um estudo a parte para sua realização.
