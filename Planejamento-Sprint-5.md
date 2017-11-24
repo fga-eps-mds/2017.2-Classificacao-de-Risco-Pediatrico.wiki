@@ -6,7 +6,7 @@
 
 **Duração**: 7 dias
 
-**Pontos Planejados**: 48 pontos
+**Pontos Planejados**: 53 pontos
 
 **Débito**: 34 pontos
 
