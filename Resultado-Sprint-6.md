@@ -64,9 +64,9 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.5.2. Duplicidade de Código
 
-[Relatório de duplicidade](images/codeClimate_s5.png)
+[Relatório de duplicidade](images/duplicidade.png)
 
-* A duplicidade cresceu astronomicamente devido principalmente aos atributos das tabelas utilizadas para o machine learning que possuem atributos iguais.
+* A duplicidade reduziu bastante por conta dessa sprint de refatoração.
 
 #### 1.5.3. Complexidade Ciclomátrica
 
@@ -290,7 +290,7 @@ apps/risk_rating/tests.py
         (C + M % L): 0%
 ```
 
-* A densidade de comentários está longe de ser a ideal, há planos para refatoramento na próxima sprint.
+* A densidade de comentários está longe de ser a ideal, mas há planos para melhorar.
 
 
 #### 1.5.5. Violações à Folha de Estilo
