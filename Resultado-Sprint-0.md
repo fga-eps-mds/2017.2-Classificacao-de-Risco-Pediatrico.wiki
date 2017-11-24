@@ -26,14 +26,15 @@
 
 ### 1.2. Burndown
 
-![Burndown](https://i.imgur.com/iiucDkF.png)
+![Burndown](images/sprint_0/burn0.png)
 
 ### 1.3. Velocity
 
 ### 1.4. EVM
 
-![EVM1](https://i.imgur.com/X22sxzd.png)
-![EVM2](https://i.imgur.com/C5PkNFa.png)
+![EVM1](images/sprint_0/EVMs0.jpg)
+
+![EVM2](images/sprint_0/EVMs0_.jpg)
 
 
 ### 1.5. Quadros

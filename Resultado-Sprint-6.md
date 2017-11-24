@@ -27,6 +27,8 @@
 |TS16|Refatorar machine learning|8 pontos|**Finzaliza**|
 ### 1.2. Burndown
 
+![Burndown](images/sprint_6/burn6.png)
+
 ### 1.3. Velocity
 
 Sprint 0 = 9.
@@ -46,6 +48,10 @@ Sprint 6 = 48.
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48) / 7 = 40.
 
 ### 1.4. EVM
+
+![EVM1](images/sprint_6/EVMs6.png)
+
+![EVM2](images/sprint_6/EVMs6_.png)
 
 ### 1.5. Métricas
 
@@ -251,7 +257,7 @@ apps/risk_rating/models.py
 
 ### 2.1. Pontos Positivos
 
-* Aumento no conhecimento da tecnologia e na metodologia. 
+* Aumento no conhecimento da tecnologia e na metodologia.
 * As histórias foram entregues mais cedo.
 * Melhoria na qualidade do código.
 
