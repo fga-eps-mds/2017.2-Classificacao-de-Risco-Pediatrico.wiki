@@ -26,7 +26,7 @@
 
 ### 1.2. Burndown
 
-![Burndown](https://i.imgur.com/qw4pJR2.png)
+![Burndown](images/sprint_4/burn4.png)
 
 ### 1.3. Velocity
 
@@ -44,8 +44,9 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 ### 1.4. EVM
 
-![EVM1](https://i.imgur.com/RyY6WMS.png)
-![EVM2](https://i.imgur.com/5e8sqdv.png)
+![EVM1](images/sprint_4/EVMs4.png)
+
+![EVM2](images/sprint_4/EVMs4_.png)
 
 ### 1.5. Métricas
 

@@ -27,20 +27,21 @@
 
 ### 1.2. Burndown
 
-![Burndown](https://i.imgur.com/XNlHfo2.png)
+![Burndown](images/sprint_1/burn1.png)
 
 ### 1.3. Velocity
 
-Sprint 0 = 9. 
+Sprint 0 = 9.
 
-Sprint 1 = 47. 
+Sprint 1 = 47.
 
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 ) / 2 = **28**.
 
 ### 1.4. EVM
 
-![EVM1](https://i.imgur.com/ndheyob.png)
-![EVM2](https://i.imgur.com/vZFtuY3.png)
+![EVM1](images/sprint_1/EVMs1.png)
+
+![EVM2](images/sprint_1/EVMs1_.png)
 
 ### 1.5. Quadros
 
