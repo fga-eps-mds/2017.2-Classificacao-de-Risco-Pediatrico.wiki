@@ -64,7 +64,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 #### 1.5.2. Duplicidade de Código
 
-[Relatório de duplicidade](images/duplicidade.png)
+[Relatório de duplicidade](images/sprint_6/duplicidade.png)
 
 * A duplicidade reduziu bastante por conta dessa sprint de refatoração.
 
