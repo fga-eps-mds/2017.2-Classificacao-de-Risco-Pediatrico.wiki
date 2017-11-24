@@ -72,66 +72,6 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 ```python
 
-apps/users/tests.py
-    M 212:4 TestUsers.test_edit_patient_form - A
-    M 105:4 TestUsers.test_sign_up_has_form - A
-    M 87:4 TestUsers.test_sign_up_post - A
-    M 94:4 TestUsers.test_sign_up_post_patient - A
-    M 117:4 TestUsers.test_sign_up_post_redirect - A
-    M 127:4 TestUsers.test_sign_up_patient_post_redirect - A
-    M 199:4 TestUsers.test_registered_patient_view - A
-    M 237:4 TestUsers.test_edit_patient_post_valid_data - A
-    M 290:4 TestUsers.test_manage_accounts_view - A
-    M 301:4 TestUsers.test_staff_remove - A
-    M 314:4 TestUsers.test_unauthorized_status_code - A
-    M 324:4 TestUsers.test_valid_age_range_1 - A
-    C 7:0 TestUsers - A
-    M 16:4 TestUsers.test_home - A
-    M 20:4 TestUsers.test_login_view - A
-    M 27:4 TestUsers.test_login_view_for_user - A
-    M 35:4 TestUsers.test_login_view_user_do_not_exists - A
-    M 41:4 TestUsers.test_logout_view - A
-    M 49:4 TestUsers.test_get_route - A
-    M 57:4 TestUsers.test_get_route_logged - A
-    M 67:4 TestUsers.test_sign_up_template - A
-    M 142:4 TestUsers.test_home_view - A
-    M 159:4 TestUsers.test_create_user - A
-    M 163:4 TestUsers.test_create_super_user - A
-    M 167:4 TestUsers.test_user_get_full_name - A
-    M 172:4 TestUsers.test_get_short_name - A
-    M 177:4 TestUsers.test_has_perm - A
-    M 182:4 TestUsers.test_has_module_perms - A
-    M 187:4 TestUsers.test_is_admin - A
-    M 191:4 TestUsers.test_is_not_admin - A
-    M 195:4 TestUsers.test__str__ - A
-    M 227:4 TestUsers.test_edit_patient_invalid_cpf - A
-    M 251:4 TestUsers.test_edit_patient_post_invalid_data - A
-    M 267:4 TestUsers.test_edit_patient_is_update_data - A
-    M 280:4 TestUsers.test_edit_accounts_view - A
-    M 149:4 TestUsers.default_user_data - A
-apps/users/views.py
-    F 204:0 specify_age_range - B
-    F 61:0 home - B
-    F 124:0 trigger_ml - A
-    F 159:0 define_patient_classification - A
-    F 230:0 register_patient - A
-    F 37:0 login_view - A
-    F 175:0 check_patient_problem - A
-    F 192:0 sign_up_profile - A
-    F 245:0 queue_patient - A
-    F 293:0 edit_patient - A
-    F 271:0 edit_accounts_view - A
-    F 314:0 show_patient_view - A
-    F 33:0 landing_page - A
-    F 184:0 logout_view - A
-    F 222:0 calculate_age_range - A
-    F 265:0 manage_accounts_view - A
-    F 279:0 staff_remove - A
-    F 286:0 patient_remove - A
-    F 325:0 get_under_28_symptoms - A
-    F 362:0 get_29d_2m_symptoms - A
-    F 399:0 get_2m_3y_symptoms - A
-    F 434:0 get_10y_more_symptoms - A
 apps/risk_rating/ml_classifier.py
     M 38:4 MachineLearning.read_csv - A
     C 5:0 MachineLearning - A
@@ -142,6 +82,43 @@ apps/risk_rating/ml_classifier.py
     M 29:4 MachineLearning.train_the_classifier - A
     M 34:4 MachineLearning.feature_importance - A
     M 55:4 MachineLearning.get_target_names - A
+apps/risk_rating/forms.py
+    C 10:0 ClinicalState_28dForm - A
+    C 27:0 ClinicalState_29d_2mForm - A
+    C 44:0 ClinicalState_2m_3yForm - A
+    C 61:0 ClinicalState_10yMoreForm - A
+    C 84:0 ClinicalState_3y_10yForm - A
+apps/risk_rating/models.py
+    C 4:0 ClinicalState_28d - A
+    C 183:0 ClinicalState_29d_2m - A
+    C 356:0 ClinicalState_2m_3y - A
+    C 517:0 ClinicalState_10yMore - A
+    C 834:0 ClinicalState_3y_10y - A
+apps/users/views.py
+    F 211:0 specify_age_range - B
+    F 64:0 home - B
+    F 131:0 trigger_ml - B
+    F 166:0 define_patient_classification - A
+    F 237:0 register_patient - A
+    F 40:0 login_view - A
+    F 182:0 check_patient_problem - A
+    F 199:0 sign_up_profile - A
+    F 252:0 queue_patient - A
+    F 309:0 edit_patient - A
+    F 278:0 edit_accounts_view - A
+    F 298:0 remove_register - A
+    F 330:0 show_patient_view - A
+    F 36:0 landing_page - A
+    F 191:0 logout_view - A
+    F 229:0 calculate_age_range - A
+    F 272:0 manage_accounts_view - A
+    F 286:0 staff_remove - A
+    F 292:0 patient_remove - A
+    F 341:0 get_under_28_symptoms - A
+    F 378:0 get_29d_2m_symptoms - A
+    F 415:0 get_2m_3y_symptoms - A
+    F 450:0 get_3y_10y_symptoms - A
+    F 509:0 get_10y_more_symptoms - A
 apps/users/forms.py
     C 7:0 RegistrationStaffForm - A
     C 14:0 RegistrationPatientForm - A
@@ -158,10 +135,54 @@ apps/users/models.py
     M 131:4 Staff.has_module_perms - A
     M 134:4 Staff.is_staff - A
     C 139:0 Patient - A
-apps/risk_rating/models.py
-    C 4:0 ClinicalState_28d - A
-    C 183:0 ClinicalState_29d_2m - A
-
+apps/users/admin.py
+    M 21:4 UserCreationForm.clean_password2 - A
+    C 10:0 UserCreationForm - A
+    M 29:4 UserCreationForm.save - A
+    C 38:0 UserChangeForm - A
+    M 49:4 UserChangeForm.clean_password - A
+    C 56:0 UserAdmin - A
+apps/users/tests.py
+    M 215:4 TestUsers.test_edit_patient_form - A
+    M 111:4 TestUsers.test_sign_up_has_form - A
+    M 304:4 TestUsers.test_remove_object - A
+    M 93:4 TestUsers.test_sign_up_post - A
+    M 100:4 TestUsers.test_sign_up_post_patient - A
+    M 123:4 TestUsers.test_sign_up_post_redirect - A
+    M 133:4 TestUsers.test_sign_up_patient_post_redirect - A
+    M 183:4 TestUsers.test_has_perm - A
+    M 202:4 TestUsers.test_registered_patient_view - A
+    M 240:4 TestUsers.test_edit_patient_post_valid_data - A
+    M 293:4 TestUsers.test_manage_accounts_view - A
+    M 325:4 TestUsers.test_unauthorized_status_code - A
+    M 335:4 TestUsers.test_valid_age_range_1 - A
+    M 350:4 TestUsers.test_home_patient_list - A
+    C 7:0 TestUsers - A
+    M 16:4 TestUsers.test_home - A
+    M 20:4 TestUsers.test_login_view - A
+    M 27:4 TestUsers.test_login_view_for_user - A
+    M 35:4 TestUsers.test_login_view_user_do_not_exists - A
+    M 41:4 TestUsers.test_logout_view - A
+    M 49:4 TestUsers.test_get_route - A
+    M 57:4 TestUsers.test_get_route_logged - A
+    M 67:4 TestUsers.test_sign_up_template - A
+    M 148:4 TestUsers.test_home_view - A
+    M 165:4 TestUsers.test_create_user - A
+    M 169:4 TestUsers.test_create_super_user - A
+    M 173:4 TestUsers.test_user_get_full_name - A
+    M 178:4 TestUsers.test_get_short_name - A
+    M 190:4 TestUsers.test_is_admin - A
+    M 194:4 TestUsers.test_is_not_admin - A
+    M 198:4 TestUsers.test__str__ - A
+    M 230:4 TestUsers.test_edit_patient_invalid_cpf - A
+    M 254:4 TestUsers.test_edit_patient_post_invalid_data - A
+    M 270:4 TestUsers.test_edit_patient_is_update_data - A
+    M 283:4 TestUsers.test_edit_accounts_view - A
+    M 363:4 TestUsers.test_rate_patient_age_range_1 - A
+    M 376:4 TestUsers.test_rate_patient_age_range_2 - A
+    M 389:4 TestUsers.test_rate_patient_age_range_3 - A
+    M 402:4 TestUsers.test_rate_patient_age_range_5 - A
+    M 155:4 TestUsers.default_user_data - A
 
 ```
 
@@ -172,41 +193,29 @@ apps/risk_rating/models.py
 ```python
 
 apps/users/tests.py
-    LOC: 337
-    LLOC: 236
-    SLOC: 265
-    Comments: 10
-    Single comments: 10
+    LOC: 413
+    LLOC: 296
+    SLOC: 322
+    Comments: 12
+    Single comments: 13
     Multi: 18
-    Blank: 44
+    Blank: 60
     - Comment Stats
         (C % L): 3%
         (C % S): 4%
-        (C + M % L): 8%
+        (C + M % L): 7%
 apps/users/views.py
-    LOC: 492
-    LLOC: 247
-    SLOC: 383
-    Comments: 7
-    Single comments: 7
-    Multi: 33
-    Blank: 69
+    LOC: 567
+    LLOC: 255
+    SLOC: 442
+    Comments: 14
+    Single comments: 17
+    Multi: 37
+    Blank: 71
     - Comment Stats
-        (C % L): 1%
-        (C % S): 2%
-        (C + M % L): 8%
-apps/risk_rating/ml_classifier.py
-    LOC: 57
-    LLOC: 40
-    SLOC: 43
-    Comments: 3
-    Single comments: 3
-    Multi: 0
-    Blank: 11
-    - Comment Stats
-        (C % L): 5%
-        (C % S): 7%
-        (C + M % L): 5%
+        (C % L): 2%
+        (C % S): 3%
+        (C + M % L): 9%
 apps/users/forms.py
     LOC: 27
     LLOC: 15
@@ -231,17 +240,53 @@ apps/users/models.py
         (C % L): 2%
         (C % S): 2%
         (C + M % L): 4%
+apps/risk_rating/ml_classifier.py
+    LOC: 57
+    LLOC: 40
+    SLOC: 43
+    Comments: 3
+    Single comments: 3
+    Multi: 0
+    Blank: 11
+    - Comment Stats
+        (C % L): 5%
+        (C % S): 7%
+        (C + M % L): 5%
+apps/risk_rating/forms.py
+    LOC: 106
+    LLOC: 26
+    SLOC: 80
+    Comments: 1
+    Single comments: 1
+    Multi: 15
+    Blank: 10
+    - Comment Stats
+        (C % L): 1%
+        (C % S): 1%
+        (C + M % L): 15%
 apps/risk_rating/models.py
-    LOC: 831
-    LLOC: 140
-    SLOC: 684
+    LOC: 1128
+    LLOC: 191
+    SLOC: 936
     Comments: 4
     Single comments: 4
     Multi: 0
-    Blank: 143
+    Blank: 188
     - Comment Stats
         (C % L): 0%
-        (C % S): 1%
+        (C % S): 0%
+        (C + M % L): 0%
+apps/risk_rating/tests.py
+    LOC: 0
+    LLOC: 0
+    SLOC: 0
+    Comments: 0
+    Single comments: 0
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
         (C + M % L): 0%
 ```
 
