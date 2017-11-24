@@ -111,7 +111,7 @@ Critérios de Aceitação:
 
 ## 4 - Pareamento
 
-![conhecimento](https://user-images.githubusercontent.com/22121504/32703827-979db752-c7e2-11e7-9422-59d1245273e9.PNG)
+![conhecimento](images/sprint_6/Conhecimento_s6.png)
 
-![pareamento](https://user-images.githubusercontent.com/22121504/32703826-94a74db0-c7e2-11e7-82e2-9866b4fda712.PNG)
+![pareamento](images/sprint_6/Pareamento_s6.png)
 
