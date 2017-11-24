@@ -111,7 +111,7 @@ Critérios de Aceitação:
 
 ## 4 - Pareamento
 
-![conhecimento](images/sprint_6/Conhecimento_s6.png)
+![conhecimento](images/sprint_6/Conhecimento_s6.PNG)
 
-![pareamento](images/sprint_6/Pareamento_s6.png)
+![pareamento](images/sprint_6/Pareamento_s6.PNG)
 
