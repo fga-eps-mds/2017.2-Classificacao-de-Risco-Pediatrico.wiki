@@ -16,7 +16,7 @@
 |:---:|:----:|
 |Scrum Master|Paulo Victor|
 |Product Owner|Victor Gomide|
-|Developers| **GPP:** Anderson Silva, Jhonatan Alves, Marcelo Cristiano, Marco Kuroiva e Thiago Lima. <br>**MDS:** Bruno Dantas, Diego Resende, Lucas Oliveira, Martha Dantas, João Vitor|
+|Developers| **GPP:** Anderson Silva, Jhonatan Alves, Marcelo Cristiano, Marco Kuroiva e Thiago Lima. <br>**MDS:** Bruno Dantas, Diego Resende, João Vitor, Lucas Oliveira, Martha Dantas|
 
 ## 2 - Backlog da Sprint
 
