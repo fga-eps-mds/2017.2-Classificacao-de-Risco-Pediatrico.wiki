@@ -65,14 +65,19 @@ Eu, como administrador ou atendente, desejo dar um feedback sobre a classificaç
 - [ ] Refatorar Layout para ficar de acordo com o prótotipo.
 
 
-### TS13 - Integrar fontend e backend do machine learning
+### US22 - Alimentar machine learning
 
-Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
+Eu, como usuário, desejo inserir dados no machine learning, para acelerar o processo de aprendizado de máquina.
 
 **Critérios de Aceitação**
-- [ ]  Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
-- [ ]  O atendente deve indicar se concorda ou não com o resultado.
-- [ ]  Atualizar tag de classificação caso concorde.
+
+- [ ] Criar model dos sintomas.
+- [ ] Inserir opção de alimentar machine learning na sidebar.
+- [ ] Criar template para alimentação para alimentação do machine learning.
+- [ ] Apresentar opções de faixas etárias para o usuário realizar o treinamento.
+- [ ] Abrir a modal com os sintomas da faixa etária selecionada.
+- [ ] Modal possuir opção de classificação.
+- [ ] Testes unitários.
 
 
 ### TS20 - Refatorar edição de paciente
