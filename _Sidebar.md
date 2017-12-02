@@ -186,6 +186,14 @@
             </ul>
          </details>
       </li>
+      <li> 
+         <details><summary>Sprint 9</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-9">Planejamento</a></li>
+            </ul>
+         </details>
+      </li>
+
 </details>
 
 ### Time
