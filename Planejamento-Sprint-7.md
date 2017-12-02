@@ -47,7 +47,8 @@
 
 Eu, como atendente ou administrador, desejo gerar um gráfico dos sintomas no período escolhido, para que eu possa fazer a análise dos dados.
 
-Critérios de aceitação:
+**Critérios de aceitação**
+
 - [ ] Mostrar gráfico (em formato de pizza) de sintomas por faixa etária
 - [ ] Filtrar por período de tempo padrão (1 mês)
 - [ ] Filtrar por período de tempo geral (desde o início) 
@@ -67,8 +68,7 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais dos cadastros, para
 
 Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
 
-
-Critérios de Aceitação:
+**Critérios de Aceitação**
 - [ ]  Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
 - [ ]  O atendente deve indicar se concorda ou não com o resultado.
 - [ ]  Atualizar tag de classificação caso concorde.
@@ -87,7 +87,8 @@ Eu, como desenvolvedor, desejo refatorar a edição de paciente, para atualizar 
 
 Eu como desenvolvedor desejo refatorar a ordenação dos pacientes para definir a prioridade de atendimento.
 
-Critérios de aceitação:
+**Critérios de aceitação**
+
 - [ ] Os pacientes devem estar ordenados na seguinte ordem de prioridade: não classificados, atendimento imediato, atendimento hospitalar, atendimento ambulatorial e atendimento eletivo.
 - [ ] Dentro de cada tipo de classificação a ordem deve ser a de chegada.
 - [ ] A classificação não pode ser forçada.
