@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 31 pontos de história
 
-**Débito**: 24 pontos de história
+**Débito**: 42 pontos de história
 
 ## 1 - Papéis
 
@@ -23,7 +23,7 @@
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
 |US17|Visualizar histórico - Atendente|5 pontos|
-|US20|Feedback sobre a classificação|5 pontos|
+|US20|Feedback sobre a classificação - Administrador ou Atendente|5 pontos|
 |US22|Alimentar machine learning|13 pontos|
 |TS19|Traduzir mensagens de erro|8 pontos|
 
@@ -43,25 +43,26 @@
 ## 4 - Detalhamento das Histórias
 
 
-### US11 - Gerar gráfico de sintomas
+### US17 - Visualizar histórico - Atendente
 
-Eu, como atendente ou administrador, desejo gerar um gráfico dos sintomas no período escolhido, para que eu possa fazer a análise dos dados.
+Eu, como atendente, desejo acessar o meu histórico para visualizar os atendimentos realizados por mim.
 
 **Critérios de aceitação**
 
-- [ ] Mostrar gráfico (em formato de pizza) de sintomas por faixa etária
-- [ ] Filtrar por período de tempo padrão (1 mês)
-- [ ] Filtrar por período de tempo geral (desde o início) 
+- [ ] Criar opções para o histórico pessoal na sidebar.
+- [ ] Criar template para histórico pessoal.
+- [ ] Template deve ser responsivo.
+- [ ] Ordenar pela data de classificação mais recente. 
 
-### TS17 - Realizar testes funcionais dos cadastros
 
-Eu, como desenvolvedor, desejo realizar os testes funcionais dos cadastros, para garantir o devido funcionamento da aplicação
+### US20 - Feedback sobre a classificação - Administrador ou Atendente
+
+Eu, como administrador ou atendente, desejo dar um feedback sobre a classificação feita para que possa ser gerado um relatório.
 
 **Critérios de Aceitação**
 
-- [ ] Deve implementar todos os steps, do fluxo principal, do cadastro de atendente, recepcionista e pacientes.
-- [ ] Deve implementar todos os steps, dos fluxos alternativos do cadastro de atendente, recepcionista e pacientes.
-- [ ] Deve implementar as features de todos os steps do cadastro de atendente, recepcionista e pacientes.
+- [ ] Campo de comentário desse ser obrigatório em caso de classificação forçada.
+- [ ] Refatorar Layout para ficar de acordo com o prótotipo.
 
 
 ### TS13 - Integrar fontend e backend do machine learning
