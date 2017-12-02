@@ -64,7 +64,7 @@
 
 * O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados), ao analisarmos individualmente, percebe-se que as duplicidades estão nas linhas de fomulários do Django, portanto,  tratar tal similaridade não será prioridade da equipe no momento.
 
-#### 1.6.3. Complexidade Ciclomátrica
+#### 1.6.3. Complexidade Ciclomática
 
 ![Complexidade](images/sprint_0/Radon-CC0.jpg)
 ![Complexidade](images/sprint_0/Radon-CC0_1.jpg)
