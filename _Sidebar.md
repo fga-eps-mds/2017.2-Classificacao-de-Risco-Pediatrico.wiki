@@ -186,8 +186,6 @@
             </ul>
          </details>
       </li>
-
-    </ul>
 </details>
 
 ### Time
