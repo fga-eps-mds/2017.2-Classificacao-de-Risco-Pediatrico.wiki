@@ -80,37 +80,15 @@ Eu, como usuário, desejo inserir dados no machine learning, para acelerar o pro
 - [ ] Testes unitários.
 
 
-### TS20 - Refatorar edição de paciente
+### TS19 - Traduzir mensagens de erro
 
-Eu, como desenvolvedor, desejo refatorar a edição de paciente, para atualizar os campos.
-
-**Critérios de Aceitação**
-
-- [ ] A página de edição deve possuir todos os campos do formulário de paciente.
-
-
-### TS21 - Reordenar lista de pacientes
-
-Eu como desenvolvedor desejo refatorar a ordenação dos pacientes para definir a prioridade de atendimento.
-
-**Critérios de aceitação**
-
-- [ ] Os pacientes devem estar ordenados na seguinte ordem de prioridade: não classificados, atendimento imediato, atendimento hospitalar, atendimento ambulatorial e atendimento eletivo.
-- [ ] Dentro de cada tipo de classificação a ordem deve ser a de chegada.
-- [ ] A classificação não pode ser forçada.
-- [ ] Subir na lista.
-- [ ] A ordenação deve ser fixa.
-
-
-### TS18 - Realiza testes funcionais das classificações
-
-Eu, como desenvolvedor, desejo realizar os testes funcionais das classificações, para garantir o devido funcionamento da aplicação
+Eu, como desenvolvedor, desejo traduzir as mensagens de erros, para melhor entendimento do usuário.
 
 **Critérios de Aceitação**
 
-- [ ] Deve implementar todos os steps, do fluxo principal, da classificação.
-- [ ] Deve implementar todos os steps, dos fluxos alternativos da classificação.
-- [ ] Deve implementar as features de todos os steps da classificação.
+- [ ] Deve traduzir todas as mensagens de erros que estiverem em inglês para português.
+- [ ] Atualizar timezone da aplicação para pt-br
+
 
 ## 4 - Pareamento
 
