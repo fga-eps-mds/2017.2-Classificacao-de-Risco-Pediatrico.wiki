@@ -63,7 +63,7 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 * A duplicidade continua nos níveis das sprints anteriores.
 
-#### 1.5.3. Complexidade Ciclomátrica
+#### 1.5.3. Complexidade Ciclomática
 
 ![Complexidade](https://i.imgur.com/fYrKzjg.png)
 ![Complexidade](https://i.imgur.com/oLjwxJg.png)
