@@ -92,9 +92,9 @@ to_do
 
 ### 2.3. A melhorar
 
-* Especificar melhor os critérios
-* Distribuir melhor os pontos
-* "Ousar" mais
-* Parear eficientemente
-* Buscar conhecimento
-* Métricas do Code Climate (qualidade de código)
+* Especificar melhor os critérios de aceitação.
+* Distribuir melhor os pontos nas histórias.
+* "Ousar" mais na elaboração do código.
+* Parear eficientemente.
+* Buscar conhecimento pesquisar mais sobre as linguagens que tem dificuldade.
+* Métricas do Code Climate (qualidade de código).
