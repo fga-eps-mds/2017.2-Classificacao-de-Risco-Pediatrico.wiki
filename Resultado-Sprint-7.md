@@ -56,11 +56,12 @@ to_do
 
 ![coveralls_sprint_7](https://user-images.githubusercontent.com/18130942/33527784-d8ff36ce-d83d-11e7-8a6e-64c967fe14d7.png)
 
-* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 90% de cobertura de testes, chegando ao definido que seria 90%.
+* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 93% de cobertura de testes, atingindo o mínimo de cobertura exigido que é igual a 90%.
 
 #### 1.5.2. Duplicidade de Código
 
-To_do
+[Relatório de duplicidade]](https://user-images.githubusercontent.com/18130942/33527862-f6dc2228-d83e-11e7-9cf0-d327a450156a.png)
+* Fazer
 
 #### 1.5.3. Complexidade Ciclomática
 
