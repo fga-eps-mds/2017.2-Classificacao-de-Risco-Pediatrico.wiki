@@ -60,7 +60,7 @@ to_do
 
 #### 1.5.2. Duplicidade de Código
 
-[Relatório de duplicidade]](https://user-images.githubusercontent.com/18130942/33527862-f6dc2228-d83e-11e7-9cf0-d327a450156a.png)
+[Relatório de duplicidade](https://user-images.githubusercontent.com/18130942/33527862-f6dc2228-d83e-11e7-9cf0-d327a450156a.png)
 * Fazer
 
 #### 1.5.3. Complexidade Ciclomática
