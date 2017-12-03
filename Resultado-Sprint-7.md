@@ -75,6 +75,7 @@ to_do
 #### 1.5.4. Densidade de Comentários
 
 ![densidade_de_comentario_model py_sprint7](https://user-images.githubusercontent.com/18130942/33527837-88ef34ee-d83e-11e7-8a7d-f1f097f8a2bc.png)
+
 ![densidade_de_comentario_tests py_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527838-89192b3c-d83e-11e7-9a20-899b8001834a.png)
 
 
