@@ -14,6 +14,8 @@
 
 ### 1.1. Histórias
 
+|ID |Nome|Pontuação|Entrega|
+|:-:|:--:|:-------:|:-----:|
 |US17|Visualizar histórico - Atendente|5 pontos|**Finalizada**|
 |US20|Feedback sobre a classificação - Administrador ou Atendente|5 pontos|Não entregue|
 |US22|Alimentar machine learning|13 pontos|**Finalizada**|
