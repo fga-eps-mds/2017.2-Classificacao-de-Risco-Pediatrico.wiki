@@ -27,6 +27,7 @@
 
 ### 1.2. Burndown
 
+
 ### 1.3. Velocity
 
 Sprint 0 = 9.
@@ -47,9 +48,11 @@ Sprint 7 = 27
 
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48 + 27 + 34) / 9 = 38.
 
+
 ### 1.4. EVM
 
 to_do
+
 
 ### 1.5. Métricas
 
@@ -57,17 +60,13 @@ to_do
 
 to_do
 
-
-* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 90% de cobertura de testes.
-
 #### 1.5.2. Duplicidade de Código
 
-To_do
+to_do
 
 #### 1.5.4. Densidade de Comentários
 
 to_do
-
 
 #### 1.5.5. Violações à Folha de Estilo
 
@@ -78,20 +77,24 @@ to_do
 
 ### 2.1. Pontos Positivos
 
-* Aumento no conhecimento em javascript.
-* maior participação de outros membros.
-* Maior número de dividas técnicas entregues em relação as últimas sprints.
-* Cliente satisfeito com produto.
+* Aprendizado em testes funcionais.
+* Lógica compreendida rapidamente.
 
 ### 2.2. Pontos Negativos
 
-* Produtividade baixa.
-* Pouco conhecimento em testes funcionais.
+* Critérios mal especificados.
+* Falta de ousadia para codar.
 * Baixa disponibilidade da equipe em geral por provas.
-* Histórias muito grandes.
+* Má distribuição dos pontos.
+* Falta de pareamento
+* Implementação difícil
+* Falta de conhecimento em JS e Python
 
 ### 2.3. A melhorar
 
-* Melhorar planejamento da sprint já que a equipe está com pouca disponibilidade.
-* Melhorar pareamento para nivelação de conhecimento.
-* Quebra de histórias.
+* Especificar melhor os critérios
+* Distribuir melhor os pontos
+* "Ousar" mais
+* Parear eficientemente
+* Buscar conhecimento
+* Métricas do Code Climate (qualidade de código)
