@@ -61,7 +61,8 @@ to_do
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de duplicidade](https://user-images.githubusercontent.com/18130942/33527862-f6dc2228-d83e-11e7-9cf0-d327a450156a.png)
-* Fazer
+
+* O code climate acusou 20 issues de duplicidade de código, o número aumentou após a refatoração da última sprint.
 
 #### 1.5.3. Complexidade Ciclomática
 
@@ -71,6 +72,8 @@ to_do
 ![cobertura_de_teste_tests py 2 _sprint7](https://user-images.githubusercontent.com/18130942/33527825-6b94c04e-d83e-11e7-95b4-3030fb0132fd.png)
 ![cobertura_de_teste_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527826-6bb908d2-d83e-11e7-99e9-b3d323bcca84.png)
 
+* Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+
 
 #### 1.5.4. Densidade de Comentários
 
@@ -78,6 +81,7 @@ to_do
 
 ![densidade_de_comentario_tests py_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527838-89192b3c-d83e-11e7-9a20-899b8001834a.png)
 
+* A densidade de comentários continua em níveis muito altos, como nas últimas sprints.
 
 
 #### 1.5.5. Violações à Folha de Estilo
