@@ -92,7 +92,7 @@ Eu, como desenvolvedor, desejo traduzir as mensagens de erros, para melhor enten
 
 ## 4 - Pareamento
 
-![pareamento_sprint_08]
+![pareamento_sprint_08](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/pareamento_s8.png)
 
 
-![quadro_de_conhecimento_sprint_08]
+![quadro_de_conhecimento_sprint_08](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/conhecimento_s8.png)
