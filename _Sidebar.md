@@ -183,6 +183,8 @@
          <details><summary>Sprint 8</summary> 
             <ul>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-8">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-8">Resultado</a></li>
+
             </ul>
          </details>
       </li>
