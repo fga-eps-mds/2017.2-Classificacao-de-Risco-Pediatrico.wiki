@@ -54,18 +54,28 @@ to_do
 
 #### 1.5.1. Cobertura de testes
 
-to_do
+![coveralls_sprint_7](https://user-images.githubusercontent.com/18130942/33527784-d8ff36ce-d83d-11e7-8a6e-64c967fe14d7.png)
 
-
-* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 90% de cobertura de testes.
+* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 90% de cobertura de testes, chegando ao definido que seria 90%.
 
 #### 1.5.2. Duplicidade de Código
 
 To_do
 
+#### 1.5.3. Complexidade Ciclomática
+
+![cobertura_de_teste_model_risk_rating_sprint_7](https://user-images.githubusercontent.com/18130942/33527821-6b234626-d83e-11e7-9dcc-8321a89ecea0.png)
+![cobertura_de_teste_models py_sprint7](https://user-images.githubusercontent.com/18130942/33527823-6b48bb04-d83e-11e7-9881-b3f9a3ab3b20.png)
+![cobertura_de_teste_test py_sprint7](https://user-images.githubusercontent.com/18130942/33527824-6b7022a2-d83e-11e7-8b38-09cb622b3bbd.png)
+![cobertura_de_teste_tests py 2 _sprint7](https://user-images.githubusercontent.com/18130942/33527825-6b94c04e-d83e-11e7-95b4-3030fb0132fd.png)
+![cobertura_de_teste_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527826-6bb908d2-d83e-11e7-99e9-b3d323bcca84.png)
+
+
 #### 1.5.4. Densidade de Comentários
 
-to_do
+![densidade_de_comentario_model py_sprint7](https://user-images.githubusercontent.com/18130942/33527837-88ef34ee-d83e-11e7-8a7d-f1f097f8a2bc.png)
+![densidade_de_comentario_tests py_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527838-89192b3c-d83e-11e7-9a20-899b8001834a.png)
+
 
 
 #### 1.5.5. Violações à Folha de Estilo
