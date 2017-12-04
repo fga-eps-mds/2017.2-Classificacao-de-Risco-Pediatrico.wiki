@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 39 pontos de história
 
-**Débito**: 16 pontos de história
+**Débito**: 34 pontos de história
 
 ## 1 - Papéis
 
@@ -38,7 +38,7 @@
 |US39|Refatorar fila de Pacientes - Atendente ou Administrador|8 pontos|
 |TS18|Realizar testes funcionais das classificações|8 pontos|
 
-**Total : 16 pontos**
+**Total : 34 pontos**
 
 ## 4 - Detalhamento das Histórias
 
