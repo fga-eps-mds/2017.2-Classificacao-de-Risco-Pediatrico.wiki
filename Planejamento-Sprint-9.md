@@ -33,6 +33,8 @@
 
 |ID |Nome|Pontuação|
 |:-:|:--:|:-------:|
+|US11|Gerar Gráfico de sintomas|13 pontos|
+|US20|Feedback sobre a classificação - Administrador ou Atendente|5 pontos|
 |US39|Refatorar fila de Pacientes - Atendente ou Administrador|8 pontos|
 |TS18|Realizar testes funcionais das classificações|8 pontos|
 
