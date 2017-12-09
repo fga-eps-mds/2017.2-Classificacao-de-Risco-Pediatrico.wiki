@@ -64,23 +64,14 @@ to_do
 #### 1.5.2. Duplicidade de Código
 
 to_do
-[comment]: (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
-
-[//]: # * O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
 
 #### 1.5.3. Complexidade Ciclomática
 
 to_do
-[//]: # ![complexidade1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade1_s9.png)
-
-[//]: # * Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
 
 #### 1.5.4. Densidade de Comentários
 
 to_do
-[//]: # ![comentarios1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios1_s9.png)
-
-[//]: # * A densidade de comentário veio abaixando, mas ainda está em níveis aceitáveis.
 
 #### 1.5.5. Violações à Folha de Estilo
 
