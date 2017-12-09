@@ -72,6 +72,8 @@ to_do
 
 ![complexidade3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade3_s8.png)
 
+* Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+
 #### 1.5.4. Densidade de Comentários
 
 to_do
