@@ -191,6 +191,7 @@
          <details><summary>Sprint 9</summary> 
             <ul>
                <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-9">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-9">Resultado</a></li>
             </ul>
          </details>
       </li>
