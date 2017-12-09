@@ -62,7 +62,7 @@ to_do
 
 #### 1.5.2. Duplicidade de Código
 
-![Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/duplicidade_s8.png)
+[Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/duplicidade_s8.png)
 
 * O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
 #### 1.5.3. Complexidade Ciclomática
