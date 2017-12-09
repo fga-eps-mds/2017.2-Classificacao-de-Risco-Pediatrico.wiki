@@ -55,7 +55,6 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 to_do
 
-
 ### 1.5. Métricas
 
 #### 1.5.1. Cobertura de testes
@@ -65,7 +64,7 @@ to_do
 #### 1.5.2. Duplicidade de Código
 
 to_do
-[//]: # [Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
+[//]: # (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
 
 [//]: # * O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
 
