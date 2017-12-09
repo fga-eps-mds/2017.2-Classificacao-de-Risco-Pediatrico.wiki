@@ -48,6 +48,8 @@ Sprint 7 = 27
 
 Sprint 8 = 34
 
+Sprint 9 = 47
+
 Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48 + 27 + 34 + 47) / 10 = 38.8
 
 
