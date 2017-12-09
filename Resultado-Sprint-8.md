@@ -62,6 +62,8 @@ to_do
 
 ![testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/testes_s8.png)
 
+* A cobertura de testes se manteve em 93%, ainda suprindo o mínimo exigido pela matéria que é 90%.
+
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/duplicidade_s8.png)
