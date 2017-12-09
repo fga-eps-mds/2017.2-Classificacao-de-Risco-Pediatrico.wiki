@@ -64,6 +64,14 @@ to_do
 
 to_do
 
+#### 1.5.3. Complexidade Ciclomática
+
+![complexidade1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade1_s8.png)
+
+![complexidade2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade2_s8.png)
+
+![complexidade3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade3_s8.png)
+
 #### 1.5.4. Densidade de Comentários
 
 to_do
