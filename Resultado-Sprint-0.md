@@ -45,7 +45,7 @@
 
 #### 1.5.2. Pareamento
 
-![Pareamento0](images/sprint_0/Pareamento0.jpg)
+![Pareamento0](images/sprint_0/Pareamento0.jpeg)
 
 ### 1.6. Métricas
 
