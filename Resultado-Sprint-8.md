@@ -76,7 +76,15 @@ to_do
 
 #### 1.5.4. Densidade de Comentários
 
-to_do
+![comentarios1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/comentarios1_s8.png)
+
+![comentarios2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/comentarios2_s8.png)
+
+![comentarios3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/comentarios3_s8.png)
+
+![comentarios4](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/comentarios4_s8.png)
+
+* A densidade de comentário veio abaixando, mas ainda está em níveis aceitáveis.
 
 #### 1.5.5. Violações à Folha de Estilo
 
