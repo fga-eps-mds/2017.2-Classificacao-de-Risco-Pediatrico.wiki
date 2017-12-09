@@ -60,7 +60,7 @@ to_do
 
 #### 1.5.1. Cobertura de testes
 
-to_do
+![testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/testes_s8.png)
 
 #### 1.5.2. Duplicidade de Código
 
