@@ -64,9 +64,13 @@ to_do
 
 ![Cobertura de Testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/testes_s9.png)
 
+* A cobertura de testes subiu significativamente para 97%, atendendo o mínimo exigido pela matéria que é 90%.
+
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
+
+* O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
 
 #### 1.5.3. Complexidade Ciclomática
 
@@ -76,6 +80,8 @@ to_do
 
 ![Complexidade Ciclomática 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade3_s9.png)
 
+* Oito métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+
 #### 1.5.4. Densidade de Comentários
 
 ![Densidade de Comentários 1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios1_s9.png)
@@ -83,6 +89,8 @@ to_do
 ![Densidade de Comentários 2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios2_s9.png)
 
 ![Densidade de Comentários 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios3_s9.png)
+
+*
 
 #### 1.5.5. Violações à Folha de Estilo
 
