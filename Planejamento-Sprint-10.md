@@ -6,9 +6,9 @@
 
 **Duração**: 6 dias
 
-**Pontos Planejados**: X pontos de história
+**Pontos Planejados**: 18 pontos de história
 
-**Débito**: X pontos de história
+**Débito**: 47 pontos de história
 
 ## 1 - Papéis
 
