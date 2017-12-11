@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 39 pontos
 
-**Pontos Entregues**: 26 pontos
+**Pontos Entregues**: 31 pontos
 
 ## 1. Revisão
 
