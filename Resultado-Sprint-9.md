@@ -8,7 +8,7 @@
 
 **Pontos Planejados**: 39 pontos
 
-**Pontos Entregues**: 47 pontos
+**Pontos Entregues**: 26 pontos
 
 ## 1. Revisão
 
@@ -17,13 +17,14 @@
 |ID |Nome|Pontuação|Entrega|
 |:-:|:--:|:-------:|:-----:|
 |US09|Gerar gráficos de classificações - Atendente ou Administrador|13 pontos|**Finalizada**|
-|US16|Responsividade - Atendente ou Administrador|8 pontos|**Finalizada**|
-|US18|Filtrar visualização de histórico de funcionário - Administrador|5 pontos|**Finalizada**|
+|US16|Responsividade - Atendente ou Administrador|8 pontos|Não entregue|
+|US18|Filtrar visualização de histórico de funcionário - Administrador|5 pontos|Não entregue|
 |TS22|Refatorar Machine Learning para uso do banco de dados|13 pontos|Não entregue|
 |US11|Gerar gráfico de sintomas|13 pontos|**Finalizada**|
 |TS17|Feedback sobre a classificação|5 pontos|Não entregue|
-|US39|Refatorar fila de Pacientes - Atendente ou Administrador|8 pontos|**Finalizada**|
+|US39|Refatorar fila de Pacientes - Atendente ou Administrador|8 pontos|Não entregue|
 |TS18|Realizar testes funcionais das classificações|8 pontos|Não entregue|
+|US19|Filtrar visualização de histórico por paciente|5 pontos|**Adiantada**|
 
 ### 1.2. Burndown
 
@@ -44,13 +45,13 @@ Sprint 5 = 53.
 
 Sprint 6 = 48.
 
-Sprint 7 = 27
+Sprint 7 = 27.
 
-Sprint 8 = 34
+Sprint 8 = 34.
 
-Sprint 9 = 47
+Sprint 9 = 31.
 
-Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48 + 27 + 34 + 47) / 10 = 38.8
+Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48 + 27 + 34 + 31) / 10 = 37.1
 
 
 ### 1.4. EVM
@@ -61,19 +62,27 @@ to_do
 
 #### 1.5.1. Cobertura de testes
 
-to_do
+![Cobertura de Testes - Sprint 9](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/testes_s9.png)
 
 #### 1.5.2. Duplicidade de Código
 
-to_do
+[Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
 
 #### 1.5.3. Complexidade Ciclomática
 
-to_do
+![Complexidade Ciclomática 1] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade1_s9.png)
+
+![Complexidade Ciclomática 2] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade2_s9.png)
+
+![Complexidade Ciclomática 3] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade3_s9.png)
 
 #### 1.5.4. Densidade de Comentários
 
-to_do
+![Densidade de Comentários 1] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios1_s9.png)
+
+![Densidade de Comentários 2] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios2_s9.png)
+
+![Densidade de Comentários 3] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios3_s9.png)
 
 #### 1.5.5. Violações à Folha de Estilo
 

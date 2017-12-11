@@ -87,9 +87,9 @@ Eu, como desenvolvedor, desejo que o treinamento da Machine Learning seja feita 
 
 ## 4 - Pareamento
 
-![pareamento_sprint_09](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/pareamento_s9.png)
+![Pareamento Sprint 09](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/pareamento_s9.png)
 
 
 
-![quadro_de_conhecimento_sprint_09](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/conhecimento_s9.png)
+![Quadro de Conhecimento Sprint 09](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/conhecimento_s9.png)
 
