@@ -62,7 +62,7 @@ to_do
 
 #### 1.5.1. Cobertura de testes
 
-![Cobertura de Testes - Sprint 9](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/testes_s9.png)
+![Cobertura de Testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/testes_s9.png)
 
 #### 1.5.2. Duplicidade de Código
 
@@ -70,19 +70,19 @@ to_do
 
 #### 1.5.3. Complexidade Ciclomática
 
-![Complexidade Ciclomática 1] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade1_s9.png)
+![Complexidade Ciclomática 1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade1_s9.png)
 
-![Complexidade Ciclomática 2] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade2_s9.png)
+![Complexidade Ciclomática 2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade2_s9.png)
 
-![Complexidade Ciclomática 3] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade3_s9.png)
+![Complexidade Ciclomática 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade3_s9.png)
 
 #### 1.5.4. Densidade de Comentários
 
-![Densidade de Comentários 1] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios1_s9.png)
+![Densidade de Comentários 1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios1_s9.png)
 
-![Densidade de Comentários 2] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios2_s9.png)
+![Densidade de Comentários 2](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios2_s9.png)
 
-![Densidade de Comentários 3] (https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios3_s9.png)
+![Densidade de Comentários 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios3_s9.png)
 
 #### 1.5.5. Violações à Folha de Estilo
 
