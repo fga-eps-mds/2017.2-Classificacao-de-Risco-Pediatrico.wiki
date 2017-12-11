@@ -90,7 +90,9 @@ to_do
 
 ![Densidade de Comentários 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios3_s9.png)
 
-*
+![Densidade de Comentários 4](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios4_s9.png)
+
+* A densidade de comentário deu uma leve aumentada, mas ainda não está no nível ideal.
 
 #### 1.5.5. Violações à Folha de Estilo
 
