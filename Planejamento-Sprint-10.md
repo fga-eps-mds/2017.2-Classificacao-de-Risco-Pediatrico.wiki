@@ -2,9 +2,9 @@
 
 **Data de Início**: 9 de Dezembro de 2017
 
-**Data de Término**: 15 de Dezembro de 2017
+**Data de Término**: 14 de Dezembro de 2017
 
-**Duração**: 6 dias
+**Duração**: 5 dias
 
 **Pontos Planejados**: 18 pontos de história
 
