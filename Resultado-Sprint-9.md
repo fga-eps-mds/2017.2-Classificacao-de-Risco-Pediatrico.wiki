@@ -56,7 +56,9 @@ Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 
 
 ### 1.4. EVM
 
-to_do
+![EVM1](images/sprint_9/EVMs9a.png)
+
+![EVM2](images/sprint_9/EVMs9b.png)
 
 ### 1.5. Métricas
 

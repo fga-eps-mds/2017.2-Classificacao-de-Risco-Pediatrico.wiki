@@ -32,9 +32,9 @@
 
 ### 1.4. EVM
 
-![EVM1](images/sprint_0/EVMs0.jpeg)
+![EVM1](images/sprint_0/EVMs0a.png)
 
-![EVM2](images/sprint_0/EVMs0_.jpeg)
+![EVM2](images/sprint_0/EVMs0b.png)
 
 
 ### 1.5. Quadros
