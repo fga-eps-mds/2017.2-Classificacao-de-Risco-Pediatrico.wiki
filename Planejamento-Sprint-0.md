@@ -74,7 +74,7 @@ Eu, como recepcionista ou atendente ou administrador, desejo editar cadastros de
 
 ## 4 - Pareamento
 
-A programação pareada é uma técnica do desenvolvimento ágil que consiste em dois programadores trabalhando em um mesmo código e ao mesmo tempo, de modo que um escreve o código e o outro revisa, e estes papés são alternados constantemente.
+A programação pareada é uma técnica do desenvolvimento ágil que consiste em dois programadores trabalhando em um mesmo código e ao mesmo tempo, de modo que um escreve o código e o outro revisa, e estes papéis são alternados constantemente.
 
 Por se tratar de uma forma bastante efetiva de compartilhamento de conhecimento, para a Sprint 0, a equipe de GPP definiu como critério na escolha dos pares o quadro de conhecimento. Sendo assim, os membros com maior nível de conhecimento geral das tecnologias do projeto pareavam com os que têm menor conhecimento, buscando o nivelamento e a integração de todos os membros.
 
