@@ -31,13 +31,7 @@
 
 ### 1.3. Velocity
 
-Sprint 0 = 9.
-
-Sprint 1 = 47.
-
-Sprint 2 = 34.
-
-Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34) / 3 = 30.
+![Velocity](images/sprint_2/velocity2.png)
 
 ### 1.4. EVM
 

@@ -30,25 +30,7 @@
 
 ### 1.3. Velocity
 
-Sprint 0 = 9.
-
-Sprint 1 = 47.
-
-Sprint 2 = 34.
-
-Sprint 3 = 34.
-
-Sprint 4 = 55.
-
-Sprint 5 = 53.
-
-Sprint 6 = 48.
-
-Sprint 7 = 27.
-
-Sprint 8 = 34.
-
-Dessa forma, considerando a média das sprints, o velocity da equipe é (9 + 47 + 34 + 34 + 55 + 53 + 48 + 27 + 34) / 9 = 38.
+![Velocity](images/sprint_8/velocity8.png)
 
 
 ### 1.4. EVM

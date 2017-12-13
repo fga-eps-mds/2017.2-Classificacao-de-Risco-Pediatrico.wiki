@@ -30,6 +30,8 @@
 
 ### 1.3. Velocity
 
+![Velocity](images/sprint_0/velocity0.png)
+
 ### 1.4. EVM
 
 ![EVM1](images/sprint_0/EVMs0a.png)
