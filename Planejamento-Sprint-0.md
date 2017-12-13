@@ -80,4 +80,4 @@
 
 ![Conhecimento0](images/sprint_0/Conhecimento0.jpg)
 
-![Pareamento0](images/sprint_0/Pareamento0.jpg)
+![Pareamento0](images/sprint_0/Pareamento0.jpeg)
