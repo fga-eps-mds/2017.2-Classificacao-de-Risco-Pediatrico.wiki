@@ -47,7 +47,7 @@
 
 ### US05 - Adicionar Fila
 
-Eu, como recepcionista ou atendente ou administrador, desejo adicionar um paciente à fila para que ele possa ser classificado.
+<p align = "justify"> Eu, como recepcionista ou atendente ou administrador, desejo adicionar um paciente à fila para que ele possa ser classificado.
 
 **Critérios de aceitação:**
 - [ ] Template com lista de pacientes cadastrados.
@@ -58,7 +58,7 @@ Eu, como recepcionista ou atendente ou administrador, desejo adicionar um pacien
 
 ### US06 - Selecionar o paciente a ser classificado
 
-Eu, como atendente ou administrador, desejo selecionar um paciente da fila de classificação para ser classificado.
+<p align = "justify"> Eu, como atendente ou administrador, desejo selecionar um paciente da fila de classificação para ser classificado.
 
 **Critérios de aceitação:**
 - [ ] Selecionar um paciente da lista para ser classificado.
@@ -66,7 +66,7 @@ Eu, como atendente ou administrador, desejo selecionar um paciente da fila de cl
 
 ### US07 - Visualizar Cadastro de Paciente
 
-Eu, como recepcionista ou atendente ou administrador, desejo acessar o cadastro do paciente para visualizar seus dados.
+<p align = "justify"> Eu, como recepcionista ou atendente ou administrador, desejo acessar o cadastro do paciente para visualizar seus dados.
 
 **Critérios de aceitação:**
 - [ ] Template com todos os dados do paciente selecionado (show_patient).
@@ -74,21 +74,21 @@ Eu, como recepcionista ou atendente ou administrador, desejo acessar o cadastro 
 
 ### TS04 - Adicionar dependências de machine learning
 
-Eu, como desenvolvedor, desejo adicionar dependências do machine learning para implementar a classificação de risco. 
+<p align = "justify"> Eu, como desenvolvedor, desejo adicionar dependências do machine learning para implementar a classificação de risco. 
 
 **Critérios de aceitação:**
 - [ ] Adicionar todas as dependências para implementar o machine learning no projeto.
 
 ### TS05 - Implementar machine learning
 
-Eu, como desenvolvedor, desejo implementar o algoritmo de machine learning para que a classificação possa ser realizada. 
+<p align = "justify"> Eu, como desenvolvedor, desejo implementar o algoritmo de machine learning para que a classificação possa ser realizada. 
 
 **Critérios de aceitação:**
 - [ ] Implementar algoritmo para realizar machine learning no projeto.
 
 ### TS06 - Retirar MultiModelFormView
 
-Eu, como desenvolvedor, desejo retirar MultiModelFormView de todas models para melhor compreensão do código por parte do time.
+<p align = "justify"> Eu, como desenvolvedor, desejo retirar MultiModelFormView de todas models para melhor compreensão do código por parte do time.
 
 **Critérios de aceitação:**
 - [ ] Refatorar view para realizar cadastro sem utilizar MultiModelFormView.
@@ -97,9 +97,9 @@ Eu, como desenvolvedor, desejo retirar MultiModelFormView de todas models para m
 
 ## 5 - Pareamento
 
-A programação pareada é uma técnica do desenvolvimento ágil que consiste em dois programadores trabalhando em um mesmo código e ao mesmo tempo, de modo que um escreve o código e o outro revisa, e estes papés são alternados constantemente.
+<p align = "justify"> A programação pareada é uma técnica do desenvolvimento ágil que consiste em dois programadores trabalhando em um mesmo código e ao mesmo tempo, de modo que um escreve o código e o outro revisa, e estes papés são alternados constantemente.
 
-Por se tratar de uma forma bastante efetiva de compartilhamento de conhecimento, para a Sprint 1, a equipe de GPP definiu como critério na escolha dos pares o quadro de conhecimento. Sendo assim, os membros com maior nível de conhecimento geral das tecnologias do projeto pareavam com os que têm menor conhecimento, buscando o nivelamento e a integração de todos os membros. E também não repetindo o pareamento.
+<p align = "justify"> Por se tratar de uma forma bastante efetiva de compartilhamento de conhecimento, para a Sprint 1, a equipe de GPP definiu como critério na escolha dos pares o quadro de conhecimento. Sendo assim, os membros com maior nível de conhecimento geral das tecnologias do projeto pareavam com os que têm menor conhecimento, buscando o nivelamento e a integração de todos os membros. E também não repetindo o pareamento.
 
 ![Conhecimento0](images/sprint_1/conhecimento_s1.png)
 
