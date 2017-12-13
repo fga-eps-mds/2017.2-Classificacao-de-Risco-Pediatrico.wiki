@@ -57,7 +57,7 @@
 
 ![coveralls_files](images/sprint_1/coveralls_files.png)
 
-* A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Entretanto a equipe se empenhou bastante em melhorar o conhecimento nessa área. Isso se reflete no aumento considerável na cobertura de testes.
+* <p align = "justify"> A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Entretanto a equipe se empenhou bastante em melhorar o conhecimento nessa área. Isso se reflete no aumento considerável na cobertura de testes.
 
 #### 1.6.2. Duplicidade de Código
 
@@ -67,7 +67,7 @@
 ![duplicity_s1_4](images/sprint_1/duplicity_s1_4.png)
 ![duplicity_s1_5](images/sprint_1/duplicity_s1_5.png)
 
-* O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados). O aumento de duplicidade indica que é necessária uma refatoração em alguns trechos de código do projeto.
+* <p align = "justify"> O Code Climate apontou alguns arquivos onde foram encontrados códigos similares (duplicados). O aumento de duplicidade indica que é necessária uma refatoração em alguns trechos de código do projeto.
 
 #### 1.6.3. Complexidade Ciclomátrica
 
@@ -75,19 +75,19 @@
 ![Complexidade](images/sprint_1/radon_cc_views_s1.png)
 ![Complexidade](images/sprint_1/radon_cc_tests_s1.png)
 
-* Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
+* <p align = "justify"> Os indicadores de Complexidade continuam satisfatórios. No início da Sprint 0, todos os métodos se encontravam com o Rank A. Ao final, apenas o método login_view recebeu o Rank B. De acordo com o Plano de Qualidade, este Rank é considerado de baixo risco e apenas a partir do Rank C, será necessária realização da refatoração.
 
 #### 1.6.4. Densidade de Comentários
 
 ![Comentários](images/sprint_1/radon_raw_models_s1.png)
 ![Comentários](images/sprint_1/radon_raw_views_s1.png)
 
-* A densidade de comentários tanto da models.py quanto da views.py caiu. A models.py se encontra abaixo do valor ideal de 9%. Já a views.py ainda se encontra em um valor ideal apesar da queda.
+* <p align = "justify"> A densidade de comentários tanto da models.py quanto da views.py caiu. A models.py se encontra abaixo do valor ideal de 9%. Já a views.py ainda se encontra em um valor ideal apesar da queda.
 
 
 #### 1.6.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 ## 2. Retrospectiva
 
