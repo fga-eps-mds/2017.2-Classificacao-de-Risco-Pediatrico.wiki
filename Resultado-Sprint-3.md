@@ -32,6 +32,7 @@
 ### 1.3. Velocity
 
 ![Velocity](images/sprint_3/velocity3.png)
+![Legenda velocity](images/velocity_sub.png)
 
 ### 1.4. EVM
 
