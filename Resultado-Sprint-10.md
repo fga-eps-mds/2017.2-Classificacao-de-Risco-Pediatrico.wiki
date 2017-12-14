@@ -44,31 +44,31 @@
 
 ![Cobertura de Testes]()
 
-* .
+* <p align = "justify">.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de Duplicidade]()
 
-* .
+* <p align = "justify">.
 
 #### 1.5.3. Complexidade Ciclomática
 
 ![Complexidade Ciclomática 1]()
 
 
-* .
+* <p align = "justify">.
 
 #### 1.5.4. Densidade de Comentários
 
 ![Densidade de Comentários 1]()
 
 
-* .
+* <p align = "justify">.
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify">Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva
