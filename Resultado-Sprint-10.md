@@ -27,6 +27,7 @@
 
 ### 1.2. Burndown
 
+![Velocity](images/sprint_10/burn10.png)
 
 ### 1.3. Velocity
 
@@ -43,7 +44,9 @@
 
 #### 1.5.1. Cobertura de testes
 
-![Cobertura de Testes]()
+![Coveralls](images/sprint_10/cover.png)
+
+![Coveralls](images/sprint_10/htmlcov.png)
 
 * <p align = "justify">.
 
@@ -55,14 +58,22 @@
 
 #### 1.5.3. Complexidade Ciclomática
 
-![Complexidade Ciclomática 1]()
+```python
+
+TO DO
 
 
+```
 * <p align = "justify">.
 
 #### 1.5.4. Densidade de Comentários
 
-![Densidade de Comentários 1]()
+```python
+
+TO DO
+
+
+```
 
 
 * <p align = "justify">.
