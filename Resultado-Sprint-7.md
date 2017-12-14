@@ -24,7 +24,10 @@
 |US39|Refatorar fila de Pacientes|3 pontos|**Finalizada**|
 |TS02|Teste View|8 pontos|**Finalizada**|
 |TS13|Integrar frontend e backend do machine learning|13 pontos|Parcialmente entregue|
+
 ### 1.2. Burndown
+
+![Burndown](images/sprint_7/burn7.png)
 
 ### 1.3. Velocity
 

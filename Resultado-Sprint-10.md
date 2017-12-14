@@ -27,7 +27,7 @@
 
 ### 1.2. Burndown
 
-![Velocity](images/sprint_10/burn10.png)
+![Burndown](images/sprint_10/burn10.png)
 
 ### 1.3. Velocity
 
