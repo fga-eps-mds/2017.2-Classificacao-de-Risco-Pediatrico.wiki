@@ -27,22 +27,25 @@
 
 ### 1.2. Burndown
 
+![Velocity](images/sprint_10/burn10.png)
 
 ### 1.3. Velocity
 
-![Velocity](images/sprint_9/velocity10.png)
+![Velocity](images/sprint_10/velocity10.png)
 
 ### 1.4. EVM
 
-![EVM1](images/sprint_9/EVMs10a.png)
+![EVM1](images/sprint_10/EVMs10a.png)
 
-![EVM2](images/sprint_9/EVMs10b.png)
+![EVM2](images/sprint_10/EVMs10b.png)
 
 ### 1.5. Métricas
 
 #### 1.5.1. Cobertura de testes
 
-![Cobertura de Testes]()
+![Coveralls](images/sprint_10/cover.png)
+
+![Coveralls](images/sprint_10/htmlcov.png)
 
 * <p align = "justify">.
 
@@ -54,14 +57,22 @@
 
 #### 1.5.3. Complexidade Ciclomática
 
-![Complexidade Ciclomática 1]()
+```python
+
+TO DO
 
 
+```
 * <p align = "justify">.
 
 #### 1.5.4. Densidade de Comentários
 
-![Densidade de Comentários 1]()
+```python
+
+TO DO
+
+
+```
 
 
 * <p align = "justify">.
