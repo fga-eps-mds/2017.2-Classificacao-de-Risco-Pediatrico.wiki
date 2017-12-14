@@ -195,6 +195,14 @@
             </ul>
          </details>
       </li>
+      <li> 
+         <details><summary>Sprint 10</summary> 
+            <ul>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Planejamento-Sprint-10">Planejamento</a></li>
+               <li><a href="https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Resultado-Sprint-10">Resultado</a></li>
+            </ul>
+         </details>
+      </li>
 
 </details>
 
