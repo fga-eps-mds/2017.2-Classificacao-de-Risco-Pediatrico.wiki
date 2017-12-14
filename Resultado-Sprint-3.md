@@ -46,7 +46,7 @@
 ![Coveralls](https://i.imgur.com/IIPShd4.png)
 
 
-* A cobertura de testes ao final da sprint ainda não está de acordo com o esperado que é de 90%, mas com a melhora do conhecimento de testes da equipe foi possível aumentar a cobertura mesmo com o aumento da quantidade de código no projeto.
+* <p align = "justify"> A cobertura de testes ao final da sprint ainda não está de acordo com o esperado que é de 90%, mas com a melhora do conhecimento de testes da equipe foi possível aumentar a cobertura mesmo com o aumento da quantidade de código no projeto.
 
 #### 1.5.2. Duplicidade de Código
 
@@ -56,7 +56,7 @@
 ![Duplicidade](https://i.imgur.com/yT8gIvS.png)
 ![Duplicidade](https://i.imgur.com/XyinxfM.png)
 
-* A duplicidade de código está em um nível aceitável, mas a equipe irá refatorar o que for possível para diminuir a quantidade de código duplicado.
+* <p align = "justify"> A duplicidade de código está em um nível aceitável, mas a equipe irá refatorar o que for possível para diminuir a quantidade de código duplicado.
 
 #### 1.5.3. Complexidade Ciclomátrica
 
@@ -72,7 +72,7 @@
 
 ![Complexidade test](https://i.imgur.com/2xMwEpN.png)
 
-* O único método com rank B ao final da última sprint passou a ter rank A ao final dessa sprint, com isso temos todos os métodos com rank A.
+* <p align = "justify"> O único método com rank B ao final da última sprint passou a ter rank A ao final dessa sprint, com isso temos todos os métodos com rank A.
 
 #### 1.5.4. Densidade de Comentários
 
@@ -88,11 +88,11 @@
 
 ![Complexidade test](https://i.imgur.com/uGXvVy7.png)
 
-* A densidade de comentários está abaixo do esperado, a equipe trabalhará para que os indicadores atinjam bons níveis ao desenvolver do projeto.
+* <p align = "justify"> A densidade de comentários está abaixo do esperado, a equipe trabalhará para que os indicadores atinjam bons níveis ao desenvolver do projeto.
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 ## 2. Retrospectiva
 

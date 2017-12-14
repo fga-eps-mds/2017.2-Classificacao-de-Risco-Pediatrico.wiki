@@ -48,7 +48,7 @@
 
 ### TS11 - Configurar ambiente para deploy automático
 
-Eu, como desenvolvedor, desejo configurar o ambiente para poder realizar o deploy contínuo.
+<p align = "justify"> Eu, como desenvolvedor, desejo configurar o ambiente para poder realizar o deploy contínuo.
 
 Critérios de Aceitação:
 - [ ]  Selecionar o banco correto de acordo com o ambiente.
@@ -56,7 +56,7 @@ Critérios de Aceitação:
 
 ### TS12 - Deploy contínuo
 
-Eu, como desenvolvedor, desejo implementar o deploy contínuo do projeto para manter a versão em produção sempre atualizada.
+<p align = "justify"> Eu, como desenvolvedor, desejo implementar o deploy contínuo do projeto para manter a versão em produção sempre atualizada.
 
 
 Critérios de Aceitação:
@@ -66,7 +66,7 @@ Critérios de Aceitação:
 
 ### TS13 - Integrar fontend e backend do machine learning
 
-Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
+<p align = "justify"> Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
 
 
 Critérios de Aceitação:
@@ -77,7 +77,7 @@ Critérios de Aceitação:
 
 ### TS14 - Refatorar método de Cadastro
 
-Eu, como desenvolvedor, desejo refatorar os métodos de cadastro para melhorar a manutenção do código e arquitetura do projeto.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar os métodos de cadastro para melhorar a manutenção do código e arquitetura do projeto.
 
 
 Critérios de Aceitação:
@@ -90,7 +90,7 @@ Critérios de Aceitação:
 
 ### TS15 - Refatorar código para seguir a folha de estilo
 
-Eu, como desenvolvedor, desejo refatorar o código para seguir a folha de estilo.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar o código para seguir a folha de estilo.
 
 
 Critérios de Aceitação:
@@ -99,7 +99,7 @@ Critérios de Aceitação:
 
 ### TS16 - Refatorar machine learning
 
-Eu, como desenvolvedor, desejo refatorar os métodos de machine learning para melhorar a manutenção do código e arquitetura do projeto.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar os métodos de machine learning para melhorar a manutenção do código e arquitetura do projeto.
 
 
 Critérios de Aceitação:
@@ -114,4 +114,3 @@ Critérios de Aceitação:
 ![conhecimento](images/sprint_6/Conhecimento_s6.PNG)
 
 ![pareamento](images/sprint_6/Pareamento_s6.PNG)
-

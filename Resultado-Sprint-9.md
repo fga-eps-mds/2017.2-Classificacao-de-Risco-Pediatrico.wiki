@@ -45,13 +45,13 @@
 
 ![Cobertura de Testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/testes_s9.png)
 
-* A cobertura de testes subiu significativamente para 97%, atendendo o mínimo exigido pela matéria que é 90%.
+* <p align = "justify"> A cobertura de testes subiu significativamente para 97%, atendendo o mínimo exigido pela matéria que é 90%.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/duplicidade_s9.png)
 
-* O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
+* <p align = "justify"> O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
 
 #### 1.5.3. Complexidade Ciclomática
 
@@ -61,7 +61,7 @@
 
 ![Complexidade Ciclomática 3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/complexidade3_s9.png)
 
-* Oito métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+* <p align = "justify"> Oito métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
 
 #### 1.5.4. Densidade de Comentários
 
@@ -73,11 +73,11 @@
 
 ![Densidade de Comentários 4](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/comentarios4_s9.png)
 
-* A densidade de comentário deu uma leve aumentada, mas ainda não está no nível ideal.
+* <p align = "justify"> A densidade de comentário deu uma leve aumentada, mas ainda não está no nível ideal.
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva

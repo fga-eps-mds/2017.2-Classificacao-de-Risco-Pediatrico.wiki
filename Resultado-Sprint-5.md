@@ -49,13 +49,13 @@
 ![Coveralls0](images/coveralls_s5.png)
 
 
-* A cobertura de testes, teve uma queda mais uma vez devido a mais métodos de Machine Learning criados, e como explicado anteriormente estes necessitam um estudo a parte para sua realização.
+* <p align = "justify"> A cobertura de testes, teve uma queda mais uma vez devido a mais métodos de Machine Learning criados, e como explicado anteriormente estes necessitam um estudo a parte para sua realização.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de duplicidade](images/codeClimate_s5.png)
 
-* A duplicidade cresceu astronomicamente devido principalmente aos atributos das tabelas utilizadas para o machine learning que possuem atributos iguais.
+* <p align = "justify"> A duplicidade cresceu astronomicamente devido principalmente aos atributos das tabelas utilizadas para o machine learning que possuem atributos iguais.
 
 #### 1.5.3. Complexidade Ciclomátrica
 
@@ -154,7 +154,7 @@ apps/risk_rating/models.py
 
 ```
 
-* A complexidade ciclomática está a um nível bom em geral, a maioria dos métodos recebeu a excelente nota A. Alguns outros receberam notas menores porém ainda estão a níveis aceitáveis.
+* <p align = "justify"> A complexidade ciclomática está a um nível bom em geral, a maioria dos métodos recebeu a excelente nota A. Alguns outros receberam notas menores porém ainda estão a níveis aceitáveis.
 
 #### 1.5.4. Densidade de Comentários
 
@@ -234,12 +234,12 @@ apps/risk_rating/models.py
         (C + M % L): 0%
 ```
 
-* A densidade de comentários está longe de ser a ideal, há planos para refatoramento na próxima sprint.
+* <p align = "justify"> A densidade de comentários está longe de ser a ideal, há planos para refatoramento na próxima sprint.
 
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva

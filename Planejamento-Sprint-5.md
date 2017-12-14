@@ -52,7 +52,7 @@
 
 ### US22 - Selecionar sintomas dos pacientes com idade entre 2 meses a 3 anos - Administrador ou Atendente
 
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre entre 2 meses a 3 anos.
+<p align = "justify"> Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre entre 2 meses a 3 anos.
 
 Critérios de Aceitação:
  1. Clicar no nome do paciente para abrir a modal de classificação.
@@ -64,7 +64,7 @@ Critérios de Aceitação:
 
 ### US23 - Selecionar sintomas dos pacientes com idade entre 3 a 10 anos - Administrador ou Atendente
 
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre entre 3 a 10 anos.
+<p align = "justify"> Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre entre 3 a 10 anos.
 
 Critérios de Aceitação:
  1. Clicar no nome do paciente para abrir a modal de classificação.
@@ -76,7 +76,7 @@ Critérios de Aceitação:
 
 ### US24 - Selecionar sintomas dos pacientes com idade acima de 10 anos - Administrador ou Atendente
 
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade acima de 10 anos.
+<p align = "justify"> Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade acima de 10 anos.
 
 Critérios de Aceitação:
  1. Clicar no nome do paciente para abrir a modal de classificação.
@@ -88,7 +88,7 @@ Critérios de Aceitação:
 
 ### US27 - Implementar machine learning (2 meses a 3 anos)- Atendente ou Administrador
 
-Eu, como atendente ou administrador, desejo ter uma classificação (2 meses a 3 anos) baseada no machine learning para me auxiliar na decisão da classificação.
+<p align = "justify"> Eu, como atendente ou administrador, desejo ter uma classificação (2 meses a 3 anos) baseada no machine learning para me auxiliar na decisão da classificação.
 
 Critérios de Aceitação:
  1. Transformar os dados em CSV e incorporar no projeto.
@@ -98,7 +98,7 @@ Critérios de Aceitação:
 
 ### US28 - Implementar machine learning (3 anos a 10 anos)- Atendente ou Administrador
 
-Eu, como atendente ou administrador, desejo ter uma classificação (3 anos a 10 anos) baseada no machine learning para me auxiliar na decisão da classificação.
+<p align = "justify"> Eu, como atendente ou administrador, desejo ter uma classificação (3 anos a 10 anos) baseada no machine learning para me auxiliar na decisão da classificação.
 
 Critérios de Aceitação:
  1. Transformar os dados em CSV e incorporar no projeto.
@@ -107,7 +107,7 @@ Critérios de Aceitação:
 
 ### US29 - Implementar machine learning (acima de 10 anos)- Atendente ou Administrador
 
-Eu, como atendente ou administrador, desejo ter uma classificação (acima 10 anos) baseada no machine learning para me auxiliar na decisão da classificação.
+<p align = "justify"> Eu, como atendente ou administrador, desejo ter uma classificação (acima 10 anos) baseada no machine learning para me auxiliar na decisão da classificação.
 
 Critérios de Aceitação:
  1. Transformar os dados em CSV e incorporar no projeto.
@@ -116,7 +116,7 @@ Critérios de Aceitação:
 
 ### US34 - Refatorar o layout da lista de pacientes não classificados
 
-Eu, como atendente ou recepcionista ou administrador, desejo um novo layout da lista de pacientes para que ele seja mais intuitivo.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo um novo layout da lista de pacientes para que ele seja mais intuitivo.
 
 Critérios de Aceitação:
  1. Deve está de acordo com o protótipo.
@@ -125,7 +125,7 @@ Critérios de Aceitação:
 
 ### US35 - Refatorar landing page
 
-Eu, como atende, recepcionista ou administrador desejo que a landing page tenha um links com informações adicionais, para que eu possa ter maiores detalhes do produto.
+<p align = "justify"> Eu, como atende, recepcionista ou administrador desejo que a landing page tenha um links com informações adicionais, para que eu possa ter maiores detalhes do produto.
 
 Critérios de Aceitação:
  1. Adicionar links.
@@ -133,7 +133,7 @@ Critérios de Aceitação:
 
 ### US37 - Refatorar Cadastro de Usuário - Atendente ou Recepcionista ou Administrador
 
-Eu, como atendente ou recepcionista ou administrador, desejo que o cadastro de usuário seja feito de acordo com o estipulado para melhorar o layout do site.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo que o cadastro de usuário seja feito de acordo com o estipulado para melhorar o layout do site.
 
 Critérios de Aceitação:
  1. Layout de acordo com o "protótipo" definido.
@@ -142,7 +142,7 @@ Critérios de Aceitação:
 
 ### US38 - Refatorar Sidebar
 
-Eu, como atendente ou recepcionista ou administrador, desejo um novo layout da sidebar para melhorar a usabilidade.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo um novo layout da sidebar para melhorar a usabilidade.
 
 Critérios de Aceitação:
  1. Frontend precisa está de acordo com o protótipo.

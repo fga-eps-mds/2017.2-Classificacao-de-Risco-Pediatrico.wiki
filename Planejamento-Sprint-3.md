@@ -55,7 +55,7 @@
 ## 4 - Detalhamento das Histórias
 
 ### US08 - Selecionar sintomas dos pacientes com idade entre 0 dias e 28 dias
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 0 dias e 28 dias .
+<p align = "justify"> Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 0 dias e 28 dias .
 
 Critérios de aceitação:
 
@@ -66,7 +66,7 @@ Critérios de aceitação:
 5. Os sintomas tem que ser selecionados com botões que mudam de cor de acordo quando selecionados.
 
 ### US25 - Implementar machine learning (0 dias e 28 dias)
-Eu, como atendente ou administrador, desejo ter uma classificação (0 dias e 28 dias) baseada no machine learning para me auxiliar na decisão da classificação.
+<p align = "justify"> Eu, como atendente ou administrador, desejo ter uma classificação (0 dias e 28 dias) baseada no machine learning para me auxiliar na decisão da classificação.
 
 Critérios de Aceitação:
 
@@ -74,14 +74,14 @@ Critérios de Aceitação:
 2. O algoritmo tem que selecionar os dados na tabela de acordo com a faixa etária.
 
 ### US32 - Implementar Sidebar
-Eu, como atendente ou recepcionista ou administrador, desejo ter acesso a uma sidebar para acessar o conteúdo do site.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo ter acesso a uma sidebar para acessar o conteúdo do site.
 
 Critérios de Aceitação:
 
 1.
 
 ### TS10 - Configurar testes funcionais
-Eu, como desenvolvedor, desejo configurar o ambiente para a realização dos testes funcionais.
+<p align = "justify"> Eu, como desenvolvedor, desejo configurar o ambiente para a realização dos testes funcionais.
 
 Critérios de Aceitação:
 
@@ -90,7 +90,7 @@ Critérios de Aceitação:
 
 ## 4 - Pareamento
 
-Para definir o pareamento em pares da Sprint 3 foi utilizado o nosso quadro de conhecimento. A partir dessa Sprint demos pesos diferentes para cada área visando uma adequação melhor às necessidades do projeto e assim combinar melhor as duplas para o pareamento.
+<p align = "justify"> Para definir o pareamento em pares da Sprint 3 foi utilizado o nosso quadro de conhecimento. A partir dessa Sprint demos pesos diferentes para cada área visando uma adequação melhor às necessidades do projeto e assim combinar melhor as duplas para o pareamento.
 
 ### Quadro de Conhecimento
 

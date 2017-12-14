@@ -45,17 +45,17 @@
 
 ### US11 - Gerar gráfico de sintomas
 
-Eu, como atendente ou administrador, desejo gerar um gráfico dos sintomas no período escolhido, para que eu possa fazer a análise dos dados.
+<p align = "justify"> Eu, como atendente ou administrador, desejo gerar um gráfico dos sintomas no período escolhido, para que eu possa fazer a análise dos dados.
 
 **Critérios de aceitação**
 
 - [ ] Mostrar gráfico (em formato de pizza) de sintomas por faixa etária
 - [ ] Filtrar por período de tempo padrão (1 mês)
-- [ ] Filtrar por período de tempo geral (desde o início) 
+- [ ] Filtrar por período de tempo geral (desde o início)
 
 ### TS17 - Realizar testes funcionais dos cadastros
 
-Eu, como desenvolvedor, desejo realizar os testes funcionais dos cadastros, para garantir o devido funcionamento da aplicação
+<p align = "justify"> Eu, como desenvolvedor, desejo realizar os testes funcionais dos cadastros, para garantir o devido funcionamento da aplicação
 
 **Critérios de Aceitação**
 
@@ -66,7 +66,7 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais dos cadastros, para
 
 ### TS13 - Integrar fontend e backend do machine learning
 
-Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
+<p align = "justify"> Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
 
 **Critérios de Aceitação**
 - [ ]  Deve indicar a resposta calculada pelo machine learning dentro de uma modal.
@@ -76,7 +76,7 @@ Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a c
 
 ### TS20 - Refatorar edição de paciente
 
-Eu, como desenvolvedor, desejo refatorar a edição de paciente, para atualizar os campos.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar a edição de paciente, para atualizar os campos.
 
 **Critérios de Aceitação**
 
@@ -85,7 +85,7 @@ Eu, como desenvolvedor, desejo refatorar a edição de paciente, para atualizar 
 
 ### TS21 - Reordenar lista de pacientes
 
-Eu como desenvolvedor desejo refatorar a ordenação dos pacientes para definir a prioridade de atendimento.
+<p align = "justify"> Eu como desenvolvedor desejo refatorar a ordenação dos pacientes para definir a prioridade de atendimento.
 
 **Critérios de aceitação**
 
@@ -98,7 +98,7 @@ Eu como desenvolvedor desejo refatorar a ordenação dos pacientes para definir 
 
 ### TS18 - Realiza testes funcionais das classificações
 
-Eu, como desenvolvedor, desejo realizar os testes funcionais das classificações, para garantir o devido funcionamento da aplicação
+<p align = "justify"> Eu, como desenvolvedor, desejo realizar os testes funcionais das classificações, para garantir o devido funcionamento da aplicação
 
 **Critérios de Aceitação**
 
@@ -112,4 +112,3 @@ Eu, como desenvolvedor, desejo realizar os testes funcionais das classificaçõe
 
 
 ![quadro_de_conhecimento_sprint_07](https://user-images.githubusercontent.com/18130942/33046411-f746666c-ce37-11e7-8e2b-3443e4930bd1.png)
-

@@ -45,7 +45,7 @@
 ![Coveralls0](https://i.imgur.com/AU3m1x1.png)
 
 
-* A cobertura de testes além de não estar com os valores esperados ainda caiu. Mas esse declínio foi esperado, pois existiu um combinado entre a equipe de não entregar os testes de machine learning nessa sprint, principalmente por não saber como faze-los.
+* <p align = "justify"> A cobertura de testes além de não estar com os valores esperados ainda caiu. Mas esse declínio foi esperado, pois existiu um combinado entre a equipe de não entregar os testes de machine learning nessa sprint, principalmente por não saber como faze-los.
 
 #### 1.5.2. Duplicidade de Código
 
@@ -59,19 +59,19 @@
 ![Complexidade](https://i.imgur.com/oLjwxJg.png)
 ![Complexidade](https://i.imgur.com/EjbgOKH.png)
 
-* Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
+* <p align = "justify"> Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
 
 #### 1.5.4. Densidade de Comentários
 
 ![Radon-Raw0_1](https://i.imgur.com/XVjxYYB.png)
 ![Radon-Raw0](https://i.imgur.com/B2a50y6.png)
 
-* A densidade de comentários diminuiu a níveis preocupantes, o que vai demandar uma força-tarefa do time para conseguir recuperar os valores outrora atingidos.
+* <p align = "justify"> A densidade de comentários diminuiu a níveis preocupantes, o que vai demandar uma força-tarefa do time para conseguir recuperar os valores outrora atingidos.
 
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva

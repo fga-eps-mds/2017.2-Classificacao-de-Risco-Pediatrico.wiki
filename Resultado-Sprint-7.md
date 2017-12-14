@@ -42,13 +42,13 @@
 
 ![coveralls_sprint_7](https://user-images.githubusercontent.com/18130942/33527784-d8ff36ce-d83d-11e7-8a6e-64c967fe14d7.png)
 
-* A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 93% de cobertura de testes, atingindo o mínimo de cobertura exigido que é igual a 90%.
+* <p align = "justify"> A cobertura de testes, teve aumento por conta da conclusão da ts02 - Teste View atingindo os 93% de cobertura de testes, atingindo o mínimo de cobertura exigido que é igual a 90%.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de duplicidade](https://user-images.githubusercontent.com/18130942/33527862-f6dc2228-d83e-11e7-9cf0-d327a450156a.png)
 
-* O code climate acusou 20 issues de duplicidade de código, o número aumentou após a refatoração da última sprint.
+* <p align = "justify"> O code climate acusou 20 issues de duplicidade de código, o número aumentou após a refatoração da última sprint.
 
 #### 1.5.3. Complexidade Ciclomática
 
@@ -58,7 +58,7 @@
 ![cobertura_de_teste_tests py 2 _sprint7](https://user-images.githubusercontent.com/18130942/33527825-6b94c04e-d83e-11e7-95b4-3030fb0132fd.png)
 ![cobertura_de_teste_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527826-6bb908d2-d83e-11e7-99e9-b3d323bcca84.png)
 
-* Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+* <p align = "justify"> Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
 
 
 #### 1.5.4. Densidade de Comentários
@@ -67,12 +67,12 @@
 
 ![densidade_de_comentario_tests py_views py_sprint7](https://user-images.githubusercontent.com/18130942/33527838-89192b3c-d83e-11e7-9a20-899b8001834a.png)
 
-* A densidade de comentários continua em níveis muito altos, como nas últimas sprints.
+* <p align = "justify"> A densidade de comentários continua em níveis muito altos, como nas últimas sprints.
 
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva
