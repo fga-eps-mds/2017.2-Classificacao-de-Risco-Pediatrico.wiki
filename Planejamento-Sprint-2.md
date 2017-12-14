@@ -45,7 +45,7 @@
 
 ### TS07 - Refatorar navegação entre páginas
 
-Eu, como desenvolvedor, desejo refatorar a navegação das páginas para melhorar a usabilidade da aplicação.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar a navegação das páginas para melhorar a usabilidade da aplicação.
 
 Critérios de aceitação:
 1. Todas as páginas devem possuir um link para página principal.
@@ -53,7 +53,7 @@ Critérios de aceitação:
 
 ### TS08 - Refatorar front end
 
-Eu, como desenvolvedor, desejo refatorar o front end de algumas telas para que melhorar o visual e a usabilidade da aplicação.
+<p align = "justify"> Eu, como desenvolvedor, desejo refatorar o front end de algumas telas para que melhorar o visual e a usabilidade da aplicação.
 
 Critérios de aceitação:
 1. Refatorar tela de login
@@ -63,14 +63,14 @@ Critérios de aceitação:
 1. Refatorar a tela de listar staff
 
 ### TS09 - Filtrar acesso as páginas pelo login
-Eu, como desenvolvedor, desejo realizar autenticação das páginas para controlar os seus acessos.
+<p align = "justify"> Eu, como desenvolvedor, desejo realizar autenticação das páginas para controlar os seus acessos.
 
 Critérios de aceitação:
 1.  Qualquer página que deveria ser acessada por um usuário logado deve redirecionar para a home caso não tenha um usuário logado.
 
 ## 5 - Pareamento
 
-Na sprint 3, manteve-se a técnica pair programming. Ela foi feita pelo nosso quadro de conhecimento. E dessa vez, além do quadro de pareamento, tentamos ver a compatibilidade de horário de cada dupla para poder melhorar a nossa produtividade.
+<p align = "justify"> Na sprint 3, manteve-se a técnica pair programming. Ela foi feita pelo nosso quadro de conhecimento. E dessa vez, além do quadro de pareamento, tentamos ver a compatibilidade de horário de cada dupla para poder melhorar a nossa produtividade.
 
 ![Conhecimento2](https://i.imgur.com/6jdL5zW.png)
 

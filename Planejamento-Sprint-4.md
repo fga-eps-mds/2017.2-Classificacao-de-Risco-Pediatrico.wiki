@@ -46,7 +46,7 @@
 
 ### US21 - Selecionar sintomas dos pacientes com idade entre 29 a 2 meses
 
-Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 29 dias a 2 meses.
+<p align = "justify"> Eu, como administrador ou atendente, desejo selecionar os sintomas para que possa realizar a classificação do paciente com idade entre 29 dias a 2 meses.
 
 Critérios de Aceitação:
 1. A classificação tem quer ser feita em uma tela modal.
@@ -57,7 +57,7 @@ Critérios de Aceitação:
 
 ### US26 - Implementar machine learning (29 dias a 2 meses)
 
-Eu, como atendente ou administrador, desejo ter uma classificação (29 dias a 2 meses) baseada no machine learning para me auxiliar na decisão da classificação.
+<p align = "justify"> Eu, como atendente ou administrador, desejo ter uma classificação (29 dias a 2 meses) baseada no machine learning para me auxiliar na decisão da classificação.
 
 Critérios de Aceitação:
 1. Transformar os dados em CSV e incorporar no projeto.
@@ -65,7 +65,7 @@ Critérios de Aceitação:
 
 ### US30 - Refatorar Login
 
-Eu, como atendente ou recepcionista ou administrador, desejo ter uma nova tela de login para acessar o sistema.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo ter uma nova tela de login para acessar o sistema.
 
 
 Critérios de Aceitação:
@@ -74,7 +74,7 @@ Critérios de Aceitação:
 
 ### US31 - Criar Landing Page
 
-Eu, como atendente ou recepcionista ou administrador, desejo acessar a landing page para ter acesso as informações do site.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo acessar a landing page para ter acesso as informações do site.
 
 
 Critérios de Aceitação:
@@ -87,7 +87,7 @@ Critérios de Aceitação:
 
 ### US32 - Implementar Sidebar
 
-Eu, como atendente ou recepcionista ou administrador, desejo ter acesso a uma sidebar para acessar o conteúdo do site.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo ter acesso a uma sidebar para acessar o conteúdo do site.
 
 
 Critérios de Aceitação:
@@ -100,7 +100,7 @@ Critérios de Aceitação:
 
 ### US36 - Refatorar Cadastro
 
-Eu, como atendente ou recepcionista ou administrador, desejo que o cadastro de pacientes seja feito de acordo com o estipulado para melhorar o layout do site.
+<p align = "justify"> Eu, como atendente ou recepcionista ou administrador, desejo que o cadastro de pacientes seja feito de acordo com o estipulado para melhorar o layout do site.
 
 
 Critérios de Aceitação:
@@ -113,7 +113,7 @@ Critérios de Aceitação:
 
 ### TS13 - Integrar fontend e backend do machine learning
 
-Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
+<p align = "justify"> Eu, como desenvolvedor, quero integrar o backend com o frontend para receber a classificação indicada pelo machine learing.
 
 
 Critérios de Aceitação:
@@ -126,4 +126,3 @@ Critérios de Aceitação:
 ![quadro](https://i.imgur.com/PtgTFHi.png)
 
 ![quadro 2](https://i.imgur.com/xLVZh7o.png)
-

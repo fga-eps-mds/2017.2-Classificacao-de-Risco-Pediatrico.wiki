@@ -56,32 +56,32 @@
 ![Coveralls0](https://i.imgur.com/Fquqone.png)
 
 
-* A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Mas foi notável a melhora de conhecimento sobre testes dentro do time, e como esse conhecimento está começando a se espalhar pela equipe.
+* <p align = "justify"> A cobertura de testes ainda não se encontra em um valor aceitável para a segunda release, que é de pelo menos 90%. Mas foi notável a melhora de conhecimento sobre testes dentro do time, e como esse conhecimento está começando a se espalhar pela equipe.
 
 #### 1.6.2. Duplicidade de Código
 
 [Relatório de duplicidade](https://i.imgur.com/1hILUxt.jpg)
 
-* O duplicidade de código aumentou diante a observada na última sprint. Ainda não é preocupante, mas vai demandar uma sprint de refatoração em breve.
+* <p align = "justify"> O duplicidade de código aumentou diante a observada na última sprint. Ainda não é preocupante, mas vai demandar uma sprint de refatoração em breve.
 
 #### 1.6.3. Complexidade Ciclomátrica
 
 ![Complexidade](https://i.imgur.com/LdOjmrc.png)
 ![Complexidade](https://i.imgur.com/NwNvkco.png)
 
-* Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
+* <p align = "justify"> Os indicadores de Complexidade continuam satisfatórios. Só existe um método com uma complexidade fora do rank A, e nos só consideramos preocupante a partir do rank C.
 
 #### 1.6.4. Densidade de Comentários
 
 ![Radon-Raw0_1](https://i.imgur.com/DglNtzs.png)
 ![Radon-Raw0](https://i.imgur.com/hY2mDAx.png)
 
-* A densidade de comentários diminuiu tanto nas views quanto nas models. Tentaremos adotar medidas para melhorar e volta-las para valores aceitáveis.
+* <p align = "justify"> A densidade de comentários diminuiu tanto nas views quanto nas models. Tentaremos adotar medidas para melhorar e volta-las para valores aceitáveis.
 
 
 #### 1.6.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 ## 2. Retrospectiva
 

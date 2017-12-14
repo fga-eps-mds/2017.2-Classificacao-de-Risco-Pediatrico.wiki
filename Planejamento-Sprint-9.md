@@ -45,16 +45,16 @@
 
 ### US09 - Gerar gráfico de classificações
 
-Eu, como atendente ou administrador, desejo gerar um gráfico baseado nas classificações realizadas no período escolhido, para que eu possa fazer a análise dos dados.
+<p align = "justify"> Eu, como atendente ou administrador, desejo gerar um gráfico baseado nas classificações realizadas no período escolhido, para que eu possa fazer a análise dos dados.
 
 **Critérios de aceitação**
 
 - [ ] Critérios a serem definidos pelo cliente
- 
+
 
 ### US16- Responsividade - Atendente ou Administrador
 
-Eu, como desenvolvedor ou recepcionista ou atendente, desejo que o sistema seja responsivo para poder acessá-lo em qualquer dispositivo.
+<p align = "justify"> Eu, como desenvolvedor ou recepcionista ou atendente, desejo que o sistema seja responsivo para poder acessá-lo em qualquer dispositivo.
 
 **Critérios de Aceitação**
 
@@ -63,7 +63,7 @@ Eu, como desenvolvedor ou recepcionista ou atendente, desejo que o sistema seja 
 
 ### US18 - Filtrar visualização de histórico de funcionário - Administrador
 
-Eu, como administrador, desejo pesquisar atendimento por funcionário para visualizar o histórico de atendimento de todos os funcionários.
+<p align = "justify"> Eu, como administrador, desejo pesquisar atendimento por funcionário para visualizar o histórico de atendimento de todos os funcionários.
 
 **Critérios de Aceitação**
 
@@ -75,7 +75,7 @@ Eu, como administrador, desejo pesquisar atendimento por funcionário para visua
 
 ### TS22 - Refatorar Machine Learning para uso de banco de dados
 
-Eu, como desenvolvedor, desejo que o treinamento da Machine Learning seja feita utilizando o banco de dados, e não somente com .csv, para poder utilizar dados obtidos pelo heroku.
+<p align = "justify"> Eu, como desenvolvedor, desejo que o treinamento da Machine Learning seja feita utilizando o banco de dados, e não somente com .csv, para poder utilizar dados obtidos pelo heroku.
 
 **Critérios de Aceitação**
 
@@ -92,4 +92,3 @@ Eu, como desenvolvedor, desejo que o treinamento da Machine Learning seja feita 
 
 
 ![Quadro de Conhecimento Sprint 09](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_9/conhecimento_s9.png)
-

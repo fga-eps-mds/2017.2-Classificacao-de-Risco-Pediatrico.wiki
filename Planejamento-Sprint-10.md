@@ -46,7 +46,7 @@
 
 ### TS23 - Corrigir Layout
 
-Eu, como desenvolvedor, desejo realizar correções no layout para padronizar e aprimorar o visual da aplicação.
+<p align = "justify"> Eu, como desenvolvedor, desejo realizar correções no layout para padronizar e aprimorar o visual da aplicação.
 
 Critérios de Aceitação:
 
@@ -63,7 +63,7 @@ Critérios de Aceitação:
 
 ### US13 - Filtrar estatísticas pessoais - Atendente
 
-Eu, como atendente, desejo filtrar dados dos atendimentos que realizei para gerar um gráfico específico.
+<p align = "justify"> Eu, como atendente, desejo filtrar dados dos atendimentos que realizei para gerar um gráfico específico.
 
 Critérios de Aceitação:
 
@@ -78,4 +78,3 @@ Critérios de Aceitação:
 ![quadro]()
 
 ![quadro 2]()
-

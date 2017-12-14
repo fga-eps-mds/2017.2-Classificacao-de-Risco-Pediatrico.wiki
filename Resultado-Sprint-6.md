@@ -46,13 +46,13 @@
 ![coveralls](images/sprint_6/coveralls_s6.png)
 
 
-* A cobertura de testes, teve uma queda mais uma vez devido a mais métodos de Machine Learning criados, e como explicado anteriormente estes necessitam um estudo a parte para sua realização.
+* <p align = "justify"> A cobertura de testes, teve uma queda mais uma vez devido a mais métodos de Machine Learning criados, e como explicado anteriormente estes necessitam um estudo a parte para sua realização.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de duplicidade](images/sprint_6/duplicidade.png)
 
-* A duplicidade reduziu bastante por conta dessa sprint de refatoração.
+* <p align = "justify"> A duplicidade reduziu bastante por conta dessa sprint de refatoração.
 
 #### 1.5.3. Complexidade Ciclomátrica
 
@@ -172,7 +172,7 @@ apps/users/tests.py
 
 ```
 
-* A complexidade ciclomática está a um nível bom em geral, a maioria dos métodos recebeu a excelente nota A. Alguns outros receberam notas menores porém ainda estão a níveis aceitáveis.
+* <p align = "justify"> A complexidade ciclomática está a um nível bom em geral, a maioria dos métodos recebeu a excelente nota A. Alguns outros receberam notas menores porém ainda estão a níveis aceitáveis.
 
 #### 1.5.4. Densidade de Comentários
 
@@ -276,12 +276,12 @@ apps/risk_rating/tests.py
         (C + M % L): 0%
 ```
 
-* A densidade de comentários está longe de ser a ideal, mas há planos para melhorar.
+* <p align = "justify"> A densidade de comentários está longe de ser a ideal, mas há planos para melhorar.
 
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva

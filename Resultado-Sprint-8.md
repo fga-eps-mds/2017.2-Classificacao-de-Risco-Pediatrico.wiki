@@ -46,13 +46,14 @@
 
 ![testes](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/testes_s8.png)
 
-* A cobertura de testes se manteve em 93%, ainda suprindo o mínimo exigido pela matéria que é 90%.
+* <p align = "justify"> A cobertura de testes se manteve em 93%, ainda suprindo o mínimo exigido pela matéria que é 90%.
 
 #### 1.5.2. Duplicidade de Código
 
 [Relatório de Duplicidade](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/duplicidade_s8.png)
 
-* O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
+* <p align = "justify"> O code climate acusou 20 issues de duplicidade de código, o número se manteve como da última sprint.
+
 #### 1.5.3. Complexidade Ciclomática
 
 ![complexidade1](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade1_s8.png)
@@ -61,7 +62,7 @@
 
 ![complexidade3](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/complexidade3_s8.png)
 
-* Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
+* <p align = "justify"> Apenas dois métodos não estão classificados como rank A e a equipe considera preocupante apenas métodos a partir do rank C.
 
 #### 1.5.4. Densidade de Comentários
 
@@ -73,11 +74,11 @@
 
 ![comentarios4](https://github.com/fga-gpp-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/images/sprint_8/comentarios4_s8.png)
 
-* A densidade de comentário veio abaixando, mas ainda está em níveis aceitáveis.
+* <p align = "justify"> A densidade de comentário veio abaixando, mas ainda está em níveis aceitáveis.
 
 #### 1.5.5. Violações à Folha de Estilo
 
-* Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
+* <p align = "justify"> Quando há uma violação, a build falha, o que obriga a equipe a não tolerar violações e sempre corrigir antes de aceitar pull requests.
 
 
 ## 2. Retrospectiva

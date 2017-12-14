@@ -45,19 +45,19 @@
 
 ### US17 - Visualizar histórico - Atendente
 
-Eu, como atendente, desejo acessar o meu histórico para visualizar os atendimentos realizados por mim.
+<p align = "justify"> Eu, como atendente, desejo acessar o meu histórico para visualizar os atendimentos realizados por mim.
 
 **Critérios de aceitação**
 
 - [ ] Criar opções para o histórico pessoal na sidebar.
 - [ ] Criar template para histórico pessoal.
 - [ ] Template deve ser responsivo.
-- [ ] Ordenar pela data de classificação mais recente. 
+- [ ] Ordenar pela data de classificação mais recente.
 
 
 ### US20 - Feedback sobre a classificação - Administrador ou Atendente
 
-Eu, como administrador ou atendente, desejo dar um feedback sobre a classificação feita para que possa ser gerado um relatório.
+<p align = "justify"> Eu, como administrador ou atendente, desejo dar um feedback sobre a classificação feita para que possa ser gerado um relatório.
 
 **Critérios de Aceitação**
 
@@ -67,7 +67,7 @@ Eu, como administrador ou atendente, desejo dar um feedback sobre a classificaç
 
 ### US22 - Alimentar machine learning
 
-Eu, como usuário, desejo inserir dados no machine learning, para acelerar o processo de aprendizado de máquina.
+<p align = "justify"> Eu, como usuário, desejo inserir dados no machine learning, para acelerar o processo de aprendizado de máquina.
 
 **Critérios de Aceitação**
 
@@ -82,7 +82,7 @@ Eu, como usuário, desejo inserir dados no machine learning, para acelerar o pro
 
 ### TS19 - Traduzir mensagens de erro
 
-Eu, como desenvolvedor, desejo traduzir as mensagens de erros, para melhor entendimento do usuário.
+<p align = "justify"> Eu, como desenvolvedor, desejo traduzir as mensagens de erros, para melhor entendimento do usuário.
 
 **Critérios de Aceitação**
 
