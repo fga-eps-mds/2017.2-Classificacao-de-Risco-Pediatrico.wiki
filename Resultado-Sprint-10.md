@@ -30,13 +30,13 @@
 
 ### 1.3. Velocity
 
-![Velocity](images/sprint_9/velocity10.png)
+![Velocity](images/sprint_10/velocity10.png)
 
 ### 1.4. EVM
 
-![EVM1](images/sprint_9/EVMs10a.png)
+![EVM1](images/sprint_10/EVMs10a.png)
 
-![EVM2](images/sprint_9/EVMs10b.png)
+![EVM2](images/sprint_10/EVMs10b.png)
 
 ### 1.5. Métricas
 
